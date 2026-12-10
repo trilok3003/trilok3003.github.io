@@ -1,0 +1,1 @@
+import{G as r}from"./vendor-BwmMQkaF.js";import"./Card-XEwIdI_F.js";import"./buttons-BhgJRRqk.js";import"./SectionCard-ClEvKTei.js";var o=r(),t=({children:r,twoCol:t=!1,threeCol:s=!1,className:e="",gap:a})=>{const i=`form-grid ${s?"three-col":t?"two-col":""} ${e}`;return(0,o.jsx)("div",{className:i,style:{"--gap":a},children:r})};export{t};
