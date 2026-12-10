@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.9" y1="0.432" x2="0.338" y2="0.818" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#0b83f6"/>
+      <stop offset="1" stop-color="#02276b"/>
+    </linearGradient>
+  </defs>
+  <g id="Group_175852" data-name="Group 175852" transform="translate(9378 16113.999)">
+    <path id="Subtraction_1" data-name="Subtraction 1" d="M15.881,31.822A15.9,15.9,0,0,1,0,15.911a15.881,15.881,0,1,1,28.976,9c-.175.256-.575.386-1.188.386-2.636,0-8.477-2.4-8.536-2.422l.068,1.817-.038,6.757-.024,0A26.529,26.529,0,0,1,15.881,31.822ZM16,8a8,8,0,1,0,0,16c1.1,0,2.987-2.153,3.006-2.174.036-.01,3.592-1.016,4.267-2.494A8,8,0,0,0,16,8Z" transform="translate(-9378 -16113.999)" fill="url(#linear-gradient)"/>
+    <path id="Union_2" data-name="Union 2" d="M13.929,16.877,13.9,16.9,5.4,8.1v8.675H0V0H5.4V.005L5.4,0,17.947,12.992l0,0v0h0l-.064,3.957Z" transform="translate(-9363.949 -16098.95)" fill="#002154"/>
+  </g>
+</svg>

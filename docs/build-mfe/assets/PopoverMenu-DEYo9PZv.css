@@ -1,0 +1,1 @@
+.popoverMenu{flex-direction:column;gap:1rem;min-width:140px;display:flex}.popoverMenu__overlay .ant-popover-inner{padding:8px 12px}.popoverMenu .ant-btn{justify-content:flex-start;width:100%}.popoverMenu .ant-btn:hover{border-color:var(--accent-color)!important}

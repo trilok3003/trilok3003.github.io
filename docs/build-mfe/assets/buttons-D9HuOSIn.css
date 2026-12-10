@@ -1,0 +1,1 @@
+.grid-layout{gap:var(--gap);grid-template-columns:repeat(auto-fit, minmax(min(var(--minWidth), 100%), 1fr));align-items:var(--alignItems);justify-items:var(--justifyItems);grid-auto-rows:var(--autoRows,auto);grid-auto-flow:dense;display:grid}.grid-layout.columns{grid-template-columns:repeat(var(--columns), 1fr)}@media (width<=600px){.grid-layout.columns{--columns:1!important}}
