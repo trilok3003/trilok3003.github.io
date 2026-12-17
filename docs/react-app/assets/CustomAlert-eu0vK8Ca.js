@@ -1,1 +1,0 @@
-import{A as t}from"./ui-CRIgWWZ9.js";import{G as a}from"./vendor-BwmMQkaF.js";var o=a(),s=({type:a="info",variant:s="outlined",title:e,description:i,showIcon:n=!0,closable:r=!1,banner:l=!1,action:c,className:p,style:m,...b})=>(0,o.jsx)(t,{type:a,variant:s,title:e,description:i,showIcon:n,closable:r,banner:l,action:c,className:p,style:m,...b});export{s as t};

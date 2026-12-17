@@ -1,1 +1,0 @@
-import{r}from"./rolldown-runtime-DwynqlJ6.js";import{x as e}from"./charts-C-AAvvDj.js";var t=r(e(),1),a=()=>{const[r,e]=(0,t.useState)(!1),[a,n]=(0,t.useState)(null);return{isDrawerOpen:r,editingItem:a,openAddDrawer:()=>{n(null),e(!0)},openEditDrawer:r=>{n(r),e(!0)},closeDrawer:()=>{e(!1),n(null)}}};export{a as t};
