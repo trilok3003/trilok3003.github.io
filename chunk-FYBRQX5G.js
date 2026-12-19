@@ -1,0 +1,1 @@
+import"./chunk-EVPWBPV7.js";var o=[{path:"",loadComponent:()=>import("./chunk-GKHZE73L.js"),children:[{path:"category/create",loadComponent:()=>import("./chunk-MDULXHHJ.js")},{path:"category/:id",loadComponent:()=>import("./chunk-Y4YEBLWC.js")}]}],t=o;export{t as default};
