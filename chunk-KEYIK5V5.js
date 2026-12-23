@@ -1,0 +1,1 @@
+import{Ec as c,ac as a,bc as n,sb as o}from"./chunk-M4W4WDGS.js";import"./chunk-EVPWBPV7.js";var m=(()=>{class t{static{this.\u0275fac=function(e){return new(e||t)}}static{this.\u0275cmp=o({type:t,selectors:[["app-math-calculator"]],decls:2,vars:0,template:function(e,l){e&1&&(a(0,"p"),c(1,"math-calculator works!"),n())},encapsulation:2})}}return t})();export{m as default};
