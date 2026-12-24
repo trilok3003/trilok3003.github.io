@@ -1,0 +1,1 @@
+import"./chunk-EVPWBPV7.js";var t=[{path:"list",loadComponent:()=>import("./chunk-3GCEPGJM.js")},{path:"create",loadComponent:()=>import("./chunk-NIZKTD6H.js")},{path:"",redirectTo:"list",pathMatch:"full"}],o=t;export{o as default};
