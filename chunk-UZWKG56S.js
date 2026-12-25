@@ -1,0 +1,1 @@
+function c(u,n,i){let e={};for(let r of u){let t=n(r),o=i(r);e[t]||(e[t]={key:t,title:o,data:[]}),e[t].data.push(r)}return Object.values(e)}function f(u,n,i="asc"){return[...u].sort((e,r)=>{let t=e[n],o=r[n],s=t<o?-1:t>o?1:0;return i==="asc"?s:-s})}export{c as a,f as b};
