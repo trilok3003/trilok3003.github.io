@@ -1,0 +1,1708 @@
+{
+  "ok": true,
+  "engine": "searchdb",
+  "filter": {
+    "lang": null,
+    "genre": null,
+    "industry": null,
+    "tag": null,
+    "type": null
+  },
+  "items": [
+    {
+      "id": 785,
+      "media_id": 785,
+      "title": "War for the Planet of the Apes",
+      "imdb_id": "tt3450958",
+      "imdb": "tt3450958",
+      "tmdb_id": 281338,
+      "key": "tt3450958",
+      "year": "2017",
+      "runtime": "2h 20m",
+      "runtime_minutes": 140,
+      "overview": "Caesar and his apes are forced into a deadly conflict with an army of humans led by a ruthless Colonel. After the apes suffer unimaginable losses, Caesar wrestles with his darker instincts and begins his own mythic quest to avenge his kind. As the journey finally brings them face to face, Caesar and the Colonel are pitted against each other in an epic battle that will determine the fate of both their species and the future of the planet.",
+      "poster_path": "/3vYhLLxrTtZLysXtIWktmd57Snv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3vYhLLxrTtZLysXtIWktmd57Snv.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/3vYhLLxrTtZLysXtIWktmd57Snv.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/3vYhLLxrTtZLysXtIWktmd57Snv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ulMscezy9YX0bhknvJbZoUgQxO5.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt3450958",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "PG-13",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Drama",
+        "Science Fiction",
+        "War"
+      ],
+      "genre_slugs": [
+        "drama",
+        "science-fiction",
+        "war"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2017-01-01"
+    },
+    {
+      "id": 615,
+      "media_id": 615,
+      "title": "Operation Kabul",
+      "imdb_id": "tt34375721",
+      "imdb": "tt34375721",
+      "tmdb_id": 1481600,
+      "key": "tt34375721",
+      "year": "2025",
+      "runtime": "1h 37m",
+      "runtime_minutes": 97,
+      "overview": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
+      "poster_path": "/3cnmJVJA3CGVBYdSOrniTuPeuCM.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3cnmJVJA3CGVBYdSOrniTuPeuCM.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/3cnmJVJA3CGVBYdSOrniTuPeuCM.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/3cnmJVJA3CGVBYdSOrniTuPeuCM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/os4TX2ue0YpIcPFmA7z0gsQI7Mq.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt34375721",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "NR",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "HU"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "HU"
+      ],
+      "genre_names": [
+        "Action",
+        "Drama",
+        "History",
+        "War"
+      ],
+      "genre_slugs": [
+        "action",
+        "drama",
+        "history",
+        "war"
+      ],
+      "industry_names": [
+        "Other"
+      ],
+      "industry_slugs": [
+        "other"
+      ],
+      "tag_names": [
+        "Lionsgate Play"
+      ],
+      "tag_slugs": [
+        "lionsgate-play"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 592,
+      "media_id": 592,
+      "title": "1917",
+      "imdb_id": "tt8579674",
+      "imdb": "tt8579674",
+      "tmdb_id": 530915,
+      "key": "tt8579674",
+      "year": "2019",
+      "runtime": "1h 59m",
+      "runtime_minutes": 119,
+      "overview": "At the height of the First World War, two young British soldiers must cross enemy territory and deliver a message that will stop a deadly attack on hundreds of soldiers.",
+      "poster_path": "/iZf0KyrE25z1sage4SYFLCCrMi9.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/iZf0KyrE25z1sage4SYFLCCrMi9.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/iZf0KyrE25z1sage4SYFLCCrMi9.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/iZf0KyrE25z1sage4SYFLCCrMi9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/2lBOQK06tltt8SQaswgb8d657Mv.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt8579674",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "genre_slugs": [
+        "drama",
+        "history",
+        "war"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Lionsgate Play"
+      ],
+      "tag_slugs": [
+        "lionsgate-play"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2019-01-01"
+    },
+    {
+      "id": 538,
+      "media_id": 538,
+      "title": "Border 2",
+      "imdb_id": "tt30387012",
+      "imdb": "tt30387012",
+      "tmdb_id": 1213898,
+      "key": "tt30387012",
+      "year": "2026",
+      "runtime": "3h 21m",
+      "runtime_minutes": 201,
+      "overview": "Three idealistic soldiers in the Indian army, navy and air force face grueling combat conditions in this film set during the 1971 Indo-Pak war.",
+      "poster_path": "/AmrCgmDPEJ6QxllS1rhjYwgO9Wb.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/AmrCgmDPEJ6QxllS1rhjYwgO9Wb.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/AmrCgmDPEJ6QxllS1rhjYwgO9Wb.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/AmrCgmDPEJ6QxllS1rhjYwgO9Wb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nusKn1Kkjz4NsAKXBswjJVOwMXQ.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt30387012",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 13+",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Action",
+        "Drama",
+        "War"
+      ],
+      "genre_slugs": [
+        "action",
+        "drama",
+        "war"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 398,
+      "media_id": 398,
+      "title": "The Mosquito Bowl",
+      "imdb_id": "tt36413910",
+      "imdb": "tt36413910",
+      "tmdb_id": 1458300,
+      "key": "tt36413910",
+      "year": "2026",
+      "runtime": "2h 08m",
+      "runtime_minutes": 128,
+      "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
+      "poster_path": "/zbT4sxoCEeFWlQG4SC5X9Q8v6PC.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/zbT4sxoCEeFWlQG4SC5X9Q8v6PC.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/zbT4sxoCEeFWlQG4SC5X9Q8v6PC.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/zbT4sxoCEeFWlQG4SC5X9Q8v6PC.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/k2djfMwL3LhpvZMfPN7IFX4DG5N.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt36413910",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "R",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "genre_slugs": [
+        "drama",
+        "history",
+        "war"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 306,
+      "media_id": 306,
+      "title": "Sisu: Road to Revenge",
+      "imdb_id": "tt31844586",
+      "imdb": "tt31844586",
+      "tmdb_id": 1223601,
+      "key": "tt31844586",
+      "year": "2025",
+      "runtime": "1h 29m",
+      "runtime_minutes": 89,
+      "overview": "Returning to the house where his family was brutally murdered during the war, \"the man who refuses to die\" dismantles it, loads it on a truck, and is determined to rebuild it somewhere safe in their honor. When the commander who killed his family comes back hellbent on finishing the job, a relentless, eye-popping cross-country chase ensues.",
+      "poster_path": "/roCMOuMQ55Z2TxVx1vZZTevlo0n.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/roCMOuMQ55Z2TxVx1vZZTevlo0n.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/roCMOuMQ55Z2TxVx1vZZTevlo0n.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/roCMOuMQ55Z2TxVx1vZZTevlo0n.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dblYnDLvHAjTcjpYgWUEZyNYbqP.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt31844586",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "R",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Action",
+        "Thriller",
+        "War"
+      ],
+      "genre_slugs": [
+        "action",
+        "thriller",
+        "war"
+      ],
+      "industry_names": [
+        "Other"
+      ],
+      "industry_slugs": [
+        "other"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 305,
+      "media_id": 305,
+      "title": "Sisu",
+      "imdb_id": "tt14846026",
+      "imdb": "tt14846026",
+      "tmdb_id": 840326,
+      "key": "tt14846026",
+      "year": "2022",
+      "runtime": "1h 31m",
+      "runtime_minutes": 91,
+      "overview": "When an ex-soldier who discovers gold in the Lapland wilderness tries to take the loot into the city, German soldiers led by a brutal SS officer battle him.",
+      "poster_path": "/xgb30M1wL4nibyFvlHh3w4XlDYq.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xgb30M1wL4nibyFvlHh3w4XlDYq.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/xgb30M1wL4nibyFvlHh3w4XlDYq.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/xgb30M1wL4nibyFvlHh3w4XlDYq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/pBdQ4iorzRV2G38mdS6rzrmUfMA.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt14846026",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "R",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Action",
+        "Thriller",
+        "War"
+      ],
+      "genre_slugs": [
+        "action",
+        "thriller",
+        "war"
+      ],
+      "industry_names": [
+        "Other"
+      ],
+      "industry_slugs": [
+        "other"
+      ],
+      "tag_names": [
+        "JioHotstar",
+        "SonyLIV"
+      ],
+      "tag_slugs": [
+        "jiohotstar",
+        "sonyliv"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2022-01-01"
+    },
+    {
+      "id": 31,
+      "media_id": 31,
+      "title": "Hacksaw Ridge",
+      "imdb_id": "tt2119532",
+      "imdb": "tt2119532",
+      "tmdb_id": 324786,
+      "key": "tt2119532",
+      "year": "2016",
+      "runtime": "2h 19m",
+      "runtime_minutes": 139,
+      "overview": "WWII American Army Medic Desmond T. Doss, who served during the Battle of Okinawa, refuses to kill people and becomes the first Conscientious Objector in American history to receive the Congressional Medal of Honor.",
+      "poster_path": "/fnOMP6mjmOmZwmlC1n0K7ivrzt1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/fnOMP6mjmOmZwmlC1n0K7ivrzt1.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/fnOMP6mjmOmZwmlC1n0K7ivrzt1.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/fnOMP6mjmOmZwmlC1n0K7ivrzt1.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vDKRMZGFTKP9nQolzeSB1rB1w6p.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt2119532",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "R",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "genre_slugs": [
+        "drama",
+        "history",
+        "war"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2016-01-01"
+    },
+    {
+      "id": 682,
+      "media_id": 682,
+      "title": "Avengers: Infinity War",
+      "imdb_id": "tt4154756",
+      "imdb": "tt4154756",
+      "tmdb_id": 299536,
+      "key": "tt4154756",
+      "year": "2018",
+      "runtime": "2h 29m",
+      "runtime_minutes": 149,
+      "overview": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain.",
+      "poster_path": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt4154756",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "genre_slugs": [
+        "action",
+        "adventure",
+        "science-fiction"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2018-01-01"
+    },
+    {
+      "id": 205,
+      "media_id": 205,
+      "title": "Captain America: Civil War",
+      "imdb_id": "tt3498820",
+      "imdb": "tt3498820",
+      "tmdb_id": 271110,
+      "key": "tt3498820",
+      "year": "2016",
+      "runtime": "2h 27m",
+      "runtime_minutes": 147,
+      "overview": "Following the events of Age of Ultron, the collective governments of the world pass an act designed to regulate all superhuman activity. This polarizes opinion amongst the Avengers, causing two factions to side with Iron Man or Captain America, which causes an epic battle between former allies.",
+      "poster_path": "/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/rAGiXaUfPzY7CDEyNKUofk3Kw2e.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7FWlcZq3r6525LWOcvO9kNWurN1.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt3498820",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "genre_slugs": [
+        "action",
+        "adventure",
+        "science-fiction"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2016-01-01"
+    },
+    {
+      "id": 61,
+      "media_id": 61,
+      "title": "World War Z",
+      "imdb_id": "tt0816711",
+      "imdb": "tt0816711",
+      "tmdb_id": 72190,
+      "key": "tt0816711",
+      "year": "2013",
+      "runtime": "1h 56m",
+      "runtime_minutes": 116,
+      "overview": "Life for former United Nations investigator Gerry Lane and his family seems content. Suddenly, the world is plagued by a mysterious infection turning whole human populations into rampaging mindless zombies. After barely escaping the chaos, Lane is persuaded to go on a mission to investigate this disease. What follows is a perilous trek around the world where Lane must brave horrific dangers and long odds to find answers before human civilization falls.",
+      "poster_path": "/aCnVdvExw6UWSeQfr0tUH3jr4qG.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/aCnVdvExw6UWSeQfr0tUH3jr4qG.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/aCnVdvExw6UWSeQfr0tUH3jr4qG.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/aCnVdvExw6UWSeQfr0tUH3jr4qG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kg2FOT2Oe5PSCgs3L4vLel6B7ck.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt0816711",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "PG-13",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Action",
+        "Horror",
+        "Science Fiction"
+      ],
+      "genre_slugs": [
+        "action",
+        "horror",
+        "science-fiction"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix",
+        "Prime Video",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "netflix",
+        "prime-video",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2013-01-01"
+    },
+    {
+      "id": 173,
+      "media_id": 173,
+      "title": "War 2",
+      "imdb_id": "tt27425164",
+      "imdb": "tt27425164",
+      "tmdb_id": 1109086,
+      "key": "tt27425164",
+      "year": "2025",
+      "runtime": "2h 53m",
+      "runtime_minutes": 173,
+      "overview": "Years ago Agent Kabir went rogue, became India’s greatest villain ever.  As he descends further into the deepest shadows... India sends its deadliest, most lethal agent after him, Agent Vikram  A Special Units Officer who is more than Kabir’s equal and a relentless Terminator driven by his own demons, determined to put a bullet into Kabir’s skull.",
+      "poster_path": "/2Yc8Kl2ldPpDzLrG2M5Ddv62FXB.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/2Yc8Kl2ldPpDzLrG2M5Ddv62FXB.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/2Yc8Kl2ldPpDzLrG2M5Ddv62FXB.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/2Yc8Kl2ldPpDzLrG2M5Ddv62FXB.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/pKIRUTnwY3YYU9urSdsuobdcliP.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt27425164",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA"
+      ],
+      "languages": [
+        "HI",
+        "TA"
+      ],
+      "genre_names": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "adventure",
+        "thriller"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 126,
+      "media_id": 126,
+      "title": "Operation Safed Sagar: The Untold Story of the Kargil War",
+      "imdb_id": "tt36643714",
+      "imdb": "tt36643714",
+      "tmdb_id": 284753,
+      "key": "tt36643714",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "As the Kargil War erupts between India and Pakistan, the Golden Arrows squadron of the Air Force takes flight on a dangerous mission behind enemy lines.",
+      "poster_path": "/f56PHAGbUFPmHMRippWWNpRgSao.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/f56PHAGbUFPmHMRippWWNpRgSao.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/f56PHAGbUFPmHMRippWWNpRgSao.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/f56PHAGbUFPmHMRippWWNpRgSao.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vVvqbcR7VgnN8SgXrZhRwOSWMgQ.jpg",
+      "media_type": "series",
+      "watch": "/series/tt36643714",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "TV-MA",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Drama"
+      ],
+      "genre_slugs": [
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 6,
+      "release_date": "2026-01-01",
+      "series_season": 1,
+      "series_episode": 6,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 833,
+      "media_id": 833,
+      "title": "Heeramandi: The Diamond Bazaar",
+      "imdb_id": "tt15204292",
+      "imdb": "tt15204292",
+      "tmdb_id": 156716,
+      "key": "tt15204292",
+      "year": "2024",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "The scheming Mallikajaan rules over an elite house of courtesans — but a new rival threatens her reign as rebellion brews in British-ruled India.",
+      "poster_path": "/uSmnvWK3bCPz87jkE0GpZsMnYpT.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/uSmnvWK3bCPz87jkE0GpZsMnYpT.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/uSmnvWK3bCPz87jkE0GpZsMnYpT.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/uSmnvWK3bCPz87jkE0GpZsMnYpT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/z0F11p7HBaIUizZHGzyZ32FLm7O.jpg",
+      "media_type": "series",
+      "watch": "/series/tt15204292",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Drama",
+        "War & Politics"
+      ],
+      "genre_slugs": [
+        "drama",
+        "war-politics"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 8,
+      "release_date": "2024-01-01",
+      "series_season": 1,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 761,
+      "media_id": 761,
+      "title": "IC 814: The Kandahar Hijack",
+      "imdb_id": "tt28106741",
+      "imdb": "tt28106741",
+      "tmdb_id": 247829,
+      "key": "tt28106741",
+      "year": "2024",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "When IC 814 gets hijacked on its way to Delhi, hundreds of lives are at stake as the country faces its longest and most alarming aviation crisis.",
+      "poster_path": "/u8b8sdWzzvAIKjTBGh9aCio6hU6.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/u8b8sdWzzvAIKjTBGh9aCio6hU6.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/u8b8sdWzzvAIKjTBGh9aCio6hU6.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/u8b8sdWzzvAIKjTBGh9aCio6hU6.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fzq5QiEtx8MCtQ4yTZzWbJHnstr.jpg",
+      "media_type": "series",
+      "watch": "/series/tt28106741",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Drama",
+        "War & Politics"
+      ],
+      "genre_slugs": [
+        "drama",
+        "war-politics"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 6,
+      "release_date": "2024-01-01",
+      "series_season": 1,
+      "series_episode": 6,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 716,
+      "media_id": 716,
+      "title": "Tantara",
+      "imdb_id": "tt35685457",
+      "imdb": "tt35685457",
+      "tmdb_id": 256726,
+      "key": "tt35685457",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ijYxv1GpYVpZpENQPgxacc2PpCC.jpg",
+      "media_type": "series",
+      "watch": "/series/tt35685457",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "KO"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "KO"
+      ],
+      "genre_names": [
+        "Drama",
+        "War & Politics"
+      ],
+      "genre_slugs": [
+        "drama",
+        "war-politics"
+      ],
+      "industry_names": [
+        "Korean"
+      ],
+      "industry_slugs": [
+        "korean"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 22,
+      "release_date": "2026-01-01",
+      "series_season": 1,
+      "series_episode": 22,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 568,
+      "media_id": 568,
+      "title": "Trinity",
+      "imdb_id": "tt37433759",
+      "imdb": "tt37433759",
+      "tmdb_id": 294607,
+      "key": "tt37433759",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+      "poster_path": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+      "media_type": "series",
+      "watch": "/series/tt37433759",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Crime",
+        "Drama",
+        "War & Politics"
+      ],
+      "genre_slugs": [
+        "crime",
+        "drama",
+        "war-politics"
+      ],
+      "industry_names": [
+        "British"
+      ],
+      "industry_slugs": [
+        "british"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 7,
+      "release_date": "2026-01-01",
+      "series_season": 1,
+      "series_episode": 7,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 267,
+      "media_id": 267,
+      "title": "The Diplomat",
+      "imdb_id": "tt17491088",
+      "imdb": "tt17491088",
+      "tmdb_id": 203857,
+      "key": "tt17491088",
+      "year": "2024",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "Amid an international crisis, a US diplomat contends with her high-profile job as ambassador to the UK and her strained marriage to a political star.",
+      "poster_path": "/cUy0ZYme43lop08nOtbQLWL0dX.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/cUy0ZYme43lop08nOtbQLWL0dX.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/cUy0ZYme43lop08nOtbQLWL0dX.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/cUy0ZYme43lop08nOtbQLWL0dX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hzznrBI07C2chXivlLYvEmQESP7.jpg",
+      "media_type": "series",
+      "watch": "/series/tt17491088",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Drama",
+        "War & Politics"
+      ],
+      "genre_slugs": [
+        "drama",
+        "war-politics"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 14,
+      "release_date": "2024-01-01",
+      "series_season": 2,
+      "series_episode": 6,
+      "series_ongoing": false,
+      "series_badge": "S01-S02"
+    },
+    {
+      "id": 48,
+      "media_id": 48,
+      "title": "Star Wars: The Rise of Skywalker",
+      "imdb_id": "tt2527338",
+      "imdb": "tt2527338",
+      "tmdb_id": 181812,
+      "key": "tt2527338",
+      "year": "2019",
+      "runtime": "2h 22m",
+      "runtime_minutes": 142,
+      "overview": "The surviving Resistance faces the First Order once again as the journey of Rey, Finn and Poe Dameron continues. With the power and knowledge of generations behind them, the final battle begins.",
+      "poster_path": "/db32LaOibwEliAmSL2jjDF6oDdj.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/db32LaOibwEliAmSL2jjDF6oDdj.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/db32LaOibwEliAmSL2jjDF6oDdj.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/db32LaOibwEliAmSL2jjDF6oDdj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/auJKGst3vXpJozHZh4nMFs0xWIU.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt2527338",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "PG-13",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Action",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "genre_slugs": [
+        "action",
+        "adventure",
+        "science-fiction"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2019-01-01"
+    },
+    {
+      "id": 847,
+      "media_id": 847,
+      "title": "Footage",
+      "imdb_id": "tt27219011",
+      "imdb": "tt27219011",
+      "tmdb_id": 1103593,
+      "key": "tt27219011",
+      "year": "2024",
+      "runtime": "2h 04m",
+      "runtime_minutes": 124,
+      "overview": "A video blogging couple investigate a woman's strange behaviour and find themselves in grave danger.",
+      "poster_path": "/vleGjacXbZzgRJJdSXNpONYSU7n.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/vleGjacXbZzgRJJdSXNpONYSU7n.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/vleGjacXbZzgRJJdSXNpONYSU7n.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/vleGjacXbZzgRJJdSXNpONYSU7n.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/60Hu4cjZSFVJcHq8ldUIRwteR4U.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt27219011",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "HI",
+        "ML"
+      ],
+      "languages": [
+        "HI",
+        "ML"
+      ],
+      "genre_names": [
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "thriller"
+      ],
+      "industry_names": [
+        "Mollywood"
+      ],
+      "industry_slugs": [
+        "mollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 792,
+      "media_id": 792,
+      "title": "Bandaa Singh Chaudhary",
+      "imdb_id": "tt33529930",
+      "imdb": "tt33529930",
+      "tmdb_id": 1221191,
+      "key": "tt33529930",
+      "year": "2024",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "An upcoming film starring Arshad Warsi.",
+      "poster_path": "/dnWvZsgNFwc5auAvChSeQhlGPAq.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/dnWvZsgNFwc5auAvChSeQhlGPAq.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/dnWvZsgNFwc5auAvChSeQhlGPAq.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/dnWvZsgNFwc5auAvChSeQhlGPAq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tKGsftfcfcNxyEWpe3FglfCi6hH.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt33529930",
+      "has_imax": false,
+      "quality": "4K",
+      "age_rating": "",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Action",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "thriller"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "720p",
+        "1080p",
+        "2160p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 747,
+      "media_id": 747,
+      "title": "Eddington",
+      "imdb_id": "tt31176520",
+      "imdb": "tt31176520",
+      "tmdb_id": 648878,
+      "key": "tt31176520",
+      "year": "2025",
+      "runtime": "2h 28m",
+      "runtime_minutes": 148,
+      "overview": "In May of 2020, a standoff between a small-town sheriff and mayor sparks a powder keg as neighbor is pitted against neighbor in Eddington, New Mexico.",
+      "poster_path": "/4GIqZUgPZ146BhibsPHMHef2nXX.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/4GIqZUgPZ146BhibsPHMHef2nXX.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/4GIqZUgPZ146BhibsPHMHef2nXX.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/4GIqZUgPZ146BhibsPHMHef2nXX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/znr3SYHph3FtTLpcFTeuMAAJ5mP.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt31176520",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "R",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Crime",
+        "Western"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "crime",
+        "western"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 636,
+      "media_id": 636,
+      "title": "L2: Empuraan",
+      "imdb_id": "tt10505918",
+      "imdb": "tt10505918",
+      "tmdb_id": 627336,
+      "key": "tt10505918",
+      "year": "2025",
+      "runtime": "2h 59m",
+      "runtime_minutes": 179,
+      "overview": "Five years after becoming Chief Minister of Kerala, Jathin Ramdas' move to align with communal forces led by Balraj 'Baba' Bajrangi, triggers Stephen Nedumpally aka Khureshi Ab'raam to return with his Man Friday Zayed Masood to save his home state and settle scores.",
+      "poster_path": "/rlK1u6zJp8AJ93XX8dgiZVsE5w8.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/rlK1u6zJp8AJ93XX8dgiZVsE5w8.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/rlK1u6zJp8AJ93XX8dgiZVsE5w8.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/rlK1u6zJp8AJ93XX8dgiZVsE5w8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4Lfm6aH9qik1SN9N7hKfwohCdHB.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt10505918",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "crime",
+        "thriller"
+      ],
+      "industry_names": [
+        "Mollywood"
+      ],
+      "industry_slugs": [
+        "mollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 624,
+      "media_id": 624,
+      "title": "The Leopard",
+      "imdb_id": "tt15198870",
+      "imdb": "tt15198870",
+      "tmdb_id": 225399,
+      "key": "tt15198870",
+      "year": "2025",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "Amid the unification of 1860s Italy, a Sicilian prince grapples with the collision between his family's ancient privilege and revolutionary change.",
+      "poster_path": "/7mbS9n5d98ULdTZREUf8TlgNNoD.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/7mbS9n5d98ULdTZREUf8TlgNNoD.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/7mbS9n5d98ULdTZREUf8TlgNNoD.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/7mbS9n5d98ULdTZREUf8TlgNNoD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aHjnX5tFWwjpUiKsaBHKDYfpNV2.jpg",
+      "media_type": "series",
+      "watch": "/series/tt15198870",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI",
+        "IT"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "IT"
+      ],
+      "genre_names": [
+        "Drama"
+      ],
+      "genre_slugs": [
+        "drama"
+      ],
+      "industry_names": [
+        "Other"
+      ],
+      "industry_slugs": [
+        "other"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 6,
+      "release_date": "2025-01-01",
+      "series_season": 1,
+      "series_episode": 6,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 562,
+      "media_id": 562,
+      "title": "Jolly LLB 3",
+      "imdb_id": "tt27996020",
+      "imdb": "tt27996020",
+      "tmdb_id": 1015981,
+      "key": "tt27996020",
+      "year": "2025",
+      "runtime": "2h 36m",
+      "runtime_minutes": 156,
+      "overview": "The third part of the Jolly LLB trilogy brings back Jagdish Tyagi and Jagdishwar Mishra for the biggest face-off as penurious widow Janki Devi Solanki awaits justice against business tycoon Haribhai Khaitan in a satire on the judiciary, justice and the gulf between the privileged and the people on the other side of the spectrum.",
+      "poster_path": "/bwRoU9p5GvjxgPfmIgsfcJ4ydng.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bwRoU9p5GvjxgPfmIgsfcJ4ydng.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/bwRoU9p5GvjxgPfmIgsfcJ4ydng.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/bwRoU9p5GvjxgPfmIgsfcJ4ydng.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gC1kJpDPtaogbq7N543si20jC0w.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt27996020",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "netflix",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 448,
+      "media_id": 448,
+      "title": "Jeevan Bheema Yojana",
+      "imdb_id": "tt19132352",
+      "imdb": "tt19132352",
+      "tmdb_id": 1389153,
+      "key": "tt19132352",
+      "year": "2026",
+      "runtime": "2h 00m",
+      "runtime_minutes": 120,
+      "overview": "Jeevan and Yojna are a couple drowning in debt who hatch an insurance scheme after crossing paths with Bheema, a stranger who bears a striking resemblance to Jeevan - but things spiral out of control when he turns out to be tangled up in a diamond smuggling racket.",
+      "poster_path": "/nl19sTioWY4IShvakjyRaB3r8tF.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/nl19sTioWY4IShvakjyRaB3r8tF.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/nl19sTioWY4IShvakjyRaB3r8tF.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/nl19sTioWY4IShvakjyRaB3r8tF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aVJrRkEp8FaluktBSYVKPKeFALc.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt19132352",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Crime"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "crime"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 416,
+      "media_id": 416,
+      "title": "Area 51",
+      "imdb_id": "tt1519461",
+      "imdb": "tt1519461",
+      "tmdb_id": 57876,
+      "key": "tt1519461",
+      "year": "2015",
+      "runtime": "1h 31m",
+      "runtime_minutes": 91,
+      "overview": "Three young conspiracy theorists attempt to uncover the mysteries of Area 51, the government's secret location rumored to have hosted encounters with alien beings. What they find at this hidden facility exposes unimaginable secrets.",
+      "poster_path": "/ochcUJTPQSfU5fDMA21y4xoDzeX.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ochcUJTPQSfU5fDMA21y4xoDzeX.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/ochcUJTPQSfU5fDMA21y4xoDzeX.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/ochcUJTPQSfU5fDMA21y4xoDzeX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3SzAsdYAleY3HM3qyAHftcAlYOs.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt1519461",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "R",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Horror",
+        "Mystery",
+        "Science Fiction"
+      ],
+      "genre_slugs": [
+        "horror",
+        "mystery",
+        "science-fiction"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2015-01-01"
+    }
+  ],
+  "found": 27,
+  "page": 1,
+  "per_page": 48,
+  "pages": 1,
+  "took_ms": 2
+}

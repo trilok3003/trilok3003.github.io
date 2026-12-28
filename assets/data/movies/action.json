@@ -1,0 +1,3382 @@
+{
+  "ok": true,
+  "engine": "searchdb",
+  "filter": {
+    "lang": null,
+    "genre": null,
+    "industry": null,
+    "tag": null,
+    "type": null
+  },
+  "items": [
+    {
+      "id": 912,
+      "media_id": 912,
+      "title": "DC",
+      "imdb_id": "tt37501035",
+      "imdb": "tt37501035",
+      "tmdb_id": 1479832,
+      "key": "tt37501035",
+      "year": "2026",
+      "runtime": "2h 22m",
+      "runtime_minutes": 142,
+      "overview": "From avenging his mother’s murder to battling police corruption, Das becomes a fugitive after a deadly heist. Amid a trail of bloodshed and loss, he frees Chandra from a life of exploitation, and she gives him a reason to seek a life beyond violence.",
+      "poster_path": "/8k71CD24GIAmEFgHYRhqFvwbXH8.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/8k71CD24GIAmEFgHYRhqFvwbXH8.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/8k71CD24GIAmEFgHYRhqFvwbXH8.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/8k71CD24GIAmEFgHYRhqFvwbXH8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v7kqufGRDotShPCw53SM7m8t6oc.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt37501035",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Drama",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "action",
+        "drama",
+        "romance"
+      ],
+      "industry_names": [
+        "Kollywood"
+      ],
+      "industry_slugs": [
+        "kollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "SonyLIV",
+        "Sun NXT"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "sonyliv",
+        "sun-nxt"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 892,
+      "media_id": 892,
+      "title": "Cosmic Samson",
+      "imdb_id": "tt39139918",
+      "imdb": "tt39139918",
+      "tmdb_id": 1179380,
+      "key": "tt39139918",
+      "year": "2026",
+      "runtime": "2h 03m",
+      "runtime_minutes": 123,
+      "overview": "Samson Joseph is an aspiring filmmaker, who fails to find a breakthrough in his career. One day, an unexpected event takes place in his life, completely changing his destiny.",
+      "poster_path": "/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ravPP5uoZIHsjp4ed6qw38MSOaw.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt39139918",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "genre_slugs": [
+        "action",
+        "comedy",
+        "fantasy",
+        "science-fiction"
+      ],
+      "industry_names": [
+        "Mollywood"
+      ],
+      "industry_slugs": [
+        "mollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 876,
+      "media_id": 876,
+      "title": "G.O.A.T",
+      "imdb_id": "tt27730178",
+      "imdb": "tt27730178",
+      "tmdb_id": 1649866,
+      "key": "tt27730178",
+      "year": "2026",
+      "runtime": "2h 32m",
+      "runtime_minutes": 152,
+      "overview": "A small-time goon and his friends agree to stage a fake kidnapping for a bride-to-be in exchange for ransom money, but their plan backfires when their hostage proves more dominant than expected.",
+      "poster_path": "/egWyJwnff55sNXqKWciqs0z0hQI.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/egWyJwnff55sNXqKWciqs0z0hQI.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/egWyJwnff55sNXqKWciqs0z0hQI.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/egWyJwnff55sNXqKWciqs0z0hQI.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kUrYzzJ9K8feDwjrkiT5ThbDdCC.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt27730178",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "NR",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "action",
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 874,
+      "media_id": 874,
+      "title": "Hail Mary",
+      "imdb_id": "tt44090225",
+      "imdb": "tt44090225",
+      "tmdb_id": 1704200,
+      "key": "tt44090225",
+      "year": "2026",
+      "runtime": "2h 29m",
+      "runtime_minutes": 149,
+      "overview": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
+      "poster_path": "/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt44090225",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Crime",
+        "Mystery",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "crime",
+        "mystery",
+        "thriller"
+      ],
+      "industry_names": [
+        "Mollywood"
+      ],
+      "industry_slugs": [
+        "mollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 865,
+      "media_id": 865,
+      "title": "Ramabanam",
+      "imdb_id": "tt26324936",
+      "imdb": "tt26324936",
+      "tmdb_id": 1074641,
+      "key": "tt26324936",
+      "year": "2023",
+      "runtime": "2h 23m",
+      "runtime_minutes": 143,
+      "overview": "Years after running away from his pacifist brother Rajaram, Vicky lives as a gangster in Kolkata. When Vicky returns home, Rajaram's organic food business empire is in the doldrums because his rival GK is conspiring against it. Can Vicky save his brother's business in time and teach GK a lesson?",
+      "poster_path": "/gYpJc2TdwJugZF3cG7o7HWwixQy.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/gYpJc2TdwJugZF3cG7o7HWwixQy.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/gYpJc2TdwJugZF3cG7o7HWwixQy.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/gYpJc2TdwJugZF3cG7o7HWwixQy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/q2G2S2p8ySPvJBdQcshEFAHQvY4.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt26324936",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TE"
+      ],
+      "genre_names": [
+        "Action",
+        "Comedy"
+      ],
+      "genre_slugs": [
+        "action",
+        "comedy"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2023-01-01"
+    },
+    {
+      "id": 858,
+      "media_id": 858,
+      "title": "Takkar",
+      "imdb_id": "tt9872558",
+      "imdb": "tt9872558",
+      "tmdb_id": 657731,
+      "key": "tt9872558",
+      "year": "2023",
+      "runtime": "2h 18m",
+      "runtime_minutes": 138,
+      "overview": "Gunz, a youngster has the urge to mint money stumble upon a filthy rich girl Lucky, who believes Money is the cause of all distress in life. How does their life transform together despite all the problems that arise in the form of money, abuse, and power?",
+      "poster_path": "/jEnH2OP8ram32kTaeShZGgkd6zP.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/jEnH2OP8ram32kTaeShZGgkd6zP.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/jEnH2OP8ram32kTaeShZGgkd6zP.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/jEnH2OP8ram32kTaeShZGgkd6zP.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ivHbWkndNzE5bPo1hHhXEmi1SlB.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt9872558",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "TA"
+      ],
+      "languages": [
+        "HI",
+        "TA"
+      ],
+      "genre_names": [
+        "Action",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "action",
+        "romance"
+      ],
+      "industry_names": [
+        "Kollywood"
+      ],
+      "industry_slugs": [
+        "kollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Netflix",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "netflix",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2023-01-01"
+    },
+    {
+      "id": 769,
+      "media_id": 769,
+      "title": "Ananthan Kaadu",
+      "imdb_id": "tt33083436",
+      "imdb": "tt33083436",
+      "tmdb_id": 1326891,
+      "key": "tt33083436",
+      "year": "2026",
+      "runtime": "2h 37m",
+      "runtime_minutes": 157,
+      "overview": "In a turbulent era of intense political unrest, four musical mercenaries rule over dangerous slums, whereupon they navigate complex power dynamics to survive a transformative period in history.",
+      "poster_path": "/a8Ut1fkbqvolWfEIl8Voa1oUsDG.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/a8Ut1fkbqvolWfEIl8Voa1oUsDG.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/a8Ut1fkbqvolWfEIl8Voa1oUsDG.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/a8Ut1fkbqvolWfEIl8Voa1oUsDG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/AvMub4XZABMznZBn7W5fot7ghDS.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt33083436",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML"
+      ],
+      "genre_names": [
+        "Action",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "thriller"
+      ],
+      "industry_names": [
+        "Mollywood"
+      ],
+      "industry_slugs": [
+        "mollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Prime Video",
+        "Lionsgate Play",
+        "Manorama Max"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "prime-video",
+        "lionsgate-play",
+        "manorama-max"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 748,
+      "media_id": 748,
+      "title": "Stalin",
+      "imdb_id": "tt0366180",
+      "imdb": "tt0366180",
+      "tmdb_id": 242911,
+      "key": "tt0366180",
+      "year": "2006",
+      "runtime": "2h 48m",
+      "runtime_minutes": 168,
+      "overview": "Stalin is deeply moved by the suicide of a girl with physical disabilities. As a result, he devises a formula of extending unconditional help to those who need it to establish peace. But things turn complicated in his life with the entry of Home Minister Muddu Krishnayya.",
+      "poster_path": "/wNAEnHMBoVySoBF0SJr0fOsTFg2.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/wNAEnHMBoVySoBF0SJr0fOsTFg2.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/wNAEnHMBoVySoBF0SJr0fOsTFg2.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/wNAEnHMBoVySoBF0SJr0fOsTFg2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ylo7VLYKTGeFSm7s0JbPWXxRIhG.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt0366180",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "U",
+      "langs": [
+        "HI",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TE"
+      ],
+      "genre_names": [
+        "Action",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "action",
+        "drama"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Netflix",
+        "Prime Video",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "netflix",
+        "prime-video",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2006-01-01"
+    },
+    {
+      "id": 745,
+      "media_id": 745,
+      "title": "Paayum Oli Nee Yenakku",
+      "imdb_id": "tt15029754",
+      "imdb": "tt15029754",
+      "tmdb_id": 893514,
+      "key": "tt15029754",
+      "year": "2023",
+      "runtime": "1h 58m",
+      "runtime_minutes": 118,
+      "overview": "A man with partial blindness embarks on a journey to solve the mystery behind his father's death and uncovers a sinister political conspiracy.",
+      "poster_path": "/wR07XZNsWmPGFvitMN1zSk7gFbk.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/wR07XZNsWmPGFvitMN1zSk7gFbk.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/wR07XZNsWmPGFvitMN1zSk7gFbk.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/wR07XZNsWmPGFvitMN1zSk7gFbk.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kNoCrVHYHW5iUZENNDuTs0Cj83B.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt15029754",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Romance",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "romance",
+        "thriller"
+      ],
+      "industry_names": [
+        "Kollywood"
+      ],
+      "industry_slugs": [
+        "kollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "prime-video"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2023-01-01"
+    },
+    {
+      "id": 735,
+      "media_id": 735,
+      "title": "Hanu-Man",
+      "imdb_id": "tt15433956",
+      "imdb": "tt15433956",
+      "tmdb_id": 869760,
+      "key": "tt15433956",
+      "year": "2024",
+      "runtime": "2h 39m",
+      "runtime_minutes": 159,
+      "overview": "In a small village, Hanumanthu, a petty thief, finds a mysterious gem, that gives him god-like powers. Will he succeed in keeping these powers from falling into the wrong hands and save his village?",
+      "poster_path": "/m1zq48rWSXxplzoJR8YtbXWnnHM.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/m1zq48rWSXxplzoJR8YtbXWnnHM.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/m1zq48rWSXxplzoJR8YtbXWnnHM.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/m1zq48rWSXxplzoJR8YtbXWnnHM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/evUpfs4dw7AuZ5k8dkePVMFSg0T.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt15433956",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "genre_slugs": [
+        "action",
+        "comedy",
+        "fantasy"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "JioHotstar",
+        "ZEE5"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "jiohotstar",
+        "zee5"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 733,
+      "media_id": 733,
+      "title": "Salaar: Part 1 - Ceasefire",
+      "imdb_id": "tt13927994",
+      "imdb": "tt13927994",
+      "tmdb_id": 770906,
+      "key": "tt13927994",
+      "year": "2023",
+      "runtime": "2h 55m",
+      "runtime_minutes": 175,
+      "overview": "The fate of a violently contested kingdom hangs on the fraught bond between two friends-turned-foes.",
+      "poster_path": "/wjyUcWRVvXaZQ4iahA3TNvrsDls.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/wjyUcWRVvXaZQ4iahA3TNvrsDls.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/wjyUcWRVvXaZQ4iahA3TNvrsDls.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/wjyUcWRVvXaZQ4iahA3TNvrsDls.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/xtOCTmGemASooRkAxRorYODig1p.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt13927994",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "action",
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Netflix",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "netflix",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2023-01-01"
+    },
+    {
+      "id": 728,
+      "media_id": 728,
+      "title": "Siren",
+      "imdb_id": "tt21935200",
+      "imdb": "tt21935200",
+      "tmdb_id": 1019232,
+      "key": "tt21935200",
+      "year": "2024",
+      "runtime": "2h 34m",
+      "runtime_minutes": 154,
+      "overview": "After being in jail for 14 years, Thilagavarman gets out of prison on parole. A cat-and-mouse chase unfolds as Nandhini, a tainted police officer zeroes in on him as suspect in a spate of murders",
+      "poster_path": "/gpHjWVPf8h8i40zOLBWKbkZGvW5.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/gpHjWVPf8h8i40zOLBWKbkZGvW5.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/gpHjWVPf8h8i40zOLBWKbkZGvW5.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/gpHjWVPf8h8i40zOLBWKbkZGvW5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/d6UCTzWPV3BJap5OB9kE45gdAVQ.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt21935200",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "15",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "crime",
+        "thriller"
+      ],
+      "industry_names": [
+        "Kollywood"
+      ],
+      "industry_slugs": [
+        "kollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 727,
+      "media_id": 727,
+      "title": "O.M: Operation Mole",
+      "imdb_id": "tt34515768",
+      "imdb": "tt34515768",
+      "tmdb_id": 1384528,
+      "key": "tt34515768",
+      "year": "2026",
+      "runtime": "2h 58m",
+      "runtime_minutes": 178,
+      "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
+      "poster_path": "/mDZvQNZbDe61PVkx6jTRWh1I4OQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/mDZvQNZbDe61PVkx6jTRWh1I4OQ.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/mDZvQNZbDe61PVkx6jTRWh1I4OQ.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/mDZvQNZbDe61PVkx6jTRWh1I4OQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wG2KOxljS6wG5J1s6PGkIPhRLSV.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt34515768",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "crime",
+        "thriller"
+      ],
+      "industry_names": [
+        "Kollywood"
+      ],
+      "industry_slugs": [
+        "kollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 726,
+      "media_id": 726,
+      "title": "Naa Saami Ranga",
+      "imdb_id": "tt23790602",
+      "imdb": "tt23790602",
+      "tmdb_id": 1171096,
+      "key": "tt23790602",
+      "year": "2024",
+      "runtime": "2h 23m",
+      "runtime_minutes": 143,
+      "overview": "Three brothers brought together by chance navigate their love lives while jealousy from village elders brews.",
+      "poster_path": "/4xwNsmT0XPFF0Ssa7kB6FR1MZRz.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/4xwNsmT0XPFF0Ssa7kB6FR1MZRz.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/4xwNsmT0XPFF0Ssa7kB6FR1MZRz.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/4xwNsmT0XPFF0Ssa7kB6FR1MZRz.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4LQlyIkccYkCoLAu198EdFqkeY7.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt23790602",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "KN"
+      ],
+      "genre_names": [
+        "Action"
+      ],
+      "genre_slugs": [
+        "action"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Prime Video",
+        "JioHotstar",
+        "MX Player"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "prime-video",
+        "jiohotstar",
+        "mx-player"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 725,
+      "media_id": 725,
+      "title": "iSmart Shankar",
+      "imdb_id": "tt9558468",
+      "imdb": "tt9558468",
+      "tmdb_id": 609108,
+      "key": "tt9558468",
+      "year": "2019",
+      "runtime": "2h 21m",
+      "runtime_minutes": 141,
+      "overview": "A contract killer goes on the run after eliminating a target and eventually finds himself linked to a slain cop whose memory is transferred to his brain.",
+      "poster_path": "/9jZjnhm1SpceX4KKLOR2S8YMHCQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/9jZjnhm1SpceX4KKLOR2S8YMHCQ.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/9jZjnhm1SpceX4KKLOR2S8YMHCQ.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/9jZjnhm1SpceX4KKLOR2S8YMHCQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/502HwO1QYns35paqbBf03DnVsO5.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt9558468",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Action",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "science-fiction",
+        "thriller"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Prime Video",
+        "JioHotstar",
+        "ZEE5"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "prime-video",
+        "jiohotstar",
+        "zee5"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2019-01-01"
+    },
+    {
+      "id": 719,
+      "media_id": 719,
+      "title": "Bhogi",
+      "imdb_id": "tt33056753",
+      "imdb": "tt33056753",
+      "tmdb_id": 1450342,
+      "key": "tt33056753",
+      "year": "2026",
+      "runtime": "2h 34m",
+      "runtime_minutes": 154,
+      "overview": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
+      "poster_path": "/uxHWjikvXrrIKwovfOBE3W3dPFY.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/uxHWjikvXrrIKwovfOBE3W3dPFY.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/uxHWjikvXrrIKwovfOBE3W3dPFY.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/uxHWjikvXrrIKwovfOBE3W3dPFY.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4osberDmqjznGiwm6jjaw9AXejw.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt33056753",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "action",
+        "drama"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "prime-video"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 715,
+      "media_id": 715,
+      "title": "Itllu Arjuna",
+      "imdb_id": "tt39131708",
+      "imdb": "tt39131708",
+      "tmdb_id": 1440539,
+      "key": "tt39131708",
+      "year": "2026",
+      "runtime": "2h 44m",
+      "runtime_minutes": 164,
+      "overview": "A speech-impaired Arjun finds love in Keerthi, while trying to escape his past — until an unexpected encounter draws him into a massive criminal plot.",
+      "poster_path": "/305TOBJYCjuZriRu9FrbRHOprPX.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/305TOBJYCjuZriRu9FrbRHOprPX.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/305TOBJYCjuZriRu9FrbRHOprPX.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/305TOBJYCjuZriRu9FrbRHOprPX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/w2wlWZwPeQFGpSlkOv7RPFjNFPg.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt39131708",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Romance",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "romance",
+        "thriller"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 710,
+      "media_id": 710,
+      "title": "John Doe",
+      "imdb_id": "tt49855692",
+      "imdb": "tt49855692",
+      "tmdb_id": 1655020,
+      "key": "tt49855692",
+      "year": "2026",
+      "runtime": "2h 29m",
+      "runtime_minutes": 149,
+      "overview": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
+      "poster_path": "/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/phqVN0jRiLT8PqYc7TUqQ6HrGBx.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt49855692",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "16",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Mystery",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "mystery",
+        "thriller"
+      ],
+      "industry_names": [
+        "Kollywood"
+      ],
+      "industry_slugs": [
+        "kollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 706,
+      "media_id": 706,
+      "title": "Bond Ravi",
+      "imdb_id": "tt28377779",
+      "imdb": "tt28377779",
+      "tmdb_id": 1726225,
+      "key": "tt28377779",
+      "year": "2022",
+      "runtime": "2h 24m",
+      "runtime_minutes": 144,
+      "overview": "It's a social story, hero is living a life in prison, unexpectedly the hero becomes acquainted with the heroine, then hero gets realises what life means. after hero releasing from prison he is dreaming of a new life with a heroine.",
+      "poster_path": "/7Vqpg1NPsCLYV4wygPm0SncK90N.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/7Vqpg1NPsCLYV4wygPm0SncK90N.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/7Vqpg1NPsCLYV4wygPm0SncK90N.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/7Vqpg1NPsCLYV4wygPm0SncK90N.jpg",
+      "backdrop": null,
+      "media_type": "movie",
+      "watch": "/watch/tt28377779",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Action",
+        "Drama",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "action",
+        "drama",
+        "romance"
+      ],
+      "industry_names": [
+        "Sandalwood"
+      ],
+      "industry_slugs": [
+        "sandalwood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2022-01-01"
+    },
+    {
+      "id": 675,
+      "media_id": 675,
+      "title": "Kalki 2898-AD",
+      "imdb_id": "tt12735488",
+      "imdb": "tt12735488",
+      "tmdb_id": 801688,
+      "key": "tt12735488",
+      "year": "2024",
+      "runtime": "2h 56m",
+      "runtime_minutes": 176,
+      "overview": "In the year 2898 AD, around 6000 years after Kurukshetra war, Ashwatthama gears up for his final battle of redemption at the sign of hope in a dystopian world and Bhairava, a wisecracking and self-interested bounty hunter, tired of the perilous life becomes the hurdle in the process.",
+      "poster_path": "/nUHY5fxS1T5HdsWTu5kgdB3f737.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/nUHY5fxS1T5HdsWTu5kgdB3f737.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/nUHY5fxS1T5HdsWTu5kgdB3f737.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/nUHY5fxS1T5HdsWTu5kgdB3f737.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/seAIZLEq2Il2psjMUREDbSdRmbu.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt12735488",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "genre_slugs": [
+        "action",
+        "drama",
+        "fantasy",
+        "science-fiction"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Netflix",
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "netflix",
+        "prime-video"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 667,
+      "media_id": 667,
+      "title": "Bhimaa",
+      "imdb_id": "tt26997803",
+      "imdb": "tt26997803",
+      "tmdb_id": 1226886,
+      "key": "tt26997803",
+      "year": "2024",
+      "runtime": "2h 21m",
+      "runtime_minutes": 141,
+      "overview": "When mysterious occurrences plague a closed Shiva temple at Mahendragiri, a fearless and dynamic cop Bhimaa quests to unravel and confront the sinister truth hidden in the shadows and the revelations behind strange happenings in the village, supported by spirits.",
+      "poster_path": "/fdaob8wA5SkeGnKA0LrpWb14TFy.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/fdaob8wA5SkeGnKA0LrpWb14TFy.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/fdaob8wA5SkeGnKA0LrpWb14TFy.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/fdaob8wA5SkeGnKA0LrpWb14TFy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uqkFwYwFicbh9F5MbHNnp5kKmFH.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt26997803",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML"
+      ],
+      "genre_names": [
+        "Action",
+        "Fantasy"
+      ],
+      "genre_slugs": [
+        "action",
+        "fantasy"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Prime Video",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "prime-video",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 661,
+      "media_id": 661,
+      "title": "Pani",
+      "imdb_id": "tt29461220",
+      "imdb": "tt29461220",
+      "tmdb_id": 1194788,
+      "key": "tt29461220",
+      "year": "2024",
+      "runtime": "2h 21m",
+      "runtime_minutes": 141,
+      "overview": "When the peaceful married life of a couple is unexpectedly disrupted by two youngsters with criminal inclination, the trials and tribulations connect the mobster lives of Thrissur by becoming a part of vengeance.",
+      "poster_path": "/tyA6vAbkh6NaqUIB0o7utHEZBKc.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tyA6vAbkh6NaqUIB0o7utHEZBKc.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/tyA6vAbkh6NaqUIB0o7utHEZBKc.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/tyA6vAbkh6NaqUIB0o7utHEZBKc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mTSnlAlRB5nDWeh3W1ZRFzj8AMg.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt29461220",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "ML"
+      ],
+      "languages": [
+        "HI",
+        "ML"
+      ],
+      "genre_names": [
+        "Action",
+        "Crime"
+      ],
+      "genre_slugs": [
+        "action",
+        "crime"
+      ],
+      "industry_names": [
+        "Mollywood"
+      ],
+      "industry_slugs": [
+        "mollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "SonyLIV"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "sonyliv"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 660,
+      "media_id": 660,
+      "title": "Bagheera",
+      "imdb_id": "tt15380608",
+      "imdb": "tt15380608",
+      "tmdb_id": 777292,
+      "key": "tt15380608",
+      "year": "2024",
+      "runtime": "2h 38m",
+      "runtime_minutes": 158,
+      "overview": "Dismayed by corruption and violence, a virtuous police officer becomes a masked vigilante to dliver lethal justice to criminals and crooked cops alike.",
+      "poster_path": "/1oyfAHvzk95XCHdQDFvpYgqvLUd.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1oyfAHvzk95XCHdQDFvpYgqvLUd.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/1oyfAHvzk95XCHdQDFvpYgqvLUd.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/1oyfAHvzk95XCHdQDFvpYgqvLUd.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/r9GXAvybRDx613LzNRnZAPJyjrI.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt15380608",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Adventure"
+      ],
+      "genre_slugs": [
+        "action",
+        "adventure"
+      ],
+      "industry_names": [
+        "Sandalwood"
+      ],
+      "industry_slugs": [
+        "sandalwood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Netflix",
+        "JioHotstar",
+        "MX Player"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "netflix",
+        "jiohotstar",
+        "mx-player"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 657,
+      "media_id": 657,
+      "title": "Kanguva",
+      "imdb_id": "tt22036406",
+      "imdb": "tt22036406",
+      "tmdb_id": 622792,
+      "key": "tt22036406",
+      "year": "2024",
+      "runtime": "2h 34m",
+      "runtime_minutes": 154,
+      "overview": "A bounty hunter in present day, learns about his previous life as a legendary warrior, when fate unites him with a mutant kid.",
+      "poster_path": "/lycbTFBXqFN1kMdPEsnAFutKEEy.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/lycbTFBXqFN1kMdPEsnAFutKEEy.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/lycbTFBXqFN1kMdPEsnAFutKEEy.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/lycbTFBXqFN1kMdPEsnAFutKEEy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ca47C8bN8mIVuszfSyyQDWDxEo5.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt22036406",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Fantasy",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "fantasy",
+        "thriller"
+      ],
+      "industry_names": [
+        "Kollywood"
+      ],
+      "industry_slugs": [
+        "kollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Prime Video",
+        "JioHotstar",
+        "MX Player"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "prime-video",
+        "jiohotstar",
+        "mx-player"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 648,
+      "media_id": 648,
+      "title": "Marco",
+      "imdb_id": "tt29383379",
+      "imdb": "tt29383379",
+      "tmdb_id": 1186350,
+      "key": "tt29383379",
+      "year": "2024",
+      "runtime": "2h 25m",
+      "runtime_minutes": 145,
+      "overview": "The adoptive son of the Adattu family, Marco, sets off on a ruthless quest for vengeance after his brother is brutally murdered, finding only betrayal, loss and unimaginable brutality at every step.",
+      "poster_path": "/il3ao5gcF6fZNqo1o9o7lusmEyU.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/il3ao5gcF6fZNqo1o9o7lusmEyU.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/il3ao5gcF6fZNqo1o9o7lusmEyU.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/il3ao5gcF6fZNqo1o9o7lusmEyU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/a6RkQIOZ6wThQOEDv6lHsfH53hD.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt29383379",
+      "has_imax": false,
+      "quality": "4K",
+      "age_rating": "A",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "crime",
+        "thriller"
+      ],
+      "industry_names": [
+        "Mollywood"
+      ],
+      "industry_slugs": [
+        "mollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Prime Video",
+        "JioHotstar",
+        "SonyLIV"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "prime-video",
+        "jiohotstar",
+        "sonyliv"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p",
+        "2160p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 647,
+      "media_id": 647,
+      "title": "Vikram",
+      "imdb_id": "tt9179430",
+      "imdb": "tt9179430",
+      "tmdb_id": 743563,
+      "key": "tt9179430",
+      "year": "2022",
+      "runtime": "2h 54m",
+      "runtime_minutes": 174,
+      "overview": "Amar is assigned to investigate a case of serial killings. When Amar investigates the case, he realizes it is not what it seems to be and following down this path will lead to nothing but war between everyone involved.",
+      "poster_path": "/774UV1aCURb4s4JfEFg3IEMu5Zj.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/774UV1aCURb4s4JfEFg3IEMu5Zj.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/774UV1aCURb4s4JfEFg3IEMu5Zj.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/774UV1aCURb4s4JfEFg3IEMu5Zj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dkIX4dSMuVqjfrPGunBJUR7K3LQ.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt9179430",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "crime",
+        "thriller"
+      ],
+      "industry_names": [
+        "Kollywood"
+      ],
+      "industry_slugs": [
+        "kollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2022-01-01"
+    },
+    {
+      "id": 646,
+      "media_id": 646,
+      "title": "Game Changer",
+      "imdb_id": "tt14209618",
+      "imdb": "tt14209618",
+      "tmdb_id": 811944,
+      "key": "tt14209618",
+      "year": "2025",
+      "runtime": "2h 44m",
+      "runtime_minutes": 164,
+      "overview": "Ram, a newly appointed district collector, takes charge in a city in Andhra Pradesh and immediately confronts the deeply entrenched corruption and inefficiency plaguing the government. Determined to bring reforms, he initiates sweeping changes, sparking a fierce conflict with a powerful state Minister.",
+      "poster_path": "/qtOGsZoLW7QceqKmsOy5nSM6Aik.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/qtOGsZoLW7QceqKmsOy5nSM6Aik.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/qtOGsZoLW7QceqKmsOy5nSM6Aik.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/qtOGsZoLW7QceqKmsOy5nSM6Aik.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aBw406SvghTKV6CTK9t84Bo9Xik.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt14209618",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 13+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "action",
+        "drama"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Prime Video",
+        "ZEE5"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "prime-video",
+        "zee5"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 639,
+      "media_id": 639,
+      "title": "Bromance",
+      "imdb_id": "tt32135710",
+      "imdb": "tt32135710",
+      "tmdb_id": 1274225,
+      "key": "tt32135710",
+      "year": "2025",
+      "runtime": "2h 19m",
+      "runtime_minutes": 139,
+      "overview": "Binto teams up with his brother's friends for a thrilling adventure to find him, leading to unexpected twists, discoveries, and unforgettable moments.",
+      "poster_path": "/2xzgtY0d7xbqeTWdF3tDgd5WeVM.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/2xzgtY0d7xbqeTWdF3tDgd5WeVM.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/2xzgtY0d7xbqeTWdF3tDgd5WeVM.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/2xzgtY0d7xbqeTWdF3tDgd5WeVM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kTx0OshQyYMMJ8EtWwV9DDKNf0R.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt32135710",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "U",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML"
+      ],
+      "genre_names": [
+        "Action",
+        "Comedy"
+      ],
+      "genre_slugs": [
+        "action",
+        "comedy"
+      ],
+      "industry_names": [
+        "Mollywood"
+      ],
+      "industry_slugs": [
+        "mollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "SonyLIV"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "sonyliv"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 636,
+      "media_id": 636,
+      "title": "L2: Empuraan",
+      "imdb_id": "tt10505918",
+      "imdb": "tt10505918",
+      "tmdb_id": 627336,
+      "key": "tt10505918",
+      "year": "2025",
+      "runtime": "2h 59m",
+      "runtime_minutes": 179,
+      "overview": "Five years after becoming Chief Minister of Kerala, Jathin Ramdas' move to align with communal forces led by Balraj 'Baba' Bajrangi, triggers Stephen Nedumpally aka Khureshi Ab'raam to return with his Man Friday Zayed Masood to save his home state and settle scores.",
+      "poster_path": "/rlK1u6zJp8AJ93XX8dgiZVsE5w8.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/rlK1u6zJp8AJ93XX8dgiZVsE5w8.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/rlK1u6zJp8AJ93XX8dgiZVsE5w8.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/rlK1u6zJp8AJ93XX8dgiZVsE5w8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4Lfm6aH9qik1SN9N7hKfwohCdHB.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt10505918",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "crime",
+        "thriller"
+      ],
+      "industry_names": [
+        "Mollywood"
+      ],
+      "industry_slugs": [
+        "mollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 635,
+      "media_id": 635,
+      "title": "HIT: The Third Case",
+      "imdb_id": "tt23804696",
+      "imdb": "tt23804696",
+      "tmdb_id": 1060046,
+      "key": "tt23804696",
+      "year": "2025",
+      "runtime": "2h 37m",
+      "runtime_minutes": 157,
+      "overview": "The Homicide Intervention Team (HIT) sends ruthless police officer Arjun Sarkaar to find a group of killers and stop their grisly murder spree.",
+      "poster_path": "/wT9tGyFol4RBwkjESXUWeBdnLJn.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/wT9tGyFol4RBwkjESXUWeBdnLJn.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/wT9tGyFol4RBwkjESXUWeBdnLJn.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/wT9tGyFol4RBwkjESXUWeBdnLJn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/xzpXvyetmrdR3NSRN9uy0xO3lR1.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt23804696",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "crime",
+        "thriller"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 633,
+      "media_id": 633,
+      "title": "Thudarum",
+      "imdb_id": "tt31969600",
+      "imdb": "tt31969600",
+      "tmdb_id": 1261125,
+      "key": "tt31969600",
+      "year": "2025",
+      "runtime": "2h 44m",
+      "runtime_minutes": 164,
+      "overview": "A taxi driver finds himself embroiled in a dangerous conspiracy after his car is confiscated by a corrupt police officer.",
+      "poster_path": "/uOTDBabtxHA6szYKQNQe9Y7rFlv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/uOTDBabtxHA6szYKQNQe9Y7rFlv.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/uOTDBabtxHA6szYKQNQe9Y7rFlv.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/uOTDBabtxHA6szYKQNQe9Y7rFlv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/q6tHgBlYpesjUL9NumNoGpePaGT.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt31969600",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Drama",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "drama",
+        "thriller"
+      ],
+      "industry_names": [
+        "Mollywood"
+      ],
+      "industry_slugs": [
+        "mollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 632,
+      "media_id": 632,
+      "title": "Retro",
+      "imdb_id": "tt31945132",
+      "imdb": "tt31945132",
+      "tmdb_id": 1265827,
+      "key": "tt31945132",
+      "year": "2025",
+      "runtime": "2h 42m",
+      "runtime_minutes": 162,
+      "overview": "A man with a violent past seeks a fresh start, but the life he left behind resurfaces, forcing him to face old conflicts and redefine his future.",
+      "poster_path": "/505IHyFUTxvim6LZmn9TMkOjkqr.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/505IHyFUTxvim6LZmn9TMkOjkqr.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/505IHyFUTxvim6LZmn9TMkOjkqr.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/505IHyFUTxvim6LZmn9TMkOjkqr.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uOMPw7eXTbBr1NkH60YtI6hrsKs.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt31945132",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Drama",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "action",
+        "drama",
+        "romance"
+      ],
+      "industry_names": [
+        "Kollywood"
+      ],
+      "industry_slugs": [
+        "kollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 629,
+      "media_id": 629,
+      "title": "Narivetta",
+      "imdb_id": "tt28479285",
+      "imdb": "tt28479285",
+      "tmdb_id": 936667,
+      "key": "tt28479285",
+      "year": "2025",
+      "runtime": "2h 19m",
+      "runtime_minutes": 139,
+      "overview": "A police officer uncovers a conspiracy based around state-sanctioned violence against victimized villagers.",
+      "poster_path": "/3xhdWk6y5hVUAOhW7MsBMA7wb10.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3xhdWk6y5hVUAOhW7MsBMA7wb10.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/3xhdWk6y5hVUAOhW7MsBMA7wb10.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/3xhdWk6y5hVUAOhW7MsBMA7wb10.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dMgF7mMbZO6ogxI4teciz5203UV.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt28479285",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "action",
+        "drama"
+      ],
+      "industry_names": [
+        "Mollywood"
+      ],
+      "industry_slugs": [
+        "mollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "SonyLIV"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "sonyliv"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 587,
+      "media_id": 587,
+      "title": "Thammudu",
+      "imdb_id": "tt27235882",
+      "imdb": "tt27235882",
+      "tmdb_id": 1263029,
+      "key": "tt27235882",
+      "year": "2025",
+      "runtime": "2h 31m",
+      "runtime_minutes": 151,
+      "overview": "A troubled man reunites with his sister to protect her and a group of villagers from the brutal plans of a violent criminal businessman.",
+      "poster_path": "/5rhjx4KLaLrZNxzsBY8j8U6Pntu.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/5rhjx4KLaLrZNxzsBY8j8U6Pntu.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/5rhjx4KLaLrZNxzsBY8j8U6Pntu.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/5rhjx4KLaLrZNxzsBY8j8U6Pntu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/2m8zoc7iL1MiWP2FuPiyQvTSBtE.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt27235882",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "action",
+        "drama"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Netflix",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "netflix",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 586,
+      "media_id": 586,
+      "title": "Maargan",
+      "imdb_id": "tt33949346",
+      "imdb": "tt33949346",
+      "tmdb_id": 1425641,
+      "key": "tt33949346",
+      "year": "2025",
+      "runtime": "2h 12m",
+      "runtime_minutes": 132,
+      "overview": "ADGP Dhruv, a seasoned high-ranking police officer haunted by a tragic past, grapples with a labyrinthine case, where every clue unearths a darker secret. As he uncovers clues linking to a mysterious swimmer, he races against time to stop a cunning serial killer driven by dark secrets.",
+      "poster_path": "/sgNetedu19Ar9LkUXGNheh9NL1D.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/sgNetedu19Ar9LkUXGNheh9NL1D.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/sgNetedu19Ar9LkUXGNheh9NL1D.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/sgNetedu19Ar9LkUXGNheh9NL1D.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sTwYXYIw79TlBKRQ7Cdzev28vSQ.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt33949346",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Crime",
+        "Mystery",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "crime",
+        "mystery",
+        "thriller"
+      ],
+      "industry_names": [
+        "Kollywood"
+      ],
+      "industry_slugs": [
+        "kollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Prime Video",
+        "JioHotstar",
+        "Sun NXT"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "prime-video",
+        "jiohotstar",
+        "sun-nxt"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 576,
+      "media_id": 576,
+      "title": "Coolie",
+      "imdb_id": "tt27441481",
+      "imdb": "tt27441481",
+      "tmdb_id": 1153399,
+      "key": "tt27441481",
+      "year": "2025",
+      "runtime": "2h 50m",
+      "runtime_minutes": 170,
+      "overview": "Deva, once living a quiet life, is shaken when his close friend dies under suspicious circumstances. Determined to uncover the truth, he infiltrates a powerful gang operating in the shadows. As he investigates, Deva becomes entangled in a dangerous web of crime, betrayal, and secrets from his own past, forcing him to confront powerful enemies while protecting the ones he loves.",
+      "poster_path": "/kr36awqmziEI5mfUElsHB0pj9zP.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/kr36awqmziEI5mfUElsHB0pj9zP.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/kr36awqmziEI5mfUElsHB0pj9zP.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/kr36awqmziEI5mfUElsHB0pj9zP.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/btBN7iV1CT1R3sbMzPF0iz8nbnn.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt27441481",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "crime",
+        "thriller"
+      ],
+      "industry_names": [
+        "Kollywood"
+      ],
+      "industry_slugs": [
+        "kollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "prime-video"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 574,
+      "media_id": 574,
+      "title": "They Call Him OG",
+      "imdb_id": "tt24060892",
+      "imdb": "tt24060892",
+      "tmdb_id": 1080365,
+      "key": "tt24060892",
+      "year": "2025",
+      "runtime": "2h 35m",
+      "runtime_minutes": 155,
+      "overview": "Trained to fight in Japan, a man's peaceful life in exile abruptly ends when trouble pulls him back to Mumbai to help those he swore to protect.",
+      "poster_path": "/oWOJ4VMyF92IEcTmrQO0xFDqeyk.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/oWOJ4VMyF92IEcTmrQO0xFDqeyk.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/oWOJ4VMyF92IEcTmrQO0xFDqeyk.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/oWOJ4VMyF92IEcTmrQO0xFDqeyk.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/lBJR69jrQ8I84irRexFfO70v0EA.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt24060892",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "thriller"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 572,
+      "media_id": 572,
+      "title": "Shakthi Thirumagan",
+      "imdb_id": "tt35624287",
+      "imdb": "tt35624287",
+      "tmdb_id": 1425630,
+      "key": "tt35624287",
+      "year": "2025",
+      "runtime": "2h 37m",
+      "runtime_minutes": 157,
+      "overview": "A tribal woman is brutally assaulted and killed. Her newborn is mercilessly abandoned in a dump yard, left to die. But fate intervenes — an old man discovers the infant and decides to raise him as his own. The child, named Kittu,After the old man’s death, Kittu is left to fend for himself,determined to confront his mother’s killer.",
+      "poster_path": "/eKMNqfF6BJZ47O7OklrMgZ5r6T.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/eKMNqfF6BJZ47O7OklrMgZ5r6T.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/eKMNqfF6BJZ47O7OklrMgZ5r6T.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/eKMNqfF6BJZ47O7OklrMgZ5r6T.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/A4IZqRHc1I8BshxP5OIpwsDQCTd.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt35624287",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Drama",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "drama",
+        "thriller"
+      ],
+      "industry_names": [
+        "Kollywood"
+      ],
+      "industry_slugs": [
+        "kollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Prime Video",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "prime-video",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 569,
+      "media_id": 569,
+      "title": "Idli Kadai",
+      "imdb_id": "tt33029024",
+      "imdb": "tt33029024",
+      "tmdb_id": 1323880,
+      "key": "tt33029024",
+      "year": "2025",
+      "runtime": "2h 27m",
+      "runtime_minutes": 147,
+      "overview": "A simple man's search for success leads him to rediscover his roots.",
+      "poster_path": "/uICOfoSskKVy8OlwHDBereZPDnQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/uICOfoSskKVy8OlwHDBereZPDnQ.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/uICOfoSskKVy8OlwHDBereZPDnQ.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/uICOfoSskKVy8OlwHDBereZPDnQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mXRzeWQXDdfPuT9KckNjSdiWo6Z.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt33029024",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "U",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "action",
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "Kollywood"
+      ],
+      "industry_slugs": [
+        "kollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 566,
+      "media_id": 566,
+      "title": "Mirai",
+      "imdb_id": "tt30858568",
+      "imdb": "tt30858568",
+      "tmdb_id": 1222479,
+      "key": "tt30858568",
+      "year": "2025",
+      "runtime": "2h 46m",
+      "runtime_minutes": 166,
+      "overview": "Following the historic Kalinga battle, where King Ashoka of the Maurya dynasty emerged as the winner, he chose to walk the path of peace instead of continuing warfare. Yet, the kingdom appointed nine warriors to protect some ancient scriptures rumored to have the ability to make someone divine or godlike.",
+      "poster_path": "/28mjgY8UHW96JtOmpgc9lZt5ZFq.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/28mjgY8UHW96JtOmpgc9lZt5ZFq.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/28mjgY8UHW96JtOmpgc9lZt5ZFq.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/28mjgY8UHW96JtOmpgc9lZt5ZFq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1Xw1Gh4XTWwrkIIISOGFBMPvO8.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt30858568",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "genre_slugs": [
+        "action",
+        "adventure",
+        "fantasy"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 565,
+      "media_id": 565,
+      "title": "Lokah Chapter 1: Chandra",
+      "imdb_id": "tt33372494",
+      "imdb": "tt33372494",
+      "tmdb_id": 1290190,
+      "key": "tt33372494",
+      "year": "2025",
+      "runtime": "2h 31m",
+      "runtime_minutes": 151,
+      "overview": "The story follows Chandra, a mysterious, goth-influenced woman who has just moved to Bangalore and begins working night shifts at a café. Across the road from her apartment live Sunny and Venu, two aimless bachelors. Sunny becomes infatuated with Chandra, observing her odd routines, strange visitors, and reclusive nature. Their dynamic changes when Sunny gets a glimpse of Chandra in her act.",
+      "poster_path": "/nRn6is4m5sikO1rSoCoRT2rYtXB.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/nRn6is4m5sikO1rSoCoRT2rYtXB.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/nRn6is4m5sikO1rSoCoRT2rYtXB.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/nRn6is4m5sikO1rSoCoRT2rYtXB.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tkRZ8BpIlvQIFBQWwEHuAlxczyb.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt33372494",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "genre_slugs": [
+        "action",
+        "adventure",
+        "fantasy"
+      ],
+      "industry_names": [
+        "Mollywood"
+      ],
+      "industry_slugs": [
+        "mollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 550,
+      "media_id": 550,
+      "title": "Dear Comrade",
+      "imdb_id": "tt8388508",
+      "imdb": "tt8388508",
+      "tmdb_id": 563604,
+      "key": "tt8388508",
+      "year": "2019",
+      "runtime": "2h 02m",
+      "runtime_minutes": 122,
+      "overview": "A hot-blooded student union leader falls for a state-level cricketer but his anger management issues and violent streak threatens to derail their love story .",
+      "poster_path": "/wEDh02aLl2fkCXi25V4MOOuEuWF.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/wEDh02aLl2fkCXi25V4MOOuEuWF.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/wEDh02aLl2fkCXi25V4MOOuEuWF.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/wEDh02aLl2fkCXi25V4MOOuEuWF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sSoMpYjqECgC74a3HAwdBVxFs6H.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt8388508",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML"
+      ],
+      "genre_names": [
+        "Action",
+        "Drama",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "action",
+        "drama",
+        "romance"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Prime Video",
+        "JioHotstar",
+        "Sun NXT"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "prime-video",
+        "jiohotstar",
+        "sun-nxt"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2019-01-01"
+    },
+    {
+      "id": 547,
+      "media_id": 547,
+      "title": "Shambhala",
+      "imdb_id": "tt34159694",
+      "imdb": "tt34159694",
+      "tmdb_id": 1558468,
+      "key": "tt34159694",
+      "year": "2025",
+      "runtime": "2h 23m",
+      "runtime_minutes": 143,
+      "overview": "When a meteor crashes into the highly superstitious village of Shambhala in the 1980s, strange supernatural events unfold, forcing an atheist scientist to face an ancient horror-one that science can't explain or escape.",
+      "poster_path": "/toCKv7aKlAzYh0vyrrBZjuWGIMD.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/toCKv7aKlAzYh0vyrrBZjuWGIMD.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/toCKv7aKlAzYh0vyrrBZjuWGIMD.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/toCKv7aKlAzYh0vyrrBZjuWGIMD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1zo8aW25goAHkFB9DaWHp0aYb2v.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt34159694",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "",
+      "langs": [
+        "HI",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TE"
+      ],
+      "genre_names": [
+        "Action",
+        "Horror",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "horror",
+        "thriller"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 546,
+      "media_id": 546,
+      "title": "24",
+      "imdb_id": "tt4981966",
+      "imdb": "tt4981966",
+      "tmdb_id": 368006,
+      "key": "tt4981966",
+      "year": "2016",
+      "runtime": "2h 44m",
+      "runtime_minutes": 164,
+      "overview": "Scientist turned Entrepreneur Dr. Sethuraman tries to safeguard his newly invented time travel device from falling into the hands of his Evil Twin Brother Aathreya.",
+      "poster_path": "/8d8TTADw3p75Zr4ypNWD66oqUXI.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/8d8TTADw3p75Zr4ypNWD66oqUXI.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/8d8TTADw3p75Zr4ypNWD66oqUXI.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/8d8TTADw3p75Zr4ypNWD66oqUXI.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7SaemP7orK8rREdl7MpATNQ3szY.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt4981966",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "U",
+      "langs": [
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Action",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "science-fiction",
+        "thriller"
+      ],
+      "industry_names": [
+        "Kollywood"
+      ],
+      "industry_slugs": [
+        "kollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2016-01-01"
+    },
+    {
+      "id": 545,
+      "media_id": 545,
+      "title": "DJ: Duvvada Jagannadham",
+      "imdb_id": "tt6734984",
+      "imdb": "tt6734984",
+      "tmdb_id": 443635,
+      "key": "tt6734984",
+      "year": "2017",
+      "runtime": "2h 40m",
+      "runtime_minutes": 160,
+      "overview": "A righteous young man who helps everyone gain their rightful justice, gets recruited as an undercover agent to work on a high profile case that involves a crime lord working for a corrupt minister who also happens to be the father of his romantic interest.",
+      "poster_path": "/vmiod4WM55FwiAbeOBMUsbtdqFf.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/vmiod4WM55FwiAbeOBMUsbtdqFf.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/vmiod4WM55FwiAbeOBMUsbtdqFf.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/vmiod4WM55FwiAbeOBMUsbtdqFf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/abq48bdLuMQ9HXRqTEwCDryluJ9.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt6734984",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TE"
+      ],
+      "genre_names": [
+        "Action",
+        "Comedy"
+      ],
+      "genre_slugs": [
+        "action",
+        "comedy"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "JioHotstar",
+        "ZEE5",
+        "Manorama Max",
+        "Chaupal"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "jiohotstar",
+        "zee5",
+        "manorama-max",
+        "chaupal"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2017-01-01"
+    },
+    {
+      "id": 544,
+      "media_id": 544,
+      "title": "Hide N Seek",
+      "imdb_id": "tt33088719",
+      "imdb": "tt33088719",
+      "tmdb_id": 1355588,
+      "key": "tt33088719",
+      "year": "2024",
+      "runtime": "2h 14m",
+      "runtime_minutes": 134,
+      "overview": "When a chilling pattern emerges, Vaishnavi's relentless pursuit of justice leads her to uncover a sinister pattern connecting the seemingly unrelated murders. Anonymous Warnings As the investigation intensifies, Vaishnavi receives another cryptic file, predicting yet another murder on the horizon. Race Against Time Racing against the clock, Vaishnavi follows leads to the latest crime scene, discovering an unimaginable tragedy that shatters Shiva's world. With every twist and turn, the narrative spirals into a labyrinth of hidden motives, hidden alliances, and buried secrets.",
+      "poster_path": "/cYSekNhfPK3bMnkgBQAmMSBlMsm.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/cYSekNhfPK3bMnkgBQAmMSBlMsm.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/cYSekNhfPK3bMnkgBQAmMSBlMsm.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/cYSekNhfPK3bMnkgBQAmMSBlMsm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nafZqiApFyMGbxoR7me3O0UMOJr.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt33088719",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "15",
+      "langs": [
+        "HI",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TE"
+      ],
+      "genre_names": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "crime",
+        "thriller"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Aha",
+        "Sun NXT"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "aha",
+        "sun-nxt"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 531,
+      "media_id": 531,
+      "title": "Ustaad Bhagat Singh",
+      "imdb_id": "tt14338246",
+      "imdb": "tt14338246",
+      "tmdb_id": 868668,
+      "key": "tt14338246",
+      "year": "2026",
+      "runtime": "2h 31m",
+      "runtime_minutes": 151,
+      "overview": "A tribal boy is shaped by the values of his teacher, who gives him the name 'Bhagat Singh'. He grows up deeply rooted in strong morals, which guide his actions throughout his life.He stands firm against injustice and takes on powerful evil forces, even when facing overwhelming odds.",
+      "poster_path": "/8n4ypYQWztEXlR8JxD0fctdKwfC.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/8n4ypYQWztEXlR8JxD0fctdKwfC.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/8n4ypYQWztEXlR8JxD0fctdKwfC.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/8n4ypYQWztEXlR8JxD0fctdKwfC.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/xVUY7fJum48tTUqiqeamousRBUX.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt14338246",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "action",
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 522,
+      "media_id": 522,
+      "title": "Patriot",
+      "imdb_id": "tt33412884",
+      "imdb": "tt33412884",
+      "tmdb_id": 1300501,
+      "key": "tt33412884",
+      "year": "2026",
+      "runtime": "2h 57m",
+      "runtime_minutes": 177,
+      "overview": "When a Malayali DRW analyst tries to expose a corrupt regional politician from Kerala and his malpractices regarding spyware, he goes on the run, becomes a vlogger, and must clear his name of the false allegations levelled against him.",
+      "poster_path": "/5LHrtudEt6Mh6VlfGHoYqqjVOHV.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/5LHrtudEt6Mh6VlfGHoYqqjVOHV.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/5LHrtudEt6Mh6VlfGHoYqqjVOHV.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/5LHrtudEt6Mh6VlfGHoYqqjVOHV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/AwblJCrdjWvJ5Kv80Aw6A19NoKP.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt33412884",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Drama",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "drama",
+        "thriller"
+      ],
+      "industry_names": [
+        "Mollywood"
+      ],
+      "industry_slugs": [
+        "mollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "ZEE5"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "zee5"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    }
+  ],
+  "found": 97,
+  "page": 1,
+  "per_page": 48,
+  "pages": 3,
+  "took_ms": 4
+}

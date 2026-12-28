@@ -1,0 +1,3060 @@
+{
+  "ok": true,
+  "engine": "searchdb",
+  "filter": {
+    "lang": null,
+    "genre": null,
+    "industry": null,
+    "tag": null,
+    "type": null
+  },
+  "items": [
+    {
+      "id": 922,
+      "media_id": 922,
+      "title": "Day Shift",
+      "imdb_id": "tt13314558",
+      "imdb": "tt13314558",
+      "tmdb_id": 755566,
+      "key": "tt13314558",
+      "year": "2022",
+      "runtime": "1h 54m",
+      "runtime_minutes": 114,
+      "overview": "An LA vampire hunter has a week to come up with the cash to pay for his kid's tuition and braces. Trying to make a living these days just might kill him.",
+      "poster_path": "/tkl7n5r542S40hnYDI27lGNCACu.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tkl7n5r542S40hnYDI27lGNCACu.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/tkl7n5r542S40hnYDI27lGNCACu.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/tkl7n5r542S40hnYDI27lGNCACu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/yjZM4QrgA7PqX18Es6DxvJQH3ba.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt13314558",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Action",
+        "Comedy",
+        "Horror"
+      ],
+      "genre_slugs": [
+        "action",
+        "comedy",
+        "horror"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2022-01-01"
+    },
+    {
+      "id": 916,
+      "media_id": 916,
+      "title": "Roti Kapda Romance",
+      "imdb_id": "tt30007748",
+      "imdb": "tt30007748",
+      "tmdb_id": 1391033,
+      "key": "tt30007748",
+      "year": "2024",
+      "runtime": "2h 33m",
+      "runtime_minutes": 153,
+      "overview": "Childhood pals scattered worldwide reconnect after years apart. Together, they road trip across India to Goa, one friend determined to confront his ex who broke his heart and show her the mistake she made.",
+      "poster_path": "/vRS5DCSiqLcyIQCtrCHtxTThw9z.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/vRS5DCSiqLcyIQCtrCHtxTThw9z.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/vRS5DCSiqLcyIQCtrCHtxTThw9z.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/vRS5DCSiqLcyIQCtrCHtxTThw9z.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zjcYDdA2pGeOzAYAZeZQhwM6Die.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt30007748",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "",
+      "langs": [
+        "HI",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TE"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama",
+        "romance"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 915,
+      "media_id": 915,
+      "title": "Seoul Vibe",
+      "imdb_id": "tt13611770",
+      "imdb": "tt13611770",
+      "tmdb_id": 773867,
+      "key": "tt13611770",
+      "year": "2022",
+      "runtime": "2h 20m",
+      "runtime_minutes": 140,
+      "overview": "Chasing speed, dreams and money, a team of drivers get involved in the slush fund investigation of a powerful figure during the 1988 Seoul Olympics.",
+      "poster_path": "/txaOvJ6HURmqFbpVtJezWNWqaR4.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/txaOvJ6HURmqFbpVtJezWNWqaR4.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/txaOvJ6HURmqFbpVtJezWNWqaR4.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/txaOvJ6HURmqFbpVtJezWNWqaR4.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rHzoz94bRfyfNLjiIB26Wt5KDHE.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt13611770",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "R",
+      "langs": [
+        "EN",
+        "HI",
+        "KO"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "KO"
+      ],
+      "genre_names": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "genre_slugs": [
+        "action",
+        "comedy",
+        "crime"
+      ],
+      "industry_names": [
+        "Korean"
+      ],
+      "industry_slugs": [
+        "korean"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2022-01-01"
+    },
+    {
+      "id": 913,
+      "media_id": 913,
+      "title": "Dada",
+      "imdb_id": "tt25405130",
+      "imdb": "tt25405130",
+      "tmdb_id": 965979,
+      "key": "tt25405130",
+      "year": "2023",
+      "runtime": "2h 15m",
+      "runtime_minutes": 135,
+      "overview": "Manikandan and Sindhu, final year college students, become parents accidentally. Situations separate them, forcing Manikandan to raise his child, Adhithya, as a single parent. What follows is a beautiful tale of a father and son and their journey against all odds.",
+      "poster_path": "/x7C2u4oXoMFQBaSJqqcyU3qpwKy.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/x7C2u4oXoMFQBaSJqqcyU3qpwKy.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/x7C2u4oXoMFQBaSJqqcyU3qpwKy.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/x7C2u4oXoMFQBaSJqqcyU3qpwKy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/8SLW8lr2mQaHNJtw2PwGwUCcw3h.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt25405130",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "U",
+      "langs": [
+        "HI",
+        "TA"
+      ],
+      "languages": [
+        "HI",
+        "TA"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama",
+        "romance"
+      ],
+      "industry_names": [
+        "Kollywood"
+      ],
+      "industry_slugs": [
+        "kollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "prime-video"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2023-01-01"
+    },
+    {
+      "id": 910,
+      "media_id": 910,
+      "title": "Ebenezer",
+      "imdb_id": "tt38773219",
+      "imdb": "tt38773219",
+      "tmdb_id": 1567605,
+      "key": "tt38773219",
+      "year": "2026",
+      "runtime": "1h 55m",
+      "runtime_minutes": 115,
+      "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+      "poster_path": "/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt38773219",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "PG-13",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "fantasy"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 909,
+      "media_id": 909,
+      "title": "Me Time",
+      "imdb_id": "tt14309446",
+      "imdb": "tt14309446",
+      "tmdb_id": 862551,
+      "key": "tt14309446",
+      "year": "2022",
+      "runtime": "1h 45m",
+      "runtime_minutes": 105,
+      "overview": "With his family away, a devoted stay-at-home dad enjoys his first me time in years by joining his hard-partying old friend on a wild birthday adventure.",
+      "poster_path": "/bkjPoisqAavXUvtoirxTEcLLQyI.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bkjPoisqAavXUvtoirxTEcLLQyI.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/bkjPoisqAavXUvtoirxTEcLLQyI.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/bkjPoisqAavXUvtoirxTEcLLQyI.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4zsJyxF2UGSgvs53ikysuexjlpU.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt14309446",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "R",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy"
+      ],
+      "genre_slugs": [
+        "comedy"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2022-01-01"
+    },
+    {
+      "id": 905,
+      "media_id": 905,
+      "title": "Mission: Cross 2",
+      "imdb_id": "tt38958590",
+      "imdb": "tt38958590",
+      "tmdb_id": 1579433,
+      "key": "tt38958590",
+      "year": "2026",
+      "runtime": "1h 53m",
+      "runtime_minutes": 113,
+      "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "poster_path": "/4Yfg0RyYgGft8BdQE9npHmZb9c0.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/4Yfg0RyYgGft8BdQE9npHmZb9c0.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/4Yfg0RyYgGft8BdQE9npHmZb9c0.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/4Yfg0RyYgGft8BdQE9npHmZb9c0.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hzEDpvrYkhSzNhT6Y51JoHMUUjV.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt38958590",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "15",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "KO"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "KO"
+      ],
+      "genre_names": [
+        "Action",
+        "Comedy"
+      ],
+      "genre_slugs": [
+        "action",
+        "comedy"
+      ],
+      "industry_names": [
+        "Korean"
+      ],
+      "industry_slugs": [
+        "korean"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 903,
+      "media_id": 903,
+      "title": "Marsupilami",
+      "imdb_id": "tt33029380",
+      "imdb": "tt33029380",
+      "tmdb_id": 1145899,
+      "key": "tt33029380",
+      "year": "2026",
+      "runtime": "1h 39m",
+      "runtime_minutes": 99,
+      "overview": "David is tasked to deliver a mysterious package from South America, only to find out he is carrying a baby Marsupilami!",
+      "poster_path": "/kMhVs1XqmzXlD0mDQ4rTJh4Kvf1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/kMhVs1XqmzXlD0mDQ4rTJh4Kvf1.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/kMhVs1XqmzXlD0mDQ4rTJh4Kvf1.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/kMhVs1XqmzXlD0mDQ4rTJh4Kvf1.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/qGPJ9AvOUpbpZjM6R7yqBDs4gsk.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt33029380",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "AL",
+      "langs": [
+        "HI",
+        "TA",
+        "FR"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "FR"
+      ],
+      "genre_names": [
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "genre_slugs": [
+        "adventure",
+        "comedy",
+        "family"
+      ],
+      "industry_names": [
+        "Other"
+      ],
+      "industry_slugs": [
+        "other"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 900,
+      "media_id": 900,
+      "title": "The Bad Guys: The Series",
+      "imdb_id": "tt31392119",
+      "imdb": "tt31392119",
+      "tmdb_id": 302540,
+      "key": "tt31392119",
+      "year": "2026",
+      "runtime": "25m",
+      "runtime_minutes": 25,
+      "overview": "How did the Bad Guys break into the bad guy business in the first place? Find out in this hilarious prequel series set before the hit films.",
+      "poster_path": "/1F19BFivPc2N3sXJ4461cWsrK33.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1F19BFivPc2N3sXJ4461cWsrK33.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/1F19BFivPc2N3sXJ4461cWsrK33.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/1F19BFivPc2N3sXJ4461cWsrK33.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/pXdkJvhBcPf8oEj831ASMkLPXKT.jpg",
+      "media_type": "series",
+      "watch": "/series/tt31392119",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 7+",
+      "langs": [
+        "EN",
+        "HI",
+        "JA"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "JA"
+      ],
+      "genre_names": [
+        "Animation",
+        "Comedy",
+        "Crime",
+        "Family"
+      ],
+      "genre_slugs": [
+        "animation",
+        "comedy",
+        "crime",
+        "family"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 19,
+      "release_date": "2026-01-01",
+      "series_season": 2,
+      "series_episode": 10,
+      "series_ongoing": false,
+      "series_badge": "S01-S02"
+    },
+    {
+      "id": 899,
+      "media_id": 899,
+      "title": "Jab We Met",
+      "imdb_id": "tt1093370",
+      "imdb": "tt1093370",
+      "tmdb_id": 11807,
+      "key": "tt1093370",
+      "year": "2007",
+      "runtime": "2h 18m",
+      "runtime_minutes": 138,
+      "overview": "A depressed wealthy businessman and a spunky carefree young woman embark on an unexpected journey that changes their lives.",
+      "poster_path": "/sQ7A7jyTbkK90vjd8yCRuoyL9CK.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/sQ7A7jyTbkK90vjd8yCRuoyL9CK.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/sQ7A7jyTbkK90vjd8yCRuoyL9CK.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/sQ7A7jyTbkK90vjd8yCRuoyL9CK.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/WJtnxUbB5kOqD0AfS4viDuHxbC.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt1093370",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "U",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama",
+        "romance"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Prime Video",
+        "JioHotstar",
+        "MX Player",
+        "ShemarooMe"
+      ],
+      "tag_slugs": [
+        "prime-video",
+        "jiohotstar",
+        "mx-player",
+        "shemaroome"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2007-01-01"
+    },
+    {
+      "id": 898,
+      "media_id": 898,
+      "title": "The Christmas Chronicles: Part Two",
+      "imdb_id": "tt11057644",
+      "imdb": "tt11057644",
+      "tmdb_id": 654028,
+      "key": "tt11057644",
+      "year": "2020",
+      "runtime": "1h 52m",
+      "runtime_minutes": 112,
+      "overview": "Kate Pierce is reluctantly spending Christmas with her mom’s new boyfriend and his son Jack. But when the North Pole and Christmas are threatened to be destroyed, Kate and Jack are unexpectedly pulled into a new adventure with Santa Claus.",
+      "poster_path": "/6sG0kbEvAi3RRLcGGU5h8l3qAPa.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/6sG0kbEvAi3RRLcGGU5h8l3qAPa.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/6sG0kbEvAi3RRLcGGU5h8l3qAPa.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/6sG0kbEvAi3RRLcGGU5h8l3qAPa.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mxVpkHclXPgWxo62SJ0a0YcUzgC.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt11057644",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "PG",
+      "langs": [
+        "EN",
+        "HI",
+        "JA"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "JA"
+      ],
+      "genre_names": [
+        "Adventure",
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "genre_slugs": [
+        "adventure",
+        "comedy",
+        "family",
+        "fantasy"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2020-01-01"
+    },
+    {
+      "id": 895,
+      "media_id": 895,
+      "title": "The Christmas Chronicles",
+      "imdb_id": "tt2990140",
+      "imdb": "tt2990140",
+      "tmdb_id": 527435,
+      "key": "tt2990140",
+      "year": "2018",
+      "runtime": "1h 44m",
+      "runtime_minutes": 104,
+      "overview": "Siblings Kate and Teddy try to prove Santa Claus is real, but when they accidentally cause his sleigh to crash, they have to save Christmas.",
+      "poster_path": "/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zQVsXIPXU040BnFtBmzoOfYGcDu.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt2990140",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "PG",
+      "langs": [
+        "EN",
+        "HI",
+        "JA"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "JA"
+      ],
+      "genre_names": [
+        "Adventure",
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "genre_slugs": [
+        "adventure",
+        "comedy",
+        "family",
+        "fantasy"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2018-01-01"
+    },
+    {
+      "id": 892,
+      "media_id": 892,
+      "title": "Cosmic Samson",
+      "imdb_id": "tt39139918",
+      "imdb": "tt39139918",
+      "tmdb_id": 1179380,
+      "key": "tt39139918",
+      "year": "2026",
+      "runtime": "2h 03m",
+      "runtime_minutes": 123,
+      "overview": "Samson Joseph is an aspiring filmmaker, who fails to find a breakthrough in his career. One day, an unexpected event takes place in his life, completely changing his destiny.",
+      "poster_path": "/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ravPP5uoZIHsjp4ed6qw38MSOaw.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt39139918",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Comedy",
+        "Fantasy",
+        "Science Fiction"
+      ],
+      "genre_slugs": [
+        "action",
+        "comedy",
+        "fantasy",
+        "science-fiction"
+      ],
+      "industry_names": [
+        "Mollywood"
+      ],
+      "industry_slugs": [
+        "mollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 890,
+      "media_id": 890,
+      "title": "Cobra Kai",
+      "imdb_id": "tt7221388",
+      "imdb": "tt7221388",
+      "tmdb_id": 77169,
+      "key": "tt7221388",
+      "year": "2024",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "This Karate Kid sequel series picks up 30 years after the events of the 1984 All Valley Karate Tournament and finds Johnny Lawrence on the hunt for redemption by reopening the infamous Cobra Kai karate dojo. This reignites his old rivalry with the successful Daniel LaRusso, who has been working to maintain the balance in his life without mentor Mr. Miyagi.",
+      "poster_path": "/5qMupAz4A9EN5Rutrkmov45mNXZ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/5qMupAz4A9EN5Rutrkmov45mNXZ.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/5qMupAz4A9EN5Rutrkmov45mNXZ.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/5qMupAz4A9EN5Rutrkmov45mNXZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5NrSIzfcBOFI9HRGV4nRYgMGhDU.jpg",
+      "media_type": "series",
+      "watch": "/series/tt7221388",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 13+",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Action & Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "action-adventure",
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix",
+        "YouTube"
+      ],
+      "tag_slugs": [
+        "netflix",
+        "youtube"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 65,
+      "release_date": "2024-01-01",
+      "series_season": 6,
+      "series_episode": 15,
+      "series_ongoing": false,
+      "series_badge": "S01-S06"
+    },
+    {
+      "id": 880,
+      "media_id": 880,
+      "title": "Emily in Paris",
+      "imdb_id": "tt8962124",
+      "imdb": "tt8962124",
+      "tmdb_id": 82596,
+      "key": "tt8962124",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+      "poster_path": "/c0bkO416OU7YGdOFktk45H8REgL.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/c0bkO416OU7YGdOFktk45H8REgL.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/c0bkO416OU7YGdOFktk45H8REgL.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/c0bkO416OU7YGdOFktk45H8REgL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+      "media_type": "series",
+      "watch": "/series/tt8962124",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI",
+        "TA"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 20,
+      "release_date": "2026-01-01",
+      "series_season": 6,
+      "series_episode": 10,
+      "series_ongoing": false,
+      "series_badge": "S01,S06"
+    },
+    {
+      "id": 879,
+      "media_id": 879,
+      "title": "Adhure Hum Adhure Tum",
+      "imdb_id": "tt38866383",
+      "imdb": "tt38866383",
+      "tmdb_id": 1395907,
+      "key": "tt38866383",
+      "year": "2026",
+      "runtime": "1h 59m",
+      "runtime_minutes": 119,
+      "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+      "poster_path": "/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aHr0QzfhxP6Mp7YOP5KJk4Gv7Rh.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt38866383",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "NC16",
+      "langs": [
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "romance"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 878,
+      "media_id": 878,
+      "title": "Tony",
+      "imdb_id": "tt33095251",
+      "imdb": "tt33095251",
+      "tmdb_id": 1329016,
+      "key": "tt33095251",
+      "year": "2026",
+      "runtime": "1h 47m",
+      "runtime_minutes": 107,
+      "overview": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
+      "poster_path": "/6k9I5gJioRFXLTs3KEDGOmyLM89.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/6k9I5gJioRFXLTs3KEDGOmyLM89.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/6k9I5gJioRFXLTs3KEDGOmyLM89.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/6k9I5gJioRFXLTs3KEDGOmyLM89.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt33095251",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 877,
+      "media_id": 877,
+      "title": "Pluto",
+      "imdb_id": "tt36580813",
+      "imdb": "tt36580813",
+      "tmdb_id": 1444088,
+      "key": "tt36580813",
+      "year": "2026",
+      "runtime": "2h 11m",
+      "runtime_minutes": 131,
+      "overview": "Vicky, down on his luck after multiple failed businesses, accidentally befriends an alien named Pluto. Both considered losers, they navigate life together while a gang of thugs attempts to capture the alien.",
+      "poster_path": "/pPxsw4KnZbsklyHUCTKSCHKaC8F.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/pPxsw4KnZbsklyHUCTKSCHKaC8F.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/pPxsw4KnZbsklyHUCTKSCHKaC8F.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/pPxsw4KnZbsklyHUCTKSCHKaC8F.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cSiQqEN2IbNxWXNZ2YLd32DSVrK.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt36580813",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 13+",
+      "langs": [
+        "HI",
+        "ML"
+      ],
+      "languages": [
+        "HI",
+        "ML"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Science Fiction"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "science-fiction"
+      ],
+      "industry_names": [
+        "Mollywood"
+      ],
+      "industry_slugs": [
+        "mollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "prime-video"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 876,
+      "media_id": 876,
+      "title": "G.O.A.T",
+      "imdb_id": "tt27730178",
+      "imdb": "tt27730178",
+      "tmdb_id": 1649866,
+      "key": "tt27730178",
+      "year": "2026",
+      "runtime": "2h 32m",
+      "runtime_minutes": 152,
+      "overview": "A small-time goon and his friends agree to stage a fake kidnapping for a bride-to-be in exchange for ransom money, but their plan backfires when their hostage proves more dominant than expected.",
+      "poster_path": "/egWyJwnff55sNXqKWciqs0z0hQI.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/egWyJwnff55sNXqKWciqs0z0hQI.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/egWyJwnff55sNXqKWciqs0z0hQI.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/egWyJwnff55sNXqKWciqs0z0hQI.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kUrYzzJ9K8feDwjrkiT5ThbDdCC.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt27730178",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "NR",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "action",
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 875,
+      "media_id": 875,
+      "title": "Pehla Pyaar Doosri Baar",
+      "imdb_id": "tt46065968",
+      "imdb": "tt46065968",
+      "tmdb_id": 1772549,
+      "key": "tt46065968",
+      "year": "2026",
+      "runtime": "2h 30m",
+      "runtime_minutes": 150,
+      "overview": "Three friends attend their school reunion and enter into different relationships, discovering the trials, tribulations, allure, and absurdities of love.",
+      "poster_path": "/tGS4b47RIpF3DTAkezHBqfYNTm2.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tGS4b47RIpF3DTAkezHBqfYNTm2.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/tGS4b47RIpF3DTAkezHBqfYNTm2.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/tGS4b47RIpF3DTAkezHBqfYNTm2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fiIBbG6dkjyrZo3h4xVjNCGOVyF.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt46065968",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "NR",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama",
+        "romance"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 871,
+      "media_id": 871,
+      "title": "Mask Girl",
+      "imdb_id": "tt26258200",
+      "imdb": "tt26258200",
+      "tmdb_id": 156888,
+      "key": "tt26258200",
+      "year": "2023",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "An office worker who is insecure about her looks becomes a masked internet personality by night — until a chain of ill-fated events overtakes her life.",
+      "poster_path": "/3O8uTUpt76ShtEtNNrOJpcwQROH.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3O8uTUpt76ShtEtNNrOJpcwQROH.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/3O8uTUpt76ShtEtNNrOJpcwQROH.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/3O8uTUpt76ShtEtNNrOJpcwQROH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sfagVOgXVONyDAOI4BjnofLcYpv.jpg",
+      "media_type": "series",
+      "watch": "/series/tt26258200",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI",
+        "KO"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "KO"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "crime",
+        "drama",
+        "mystery"
+      ],
+      "industry_names": [
+        "Korean"
+      ],
+      "industry_slugs": [
+        "korean"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 7,
+      "release_date": "2023-01-01",
+      "series_season": 1,
+      "series_episode": 7,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 867,
+      "media_id": 867,
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "imdb_id": "tt36408401",
+      "imdb": "tt36408401",
+      "tmdb_id": 1457866,
+      "key": "tt36408401",
+      "year": "2026",
+      "runtime": "2h 21m",
+      "runtime_minutes": 141,
+      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt36408401",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "R",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama",
+        "thriller"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 865,
+      "media_id": 865,
+      "title": "Ramabanam",
+      "imdb_id": "tt26324936",
+      "imdb": "tt26324936",
+      "tmdb_id": 1074641,
+      "key": "tt26324936",
+      "year": "2023",
+      "runtime": "2h 23m",
+      "runtime_minutes": 143,
+      "overview": "Years after running away from his pacifist brother Rajaram, Vicky lives as a gangster in Kolkata. When Vicky returns home, Rajaram's organic food business empire is in the doldrums because his rival GK is conspiring against it. Can Vicky save his brother's business in time and teach GK a lesson?",
+      "poster_path": "/gYpJc2TdwJugZF3cG7o7HWwixQy.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/gYpJc2TdwJugZF3cG7o7HWwixQy.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/gYpJc2TdwJugZF3cG7o7HWwixQy.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/gYpJc2TdwJugZF3cG7o7HWwixQy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/q2G2S2p8ySPvJBdQcshEFAHQvY4.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt26324936",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TE"
+      ],
+      "genre_names": [
+        "Action",
+        "Comedy"
+      ],
+      "genre_slugs": [
+        "action",
+        "comedy"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2023-01-01"
+    },
+    {
+      "id": 861,
+      "media_id": 861,
+      "title": "Free Guy",
+      "imdb_id": "tt6264654",
+      "imdb": "tt6264654",
+      "tmdb_id": 550988,
+      "key": "tt6264654",
+      "year": "2021",
+      "runtime": "1h 55m",
+      "runtime_minutes": 115,
+      "overview": "A bank teller discovers he is actually a background player in an open-world video game, and decides to become the hero of his own story. Now, in a world where there are no limits, he is determined to be the guy who saves his world his way before it's too late.",
+      "poster_path": "/dxraF0qPr1OEgJk17ltQTO84kQF.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/dxraF0qPr1OEgJk17ltQTO84kQF.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/dxraF0qPr1OEgJk17ltQTO84kQF.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/dxraF0qPr1OEgJk17ltQTO84kQF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rOJb0yQOCny0bPjg8bCLw8DyAD7.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt6264654",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Adventure",
+        "Comedy",
+        "Science Fiction"
+      ],
+      "genre_slugs": [
+        "adventure",
+        "comedy",
+        "science-fiction"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2021-01-01"
+    },
+    {
+      "id": 854,
+      "media_id": 854,
+      "title": "The Brothers Sun",
+      "imdb_id": "tt17632862",
+      "imdb": "tt17632862",
+      "tmdb_id": 227004,
+      "key": "tt17632862",
+      "year": "2024",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "When a mysterious enemy targets his family, a Taipei triad member heads to Los Angeles to protect his strong-willed mother and oblivious younger brother.",
+      "poster_path": "/aTPMj3Bqb0WfHsIv8zUOROSjb7S.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/aTPMj3Bqb0WfHsIv8zUOROSjb7S.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/aTPMj3Bqb0WfHsIv8zUOROSjb7S.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/aTPMj3Bqb0WfHsIv8zUOROSjb7S.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9h15FWJFZstTGLTUVbToCEFdH9F.jpg",
+      "media_type": "series",
+      "watch": "/series/tt17632862",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Action & Adventure",
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "action-adventure",
+        "comedy",
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 8,
+      "release_date": "2024-01-01",
+      "series_season": 1,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 850,
+      "media_id": 850,
+      "title": "Good Omens",
+      "imdb_id": "tt1869454",
+      "imdb": "tt1869454",
+      "tmdb_id": 71915,
+      "key": "tt1869454",
+      "year": "2023",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "Aziraphale and Crowley, of Heaven and Hell respectively, have grown rather fond of the Earth. So it's terrible news that it's about to end. The armies of Good and Evil are amassing. The Four Horsemen are ready to ride. Everything is going according to the Divine Plan...except that someone seems to have misplaced the Antichrist. Can our heroes find him and stop Armageddon before it's too late?",
+      "poster_path": "/nO68XVx5of8hlBwEOGOkPC8Mveu.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/nO68XVx5of8hlBwEOGOkPC8Mveu.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/nO68XVx5of8hlBwEOGOkPC8Mveu.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/nO68XVx5of8hlBwEOGOkPC8Mveu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dQCKc5NKeKOGAQusk2FdctGB9k5.jpg",
+      "media_type": "series",
+      "watch": "/series/tt1869454",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "TV-14",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama",
+        "sci-fi-fantasy"
+      ],
+      "industry_names": [
+        "British"
+      ],
+      "industry_slugs": [
+        "british"
+      ],
+      "tag_names": [
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "prime-video"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 12,
+      "release_date": "2023-01-01",
+      "series_season": 2,
+      "series_episode": 6,
+      "series_ongoing": false,
+      "series_badge": "S01-S02"
+    },
+    {
+      "id": 841,
+      "media_id": 841,
+      "title": "The Cat in the Hat",
+      "imdb_id": "tt2321555",
+      "imdb": "tt2321555",
+      "tmdb_id": 1117898,
+      "key": "tt2321555",
+      "year": "2026",
+      "runtime": "1h 48m",
+      "runtime_minutes": 108,
+      "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+      "poster_path": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt2321555",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "U",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Adventure",
+        "Animation",
+        "Comedy",
+        "Family",
+        "Fantasy"
+      ],
+      "genre_slugs": [
+        "adventure",
+        "animation",
+        "comedy",
+        "family",
+        "fantasy"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 837,
+      "media_id": 837,
+      "title": "Mission: Cross",
+      "imdb_id": "tt30515931",
+      "imdb": "tt30515931",
+      "tmdb_id": 1002088,
+      "key": "tt30515931",
+      "year": "2024",
+      "runtime": "1h 40m",
+      "runtime_minutes": 100,
+      "overview": "In the ultimate test of marriage, an agent-turned-househusband gets tangled in a perilous mission with his detective wife, who's clueless about his past.",
+      "poster_path": "/aE9WqOApdRYsowsGE0118dyA4c9.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/aE9WqOApdRYsowsGE0118dyA4c9.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/aE9WqOApdRYsowsGE0118dyA4c9.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/aE9WqOApdRYsowsGE0118dyA4c9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/eq24kKsd5S1NCZDrQ2fBkKDkWle.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt30515931",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "R",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "KO"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "KO"
+      ],
+      "genre_names": [
+        "Action",
+        "Comedy"
+      ],
+      "genre_slugs": [
+        "action",
+        "comedy"
+      ],
+      "industry_names": [
+        "Korean"
+      ],
+      "industry_slugs": [
+        "korean"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 836,
+      "media_id": 836,
+      "title": "Crash Landing on You",
+      "imdb_id": "tt10850932",
+      "imdb": "tt10850932",
+      "tmdb_id": 94796,
+      "key": "tt10850932",
+      "year": "2019",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "A paragliding mishap drops a South Korean heiress in North Korea -- and into the life of an army officer, who decides he will help her hide.",
+      "poster_path": "/fgBNLPr6mC8pxuR79ENAJY4nBmj.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/fgBNLPr6mC8pxuR79ENAJY4nBmj.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/fgBNLPr6mC8pxuR79ENAJY4nBmj.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/fgBNLPr6mC8pxuR79ENAJY4nBmj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3yEHM2HT2vrUtO93YzTJNgEfiZG.jpg",
+      "media_type": "series",
+      "watch": "/series/tt10850932",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 13+",
+      "langs": [
+        "EN",
+        "HI",
+        "KO"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "KO"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "Korean"
+      ],
+      "industry_slugs": [
+        "korean"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 16,
+      "release_date": "2019-01-01",
+      "series_season": 1,
+      "series_episode": 16,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 823,
+      "media_id": 823,
+      "title": "Frisco King",
+      "imdb_id": "tt37196475",
+      "imdb": "tt37196475",
+      "tmdb_id": 296244,
+      "key": "tt37196475",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "poster_path": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6MG430e13pF7hGfI2ke0Luw4sP4.jpg",
+      "media_type": "series",
+      "watch": "/series/tt37196475",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "TV-MA",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Paramount+"
+      ],
+      "tag_slugs": [
+        "paramount-plus"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 3,
+      "release_date": "2026-01-01",
+      "series_season": 1,
+      "series_episode": 3,
+      "series_ongoing": true,
+      "series_badge": "S01 EP03"
+    },
+    {
+      "id": 819,
+      "media_id": 819,
+      "title": "The 12 Dates of Christmas",
+      "imdb_id": "tt39219651",
+      "imdb": "tt39219651",
+      "tmdb_id": 1600653,
+      "key": "tt39219651",
+      "year": "2026",
+      "runtime": "1h 36m",
+      "runtime_minutes": 96,
+      "overview": "Christina Walker, a successful shop owner who has devoted her energy to her career at the expense of her dating life, goes on 12 dates in the 12 weeks leading up to Christmas hoping to find Mr. Right.",
+      "poster_path": "/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt39219651",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "14",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "romance"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "prime-video"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 810,
+      "media_id": 810,
+      "title": "Melcow Pondicherry",
+      "imdb_id": "tt41296534",
+      "imdb": "tt41296534",
+      "tmdb_id": 1434462,
+      "key": "tt41296534",
+      "year": "2026",
+      "runtime": "1h 57m",
+      "runtime_minutes": 117,
+      "overview": "A group of friends from Keralam embark on a trip to Pondicherry, where a series of unexpected events unfolds.",
+      "poster_path": "/2D8fiwhM6n2QfDAzqAwD8vyPAvk.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/2D8fiwhM6n2QfDAzqAwD8vyPAvk.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/2D8fiwhM6n2QfDAzqAwD8vyPAvk.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/2D8fiwhM6n2QfDAzqAwD8vyPAvk.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ybs7HMG2emanRD1n9goaVAtXiVn.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt41296534",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "thriller"
+      ],
+      "industry_names": [
+        "Mollywood"
+      ],
+      "industry_slugs": [
+        "mollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 808,
+      "media_id": 808,
+      "title": "Udta Teer",
+      "imdb_id": "tt31806773",
+      "imdb": "tt31806773",
+      "tmdb_id": 1375156,
+      "key": "tt31806773",
+      "year": "2026",
+      "runtime": "2h 17m",
+      "runtime_minutes": 137,
+      "overview": "An amnesiac Pakistani spy wakes up believing he is a patriotic Indian counter-terrorism officer.",
+      "poster_path": "/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ncVecUcDZe1EOWtHaU2f8BFvbx4.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt31806773",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 13+",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Action",
+        "Comedy"
+      ],
+      "genre_slugs": [
+        "action",
+        "comedy"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 803,
+      "media_id": 803,
+      "title": "ENE Repeat",
+      "imdb_id": "tt37501891",
+      "imdb": "tt37501891",
+      "tmdb_id": 1505644,
+      "key": "tt37501891",
+      "year": "2026",
+      "runtime": "2h 35m",
+      "runtime_minutes": 155,
+      "overview": "Vivek and his gang of friends embark on an attempt to create an ambitious survival film.",
+      "poster_path": "/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/qMBlRfQNusaUhhBAIcHmforVTW5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/emoRIi1MdtinzkHBGxCZoQRmRh.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt37501891",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 802,
+      "media_id": 802,
+      "title": "Call Me Bae",
+      "imdb_id": "tt21908964",
+      "imdb": "tt21908964",
+      "tmdb_id": 238108,
+      "key": "tt21908964",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "Bae, billionaire fashionista is disowned by her ultra-rich family, owing to a salacious scandal and for the first time in her life, has to fend for herself. On this journey, she overcomes stereotypes and discovers who she really is.",
+      "poster_path": "/qdWoYn4KOiZNjR4EOHUsNjamzJ0.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/qdWoYn4KOiZNjR4EOHUsNjamzJ0.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/qdWoYn4KOiZNjR4EOHUsNjamzJ0.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/qdWoYn4KOiZNjR4EOHUsNjamzJ0.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fZXW2QPESgq0nls3KI8KmpN94RI.jpg",
+      "media_type": "series",
+      "watch": "/series/tt21908964",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "prime-video"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 16,
+      "release_date": "2026-01-01",
+      "series_season": 2,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01-S02"
+    },
+    {
+      "id": 800,
+      "media_id": 800,
+      "title": "Modern Missamma",
+      "imdb_id": "tt52803314",
+      "imdb": "tt52803314",
+      "tmdb_id": 1859873,
+      "key": "tt52803314",
+      "year": "2026",
+      "runtime": "2h 02m",
+      "runtime_minutes": 122,
+      "overview": "Gowtham, a site engineer who is ready to settle down, meets Viha, a young woman who wants nothing to do with marriage. As he digs into the reason behind her stand, their clash of views turns into a playful romantic tug-of-war.",
+      "poster_path": "/ydzcGS9KTMbifTeShHGOPdOd7k3.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ydzcGS9KTMbifTeShHGOPdOd7k3.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/ydzcGS9KTMbifTeShHGOPdOd7k3.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/ydzcGS9KTMbifTeShHGOPdOd7k3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1ADKeeDP3dJxEgSoNI9z55j45Nx.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt52803314",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 13+",
+      "langs": [
+        "HI",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TE"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama",
+        "romance"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 789,
+      "media_id": 789,
+      "title": "Piranha 3DD",
+      "imdb_id": "tt1714203",
+      "imdb": "tt1714203",
+      "tmdb_id": 71668,
+      "key": "tt1714203",
+      "year": "2012",
+      "runtime": "1h 23m",
+      "runtime_minutes": 83,
+      "overview": "After the events at Lake Victoria, the prehistoric school of blood-thirsty piranhas make their way into swimming pools, plumbing, and a newly opened water park.",
+      "poster_path": "/eOLA3IrZATSz5FQ6fmG0Q6sSVyq.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/eOLA3IrZATSz5FQ6fmG0Q6sSVyq.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/eOLA3IrZATSz5FQ6fmG0Q6sSVyq.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/eOLA3IrZATSz5FQ6fmG0Q6sSVyq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/coqFt7FJqUJL1KyD5V2oBiDf2bd.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt1714203",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "R",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Horror",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "horror",
+        "thriller"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Lionsgate Play"
+      ],
+      "tag_slugs": [
+        "lionsgate-play"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2012-01-01"
+    },
+    {
+      "id": 774,
+      "media_id": 774,
+      "title": "The Change-Up",
+      "imdb_id": "tt1488555",
+      "imdb": "tt1488555",
+      "tmdb_id": 49520,
+      "key": "tt1488555",
+      "year": "2011",
+      "runtime": "1h 52m",
+      "runtime_minutes": 112,
+      "overview": "Lifelong friends Dave and Mitch are envious of the other's life. Mitch thinks Dave has it all: a beautiful, loving family and a high-paying job at a prestigious law firm. But Dave thinks Mitch’s stress-free playboy life without obligation or consequence is the real dream come true. One fateful drunken night, they both admit that they wish they had the other’s life while peeing in a fountain when lightning strikes. The next morning, they wake up, hungover, in each other’s bodies! With time not on their side, Mitch and Dave comically struggle to avoid completely destroying each other’s lives before they can find a way to get their old ones back.",
+      "poster_path": "/iV6ARQZyGpjygtzFMdWH9U1Lj9x.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/iV6ARQZyGpjygtzFMdWH9U1Lj9x.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/iV6ARQZyGpjygtzFMdWH9U1Lj9x.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/iV6ARQZyGpjygtzFMdWH9U1Lj9x.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mMxbSeNEkiddadwyuHrU21621U.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt1488555",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "R",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy"
+      ],
+      "genre_slugs": [
+        "comedy"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2011-01-01"
+    },
+    {
+      "id": 773,
+      "media_id": 773,
+      "title": "Orange Is the New Black",
+      "imdb_id": "tt2372162",
+      "imdb": "tt2372162",
+      "tmdb_id": 1424,
+      "key": "tt2372162",
+      "year": "2019",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "A crime she committed in her youthful past sends Piper Chapman to a women's prison, where she trades her comfortable New York life for one of unexpected camaraderie and conflict in an eccentric group of fellow inmates.",
+      "poster_path": "/ekaa7YjGPTkFLcPhwWXTnARuCEU.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ekaa7YjGPTkFLcPhwWXTnARuCEU.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/ekaa7YjGPTkFLcPhwWXTnARuCEU.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/ekaa7YjGPTkFLcPhwWXTnARuCEU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zJiWhsEYCy5BkFCBONoMnUunyZQ.jpg",
+      "media_type": "series",
+      "watch": "/series/tt2372162",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 91,
+      "release_date": "2019-01-01",
+      "series_season": 7,
+      "series_episode": 13,
+      "series_ongoing": false,
+      "series_badge": "S01-S07"
+    },
+    {
+      "id": 771,
+      "media_id": 771,
+      "title": "Sex Education",
+      "imdb_id": "tt7767422",
+      "imdb": "tt7767422",
+      "tmdb_id": 81356,
+      "key": "tt7767422",
+      "year": "2023",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "Inexperienced Otis channels his sex therapist mom when he teams up with rebellious Maeve to set up an underground sex therapy clinic at school.",
+      "poster_path": "/bc3bmTdnoKcRuO9xdQKgAbB7Y9Z.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bc3bmTdnoKcRuO9xdQKgAbB7Y9Z.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/bc3bmTdnoKcRuO9xdQKgAbB7Y9Z.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/bc3bmTdnoKcRuO9xdQKgAbB7Y9Z.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/u23G9KZregWHs1use6ir1fX27gl.jpg",
+      "media_type": "series",
+      "watch": "/series/tt7767422",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "British"
+      ],
+      "industry_slugs": [
+        "british"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 32,
+      "release_date": "2023-01-01",
+      "series_season": 4,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01-S04"
+    },
+    {
+      "id": 766,
+      "media_id": 766,
+      "title": "Sehari",
+      "imdb_id": "tt13470278",
+      "imdb": "tt13470278",
+      "tmdb_id": 918004,
+      "key": "tt13470278",
+      "year": "2022",
+      "runtime": "2h 08m",
+      "runtime_minutes": 128,
+      "overview": "Varun who leads a joyful life with his girlfriend, until he breaks up with her. In anger, he takes a senseless decision to enter next phase of life by entering wedlock. But he realizes that she is not the right choice after becoming close with his fiancée’s elder sister.",
+      "poster_path": "/e6oQ0L7LTh2xJ7Ag94XVmJduWDv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/e6oQ0L7LTh2xJ7Ag94XVmJduWDv.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/e6oQ0L7LTh2xJ7Ag94XVmJduWDv.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/e6oQ0L7LTh2xJ7Ag94XVmJduWDv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jKjJOyWwGeDqMeEFnvNNSPllrx0.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt13470278",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TE"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "romance"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2022-01-01"
+    },
+    {
+      "id": 765,
+      "media_id": 765,
+      "title": "Gram Chikitsalay",
+      "imdb_id": "tt34773311",
+      "imdb": "tt34773311",
+      "tmdb_id": 290138,
+      "key": "tt34773311",
+      "year": "2026",
+      "runtime": "40m",
+      "runtime_minutes": 40,
+      "overview": "The young, idealistic and brilliant Dr. Prabhat, takes charge of a neglected Primary Health Centre in a North India Village hoping to bring about much needed changes only to realise it is he who will have do change before anything else.",
+      "poster_path": "/8skEAMrP1U7iQuHt3ce8V48dp5w.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/8skEAMrP1U7iQuHt3ce8V48dp5w.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/8skEAMrP1U7iQuHt3ce8V48dp5w.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/8skEAMrP1U7iQuHt3ce8V48dp5w.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/k2RvAGp7b9Yh2py7NC6ZFZ9N5gR.jpg",
+      "media_type": "series",
+      "watch": "/series/tt34773311",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "prime-video"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 10,
+      "release_date": "2026-01-01",
+      "series_season": 2,
+      "series_episode": 5,
+      "series_ongoing": false,
+      "series_badge": "S01-S02"
+    },
+    {
+      "id": 753,
+      "media_id": 753,
+      "title": "72 HOURS",
+      "imdb_id": "tt36304003",
+      "imdb": "tt36304003",
+      "tmdb_id": 949838,
+      "key": "tt36304003",
+      "year": "2026",
+      "runtime": "1h 45m",
+      "runtime_minutes": 105,
+      "overview": "To save his career, a 40-year-old ad exec joins a crew of twentysomethings for a wild Miami bachelor party after they mistakenly add him to a group chat.",
+      "poster_path": "/9Bu1PW2R1XayqRqnl0aDOgMcrdS.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/9Bu1PW2R1XayqRqnl0aDOgMcrdS.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/9Bu1PW2R1XayqRqnl0aDOgMcrdS.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/9Bu1PW2R1XayqRqnl0aDOgMcrdS.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hL5EIk48251OXlbIbRJq3yaBHk8.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt36304003",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Crime"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "crime"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 747,
+      "media_id": 747,
+      "title": "Eddington",
+      "imdb_id": "tt31176520",
+      "imdb": "tt31176520",
+      "tmdb_id": 648878,
+      "key": "tt31176520",
+      "year": "2025",
+      "runtime": "2h 28m",
+      "runtime_minutes": 148,
+      "overview": "In May of 2020, a standoff between a small-town sheriff and mayor sparks a powder keg as neighbor is pitted against neighbor in Eddington, New Mexico.",
+      "poster_path": "/4GIqZUgPZ146BhibsPHMHef2nXX.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/4GIqZUgPZ146BhibsPHMHef2nXX.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/4GIqZUgPZ146BhibsPHMHef2nXX.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/4GIqZUgPZ146BhibsPHMHef2nXX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/znr3SYHph3FtTLpcFTeuMAAJ5mP.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt31176520",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "R",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Crime",
+        "Western"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "crime",
+        "western"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 744,
+      "media_id": 744,
+      "title": "Widow's Bay",
+      "imdb_id": "tt33332385",
+      "imdb": "tt33332385",
+      "tmdb_id": 270476,
+      "key": "tt33332385",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed.",
+      "poster_path": "/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/5lcxWLVAEICkFpuAiV1aMy7ZZj3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
+      "media_type": "series",
+      "watch": "/series/tt33332385",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN"
+      ],
+      "languages": [
+        "EN"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama",
+        "Mystery"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama",
+        "mystery"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Apple TV+"
+      ],
+      "tag_slugs": [
+        "apple-tv"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 10,
+      "release_date": "2026-01-01",
+      "series_season": 1,
+      "series_episode": 10,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 741,
+      "media_id": 741,
+      "title": "Snack Shack",
+      "imdb_id": "tt22004344",
+      "imdb": "tt22004344",
+      "tmdb_id": 1037113,
+      "key": "tt22004344",
+      "year": "2024",
+      "runtime": "1h 52m",
+      "runtime_minutes": 112,
+      "overview": "Inseparable best friends AJ and Moose decide to run the local pool's snack shack after their plan to sell home-brewed beer goes down the drain. Things take a turn when they meet Brooke, an effortlessly cool lifeguard who puts their big plans, and friendship, at risk.",
+      "poster_path": "/wCXd5tpUSc12LVPd2oN9OKU1EVQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/wCXd5tpUSc12LVPd2oN9OKU1EVQ.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/wCXd5tpUSc12LVPd2oN9OKU1EVQ.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/wCXd5tpUSc12LVPd2oN9OKU1EVQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/UxPjfVl50OGlJ6Ww8DXEDFzx7g.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt22004344",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "R",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 740,
+      "media_id": 740,
+      "title": "Klaus",
+      "imdb_id": "tt4729430",
+      "imdb": "tt4729430",
+      "tmdb_id": 508965,
+      "key": "tt4729430",
+      "year": "2019",
+      "runtime": "1h 37m",
+      "runtime_minutes": 97,
+      "overview": "A selfish postman and a reclusive toymaker form an unlikely friendship, delivering joy to a cold, dark town that desperately needs it.",
+      "poster_path": "/q125RHUDgR4gjwh1QkfYuJLYkL.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/q125RHUDgR4gjwh1QkfYuJLYkL.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/q125RHUDgR4gjwh1QkfYuJLYkL.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/q125RHUDgR4gjwh1QkfYuJLYkL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt4729430",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 7+",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "genre_slugs": [
+        "animation",
+        "comedy",
+        "family"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2019-01-01"
+    },
+    {
+      "id": 735,
+      "media_id": 735,
+      "title": "Hanu-Man",
+      "imdb_id": "tt15433956",
+      "imdb": "tt15433956",
+      "tmdb_id": 869760,
+      "key": "tt15433956",
+      "year": "2024",
+      "runtime": "2h 39m",
+      "runtime_minutes": 159,
+      "overview": "In a small village, Hanumanthu, a petty thief, finds a mysterious gem, that gives him god-like powers. Will he succeed in keeping these powers from falling into the wrong hands and save his village?",
+      "poster_path": "/m1zq48rWSXxplzoJR8YtbXWnnHM.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/m1zq48rWSXxplzoJR8YtbXWnnHM.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/m1zq48rWSXxplzoJR8YtbXWnnHM.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/m1zq48rWSXxplzoJR8YtbXWnnHM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/evUpfs4dw7AuZ5k8dkePVMFSg0T.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt15433956",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "genre_slugs": [
+        "action",
+        "comedy",
+        "fantasy"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "JioHotstar",
+        "ZEE5"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "jiohotstar",
+        "zee5"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    }
+  ],
+  "found": 196,
+  "page": 1,
+  "per_page": 48,
+  "pages": 5,
+  "took_ms": 3
+}

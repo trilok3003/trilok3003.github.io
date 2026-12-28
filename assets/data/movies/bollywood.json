@@ -1,0 +1,2911 @@
+{
+  "ok": true,
+  "engine": "searchdb",
+  "filter": {
+    "lang": null,
+    "genre": null,
+    "industry": null,
+    "tag": null,
+    "type": null
+  },
+  "items": [
+    {
+      "id": 933,
+      "media_id": 933,
+      "title": "Psycho Saiyaan",
+      "imdb_id": "tt39971916",
+      "imdb": "tt39971916",
+      "tmdb_id": 315008,
+      "key": "tt39971916",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "Kartik Pandey, a poetic student in Ujjain, becomes obsessed with Charu, convinced she is his destiny. When she disappears, he learns she’s trapped by ruthless gangster-politician Huntry Chauhan. Infiltrating Huntry’s haveli, Kartik enters a violent world of manipulation where love turns toxic, obsession deepens, and sanity blurs into madness.",
+      "poster_path": "/xW8UKl010jOVFmqYhcYDl7neTue.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xW8UKl010jOVFmqYhcYDl7neTue.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/xW8UKl010jOVFmqYhcYDl7neTue.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/xW8UKl010jOVFmqYhcYDl7neTue.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/q1lBzlEPpG2Q3CtFIoHEvQv0Zee.jpg",
+      "media_type": "series",
+      "watch": "/series/tt39971916",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Drama"
+      ],
+      "genre_slugs": [
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Prime Video",
+        "MX Player"
+      ],
+      "tag_slugs": [
+        "prime-video",
+        "mx-player"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 6,
+      "release_date": "2026-01-01",
+      "series_season": 1,
+      "series_episode": 6,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 932,
+      "media_id": 932,
+      "title": "M.S. Dhoni: The Untold Story",
+      "imdb_id": "tt4169250",
+      "imdb": "tt4169250",
+      "tmdb_id": 388333,
+      "key": "tt4169250",
+      "year": "2016",
+      "runtime": "3h 10m",
+      "runtime_minutes": 190,
+      "overview": "Based on the life story of Mahendra Singh Dhoni, and his journey to being the world cup winning captain of the Indian cricket team.",
+      "poster_path": "/lUpMckVHaB55YJ3SMK0arwxKmCt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/lUpMckVHaB55YJ3SMK0arwxKmCt.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/lUpMckVHaB55YJ3SMK0arwxKmCt.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/lUpMckVHaB55YJ3SMK0arwxKmCt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/oQCrHuAqqQCJ5H2gvAbsXd0T4Sw.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt4169250",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "U",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Drama"
+      ],
+      "genre_slugs": [
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "prime-video"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2016-01-01"
+    },
+    {
+      "id": 931,
+      "media_id": 931,
+      "title": "Kennedy",
+      "imdb_id": "tt27502523",
+      "imdb": "tt27502523",
+      "tmdb_id": 1112552,
+      "key": "tt27502523",
+      "year": "2023",
+      "runtime": "2h 27m",
+      "runtime_minutes": 147,
+      "overview": "An insomniac former cop, Kennedy has been presumed dead for years. Yet, in secret, he continues to serve a corrupt system while seeking redemption. Halfway between thriller and film noir, Kennedy chronicles a violent and bloody vendetta in the dark streets of Mumbai. At the rate of the murders, Kennedy's character reveals itself more and more and sinks into a spiral that seems to have no way out.",
+      "poster_path": "/oi8PrMckw1zOrkfVxwo0o6h7I27.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/oi8PrMckw1zOrkfVxwo0o6h7I27.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/oi8PrMckw1zOrkfVxwo0o6h7I27.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/oi8PrMckw1zOrkfVxwo0o6h7I27.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/AspsIxsgWYlV2hL2WD2FHQo9eVe.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt27502523",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Crime",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "crime",
+        "thriller"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "ZEE5"
+      ],
+      "tag_slugs": [
+        "zee5"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2023-01-01"
+    },
+    {
+      "id": 930,
+      "media_id": 930,
+      "title": "Satrangi: Badle Ka Khel",
+      "imdb_id": "tt41302276",
+      "imdb": "tt41302276",
+      "tmdb_id": 323210,
+      "key": "tt41302276",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "Witness the tale of Bablu, who is forced into Launda Naach, just like his murdered father. To what lengths will he go to avenge the wrongs that the powerful Singhs have bestowed on him and his family?",
+      "poster_path": "/9Me1JeDK1wPIc8MObq88GSM0VdQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/9Me1JeDK1wPIc8MObq88GSM0VdQ.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/9Me1JeDK1wPIc8MObq88GSM0VdQ.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/9Me1JeDK1wPIc8MObq88GSM0VdQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dxZjDg0bCUD1aJfLxIYnI1qrUBE.jpg",
+      "media_type": "series",
+      "watch": "/series/tt41302276",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "ZEE5"
+      ],
+      "tag_slugs": [
+        "zee5"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 7,
+      "release_date": "2026-01-01",
+      "series_season": 1,
+      "series_episode": 7,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 902,
+      "media_id": 902,
+      "title": "Vrushakarma",
+      "imdb_id": "tt28666886",
+      "imdb": "tt28666886",
+      "tmdb_id": 1395627,
+      "key": "tt28666886",
+      "year": "2026",
+      "runtime": "2h 54m",
+      "runtime_minutes": 174,
+      "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+      "poster_path": "/oANPotXFuL0S6hxoRTssrpYUoBE.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/oANPotXFuL0S6hxoRTssrpYUoBE.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/oANPotXFuL0S6hxoRTssrpYUoBE.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/oANPotXFuL0S6hxoRTssrpYUoBE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/q5GrH7opo6RBVGsJTiIwmFrMxRb.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt28666886",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Adventure",
+        "Mystery",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "adventure",
+        "mystery",
+        "thriller"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "ZEE5"
+      ],
+      "tag_slugs": [
+        "zee5"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 899,
+      "media_id": 899,
+      "title": "Jab We Met",
+      "imdb_id": "tt1093370",
+      "imdb": "tt1093370",
+      "tmdb_id": 11807,
+      "key": "tt1093370",
+      "year": "2007",
+      "runtime": "2h 18m",
+      "runtime_minutes": 138,
+      "overview": "A depressed wealthy businessman and a spunky carefree young woman embark on an unexpected journey that changes their lives.",
+      "poster_path": "/sQ7A7jyTbkK90vjd8yCRuoyL9CK.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/sQ7A7jyTbkK90vjd8yCRuoyL9CK.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/sQ7A7jyTbkK90vjd8yCRuoyL9CK.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/sQ7A7jyTbkK90vjd8yCRuoyL9CK.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/WJtnxUbB5kOqD0AfS4viDuHxbC.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt1093370",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "U",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama",
+        "romance"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Prime Video",
+        "JioHotstar",
+        "MX Player",
+        "ShemarooMe"
+      ],
+      "tag_slugs": [
+        "prime-video",
+        "jiohotstar",
+        "mx-player",
+        "shemaroome"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2007-01-01"
+    },
+    {
+      "id": 894,
+      "media_id": 894,
+      "title": "Nakhrewaalii",
+      "imdb_id": "tt27811608",
+      "imdb": "tt27811608",
+      "tmdb_id": 1202167,
+      "key": "tt27811608",
+      "year": "2026",
+      "runtime": "2h 09m",
+      "runtime_minutes": 129,
+      "overview": "Sumit Mishra cross-dresses as a woman to win over his love interest, Paridhi.",
+      "poster_path": "/oC8kSyOdioegcXl8OfcG6uctyK2.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/oC8kSyOdioegcXl8OfcG6uctyK2.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/oC8kSyOdioegcXl8OfcG6uctyK2.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/oC8kSyOdioegcXl8OfcG6uctyK2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/A2O0l7umo8cfY8swuJDyHhhJtIt.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt27811608",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Romance"
+      ],
+      "genre_slugs": [
+        "romance"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 887,
+      "media_id": 887,
+      "title": "Haiwaan",
+      "imdb_id": "tt32378175",
+      "imdb": "tt32378175",
+      "tmdb_id": 1475799,
+      "key": "tt32378175",
+      "year": "2026",
+      "runtime": "2h 44m",
+      "runtime_minutes": 164,
+      "overview": "A retired judge faces difficulty keeping his daughter safe from a convict he imprisoned. Later, when he gets murdered, a man with visual impairment who was loyal to him tries to defend his daughter.",
+      "poster_path": "/ykXYDPPvoPhTaBeQ90OibCaCOWX.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ykXYDPPvoPhTaBeQ90OibCaCOWX.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/ykXYDPPvoPhTaBeQ90OibCaCOWX.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/ykXYDPPvoPhTaBeQ90OibCaCOWX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zZgRsklJ46oGcHOwPnhtuiQ3NHH.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt32378175",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "BN",
+        "MR"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "BN",
+        "MR"
+      ],
+      "genre_names": [
+        "Crime",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "crime",
+        "thriller"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 882,
+      "media_id": 882,
+      "title": "Class",
+      "imdb_id": "tt22297684",
+      "imdb": "tt22297684",
+      "tmdb_id": 211116,
+      "key": "tt22297684",
+      "year": "2023",
+      "runtime": "50m",
+      "runtime_minutes": 50,
+      "overview": "Three students from a poor neighborhood join an exclusive high school for Delhi elite where dark secrets and rumors ultimately lead to murder.",
+      "poster_path": "/vo3NJhf4pejh1EsqU2AXgmECMLT.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/vo3NJhf4pejh1EsqU2AXgmECMLT.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/vo3NJhf4pejh1EsqU2AXgmECMLT.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/vo3NJhf4pejh1EsqU2AXgmECMLT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/h6lLioVCuRl6mqdU5yiEiEEDdi5.jpg",
+      "media_type": "series",
+      "watch": "/series/tt22297684",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Drama"
+      ],
+      "genre_slugs": [
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 8,
+      "release_date": "2023-01-01",
+      "series_season": 1,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 879,
+      "media_id": 879,
+      "title": "Adhure Hum Adhure Tum",
+      "imdb_id": "tt38866383",
+      "imdb": "tt38866383",
+      "tmdb_id": 1395907,
+      "key": "tt38866383",
+      "year": "2026",
+      "runtime": "1h 59m",
+      "runtime_minutes": 119,
+      "overview": "Former cricket star Raghav Dhawan scrambles to reclaim his life and estranged wife, only to find her dating the captain of the team he coaches.",
+      "poster_path": "/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/bskO1SdsjPQPc4tOaayb0Z3Gpf5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aHr0QzfhxP6Mp7YOP5KJk4Gv7Rh.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt38866383",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "NC16",
+      "langs": [
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "romance"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 875,
+      "media_id": 875,
+      "title": "Pehla Pyaar Doosri Baar",
+      "imdb_id": "tt46065968",
+      "imdb": "tt46065968",
+      "tmdb_id": 1772549,
+      "key": "tt46065968",
+      "year": "2026",
+      "runtime": "2h 30m",
+      "runtime_minutes": 150,
+      "overview": "Three friends attend their school reunion and enter into different relationships, discovering the trials, tribulations, allure, and absurdities of love.",
+      "poster_path": "/tGS4b47RIpF3DTAkezHBqfYNTm2.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tGS4b47RIpF3DTAkezHBqfYNTm2.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/tGS4b47RIpF3DTAkezHBqfYNTm2.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/tGS4b47RIpF3DTAkezHBqfYNTm2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fiIBbG6dkjyrZo3h4xVjNCGOVyF.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt46065968",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "NR",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama",
+        "romance"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 873,
+      "media_id": 873,
+      "title": "Doosra",
+      "imdb_id": "tt9123066",
+      "imdb": "tt9123066",
+      "tmdb_id": 1794929,
+      "key": "tt9123066",
+      "year": "2026",
+      "runtime": "1h 18m",
+      "runtime_minutes": 78,
+      "overview": "The 2002 NatWest Final was more than a cricketing victory for India. It was a moment when a nation found its voice, and a young girl found the courage to speak her truth.",
+      "poster_path": "/lIY3gG1sO6KkXLgmv0o9d23ykBP.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/lIY3gG1sO6KkXLgmv0o9d23ykBP.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/lIY3gG1sO6KkXLgmv0o9d23ykBP.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/lIY3gG1sO6KkXLgmv0o9d23ykBP.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ftWFF6CgMXEmnVa7pI6XhDgjPkk.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt9123066",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Drama"
+      ],
+      "genre_slugs": [
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 868,
+      "media_id": 868,
+      "title": "Savi",
+      "imdb_id": "tt32308617",
+      "imdb": "tt32308617",
+      "tmdb_id": 1264800,
+      "key": "tt32308617",
+      "year": "2024",
+      "runtime": "2h 03m",
+      "runtime_minutes": 123,
+      "overview": "Savi, a simple housewife, attempts a daring jailbreak to get her husband out of one of England's high-security prisons consisting of 400 inmates, 75 armed guards, and 60 surveillance cameras.",
+      "poster_path": "/adI8MKbKMViJe4KACtRhKufxNiv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/adI8MKbKMViJe4KACtRhKufxNiv.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/adI8MKbKMViJe4KACtRhKufxNiv.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/adI8MKbKMViJe4KACtRhKufxNiv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hWO3bXmW2G2T44uSWYFTana2BkP.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt32308617",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Action",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "thriller"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 866,
+      "media_id": 866,
+      "title": "Khufiya",
+      "imdb_id": "tt15433600",
+      "imdb": "tt15433600",
+      "tmdb_id": 878926,
+      "key": "tt15433600",
+      "year": "2023",
+      "runtime": "2h 38m",
+      "runtime_minutes": 158,
+      "overview": "When a mole in an intelligence unit leads to the murder of an undercover spy, a hardened agent relentlessly pursues him to avenge the death.",
+      "poster_path": "/bbHUuTEo2DsYLoXCjkL8kB0oPhy.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bbHUuTEo2DsYLoXCjkL8kB0oPhy.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/bbHUuTEo2DsYLoXCjkL8kB0oPhy.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/bbHUuTEo2DsYLoXCjkL8kB0oPhy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9Ijxw19fKxMr6bKEyfK3gQ9lVU1.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt15433600",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Crime",
+        "Mystery",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "crime",
+        "mystery",
+        "thriller"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2023-01-01"
+    },
+    {
+      "id": 864,
+      "media_id": 864,
+      "title": "Tu Hai Meri Kiran",
+      "imdb_id": "tt33321821",
+      "imdb": "tt33321821",
+      "tmdb_id": 1785611,
+      "key": "tt33321821",
+      "year": "2026",
+      "runtime": "2h 20m",
+      "runtime_minutes": 140,
+      "overview": "What starts as a real connection for her turns into his all-consuming obsession. As love darkens, the boundary between devotion and danger fades.",
+      "poster_path": "/jjlqHKzDTPJXDl0eb77Q20Aipuc.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/jjlqHKzDTPJXDl0eb77Q20Aipuc.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/jjlqHKzDTPJXDl0eb77Q20Aipuc.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/jjlqHKzDTPJXDl0eb77Q20Aipuc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zoiFEZmuX2dYQcYSIlxlgaLXWKQ.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt33321821",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "NR",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Romance",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "romance",
+        "thriller"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 840,
+      "media_id": 840,
+      "title": "Naadi Dosh",
+      "imdb_id": "tt20251716",
+      "imdb": "tt20251716",
+      "tmdb_id": 988716,
+      "key": "tt20251716",
+      "year": "2022",
+      "runtime": "2h 11m",
+      "runtime_minutes": 131,
+      "overview": "New generation love birds, Riddhi and Kevin, shrewdly tackle the issue of 'Naadi Dosh', an old and dogmatic faith.",
+      "poster_path": "/bDR3HJIXSOgUFLxRIU4eDLEQmcz.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bDR3HJIXSOgUFLxRIU4eDLEQmcz.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/bDR3HJIXSOgUFLxRIU4eDLEQmcz.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/bDR3HJIXSOgUFLxRIU4eDLEQmcz.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b2jTNlmeTt7IXmpVngV74fhgpVE.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt20251716",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "GU"
+      ],
+      "languages": [
+        "HI",
+        "GU"
+      ],
+      "genre_names": [
+        "Drama",
+        "Family",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "drama",
+        "family",
+        "romance"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "ShemarooMe"
+      ],
+      "tag_slugs": [
+        "shemaroome"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2022-01-01"
+    },
+    {
+      "id": 835,
+      "media_id": 835,
+      "title": "Love Lottery",
+      "imdb_id": "tt40039371",
+      "imdb": "tt40039371",
+      "tmdb_id": 1640649,
+      "key": "tt40039371",
+      "year": "2026",
+      "runtime": "2h 03m",
+      "runtime_minutes": 123,
+      "overview": "When a young woman, Bharani Verma, is found dead under mysterious circumstances, the police quickly arrest Kartik Saxena, making him the prime suspect in a seemingly open-and-shut murder case. But as the courtroom battle begins, every testimony uncovers new questions instead of answers. Hidden relationships, conflicting statements, and buried secrets gradually transform a simple murder trial into a gripping mystery where nothing is as it appears. Beyond the suspense, the film also explores a thought-provoking question: Have marriage and legal battles become a silent punishment for some innocent men, or is the truth far more complex than it seems? With every hearing, the truth becomes more elusive, and just when the verdict seems certain, an unexpected twist changes the entire direction of the case. A taut courtroom suspense thriller that keeps the audience guessing until the very last moment.",
+      "poster_path": "/nDyZIYsg9aguRWWOUkR5x4OQxD1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/nDyZIYsg9aguRWWOUkR5x4OQxD1.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/nDyZIYsg9aguRWWOUkR5x4OQxD1.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/nDyZIYsg9aguRWWOUkR5x4OQxD1.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wEwodGO5qaCERyreucYcPJ00zqi.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt40039371",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "thriller"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 833,
+      "media_id": 833,
+      "title": "Heeramandi: The Diamond Bazaar",
+      "imdb_id": "tt15204292",
+      "imdb": "tt15204292",
+      "tmdb_id": 156716,
+      "key": "tt15204292",
+      "year": "2024",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "The scheming Mallikajaan rules over an elite house of courtesans — but a new rival threatens her reign as rebellion brews in British-ruled India.",
+      "poster_path": "/uSmnvWK3bCPz87jkE0GpZsMnYpT.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/uSmnvWK3bCPz87jkE0GpZsMnYpT.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/uSmnvWK3bCPz87jkE0GpZsMnYpT.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/uSmnvWK3bCPz87jkE0GpZsMnYpT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/z0F11p7HBaIUizZHGzyZ32FLm7O.jpg",
+      "media_type": "series",
+      "watch": "/series/tt15204292",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Drama",
+        "War & Politics"
+      ],
+      "genre_slugs": [
+        "drama",
+        "war-politics"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 8,
+      "release_date": "2024-01-01",
+      "series_season": 1,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 815,
+      "media_id": 815,
+      "title": "Ishqnama",
+      "imdb_id": "tt39949888",
+      "imdb": "tt39949888",
+      "tmdb_id": 1649791,
+      "key": "tt39949888",
+      "year": "2026",
+      "runtime": "2h 25m",
+      "runtime_minutes": 145,
+      "overview": "Set in the early 1980s along the India-Pakistan border in Punjab, the story follows Nimma, a young Sikh student and poet from Indian Punjab, who falls deeply in love with Nasima, a Muslim girl from Pakistani Punjab.",
+      "poster_path": "/zrZ4dXr4teT8gqwQfUMdQMRZInH.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/zrZ4dXr4teT8gqwQfUMdQMRZInH.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/zrZ4dXr4teT8gqwQfUMdQMRZInH.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/zrZ4dXr4teT8gqwQfUMdQMRZInH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/A9XygLAzNTvIg2SRNovUrZNyg9v.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt39949888",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "",
+      "langs": [
+        "PA"
+      ],
+      "languages": [
+        "PA"
+      ],
+      "genre_names": [
+        "Music",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "music",
+        "romance"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Chaupal"
+      ],
+      "tag_slugs": [
+        "chaupal"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 814,
+      "media_id": 814,
+      "title": "Farzi",
+      "imdb_id": "tt15477488",
+      "imdb": "tt15477488",
+      "tmdb_id": 132117,
+      "key": "tt15477488",
+      "year": "2023",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "Sunny, a brilliant small-time artist is catapulted into the high-stakes world of counterfeiting when he creates the perfect fake currency note, even as Michael, a fiery, unorthodox task force officer wants to rid the country of the counterfeiting menace. In this thrilling cat-and-mouse race, losing is not an option!",
+      "poster_path": "/cTS86RwEBIDgCgUmjWQTSoPsK6p.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/cTS86RwEBIDgCgUmjWQTSoPsK6p.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/cTS86RwEBIDgCgUmjWQTSoPsK6p.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/cTS86RwEBIDgCgUmjWQTSoPsK6p.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rGkjtv6UdL1ysDmZuBjbNl3PAA1.jpg",
+      "media_type": "series",
+      "watch": "/series/tt15477488",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "prime-video"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 8,
+      "release_date": "2023-01-01",
+      "series_season": 1,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 813,
+      "media_id": 813,
+      "title": "Rangbaaz",
+      "imdb_id": "tt9420618",
+      "imdb": "tt9420618",
+      "tmdb_id": 85201,
+      "key": "tt9420618",
+      "year": "2018",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "Shiv Prakash Shukla a 25 year age boy from Gorakhpur becomes the deadliest gangster of Uttar Pradesh in 1990s. He works for powerful politicians and involves in organised crimes. The state government felt danger from him and form STF to get him killed in a police encounter by tracking his mobile phone location.",
+      "poster_path": "/pzs6o3OIly2SAssgP3GRCFpAKsD.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/pzs6o3OIly2SAssgP3GRCFpAKsD.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/pzs6o3OIly2SAssgP3GRCFpAKsD.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/pzs6o3OIly2SAssgP3GRCFpAKsD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wslIMaEzoRhm93C1KAMQOpApcfI.jpg",
+      "media_type": "series",
+      "watch": "/series/tt9420618",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN",
+        "BN",
+        "MR"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN",
+        "BN",
+        "MR"
+      ],
+      "genre_names": [
+        "Action & Adventure",
+        "Crime",
+        "Reality"
+      ],
+      "genre_slugs": [
+        "action-adventure",
+        "crime",
+        "reality"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "ZEE5"
+      ],
+      "tag_slugs": [
+        "zee5"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 32,
+      "release_date": "2018-01-01",
+      "series_season": 4,
+      "series_episode": 8,
+      "series_ongoing": true,
+      "series_badge": "S01-S04 EP08"
+    },
+    {
+      "id": 809,
+      "media_id": 809,
+      "title": "Love Scam Aur Dhokha: The Sukesh Chandrashekhar Story",
+      "imdb_id": "tt52595848",
+      "imdb": "tt52595848",
+      "tmdb_id": 1852796,
+      "key": "tt52595848",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "It delves into a fraud case allegedly worth 200 Indian rupees and the network of connections involving Bollywood celebrities and politics.",
+      "poster_path": "/5xy8p1vZnBDIIAxT0Z6VBnV1Pbh.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/5xy8p1vZnBDIIAxT0Z6VBnV1Pbh.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/5xy8p1vZnBDIIAxT0Z6VBnV1Pbh.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/5xy8p1vZnBDIIAxT0Z6VBnV1Pbh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/8zJ7pMb4puV9ocJlrG0Y1yBD4y4.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt52595848",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "NC16",
+      "langs": [
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Crime",
+        "Documentary"
+      ],
+      "genre_slugs": [
+        "crime",
+        "documentary"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 808,
+      "media_id": 808,
+      "title": "Udta Teer",
+      "imdb_id": "tt31806773",
+      "imdb": "tt31806773",
+      "tmdb_id": 1375156,
+      "key": "tt31806773",
+      "year": "2026",
+      "runtime": "2h 17m",
+      "runtime_minutes": 137,
+      "overview": "An amnesiac Pakistani spy wakes up believing he is a patriotic Indian counter-terrorism officer.",
+      "poster_path": "/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ncVecUcDZe1EOWtHaU2f8BFvbx4.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt31806773",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 13+",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Action",
+        "Comedy"
+      ],
+      "genre_slugs": [
+        "action",
+        "comedy"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 805,
+      "media_id": 805,
+      "title": "Chor Nikal Ke Bhaga 2",
+      "imdb_id": "tt38354266",
+      "imdb": "tt38354266",
+      "tmdb_id": 1417487,
+      "key": "tt38354266",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+      "poster_path": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rFLYKMs6noj5z7NeHJsE4oHaF73.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt38354266",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "NC16",
+      "langs": [
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Action",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "thriller"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 802,
+      "media_id": 802,
+      "title": "Call Me Bae",
+      "imdb_id": "tt21908964",
+      "imdb": "tt21908964",
+      "tmdb_id": 238108,
+      "key": "tt21908964",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "Bae, billionaire fashionista is disowned by her ultra-rich family, owing to a salacious scandal and for the first time in her life, has to fend for herself. On this journey, she overcomes stereotypes and discovers who she really is.",
+      "poster_path": "/qdWoYn4KOiZNjR4EOHUsNjamzJ0.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/qdWoYn4KOiZNjR4EOHUsNjamzJ0.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/qdWoYn4KOiZNjR4EOHUsNjamzJ0.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/qdWoYn4KOiZNjR4EOHUsNjamzJ0.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fZXW2QPESgq0nls3KI8KmpN94RI.jpg",
+      "media_type": "series",
+      "watch": "/series/tt21908964",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "prime-video"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 16,
+      "release_date": "2026-01-01",
+      "series_season": 2,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01-S02"
+    },
+    {
+      "id": 792,
+      "media_id": 792,
+      "title": "Bandaa Singh Chaudhary",
+      "imdb_id": "tt33529930",
+      "imdb": "tt33529930",
+      "tmdb_id": 1221191,
+      "key": "tt33529930",
+      "year": "2024",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "An upcoming film starring Arshad Warsi.",
+      "poster_path": "/dnWvZsgNFwc5auAvChSeQhlGPAq.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/dnWvZsgNFwc5auAvChSeQhlGPAq.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/dnWvZsgNFwc5auAvChSeQhlGPAq.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/dnWvZsgNFwc5auAvChSeQhlGPAq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tKGsftfcfcNxyEWpe3FglfCi6hH.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt33529930",
+      "has_imax": false,
+      "quality": "4K",
+      "age_rating": "",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Action",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "thriller"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "720p",
+        "1080p",
+        "2160p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 767,
+      "media_id": 767,
+      "title": "Brown",
+      "imdb_id": "tt26766517",
+      "imdb": "tt26766517",
+      "tmdb_id": 226560,
+      "key": "tt26766517",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "Brown is a recovering alcoholic, who works for Kolkata Police and has to investigate the murder of a young woman from a well-known family.",
+      "poster_path": "/nRXe63wEpuoujZIQ4uMWI0VgmV2.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/nRXe63wEpuoujZIQ4uMWI0VgmV2.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/nRXe63wEpuoujZIQ4uMWI0VgmV2.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/nRXe63wEpuoujZIQ4uMWI0VgmV2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/2ACQpK11dYsmwtqJRAJ9IrEyeKe.jpg",
+      "media_type": "series",
+      "watch": "/series/tt26766517",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "genre_slugs": [
+        "crime",
+        "drama",
+        "mystery"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "ZEE5"
+      ],
+      "tag_slugs": [
+        "zee5"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 7,
+      "release_date": "2026-01-01",
+      "series_season": 1,
+      "series_episode": 7,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 765,
+      "media_id": 765,
+      "title": "Gram Chikitsalay",
+      "imdb_id": "tt34773311",
+      "imdb": "tt34773311",
+      "tmdb_id": 290138,
+      "key": "tt34773311",
+      "year": "2026",
+      "runtime": "40m",
+      "runtime_minutes": 40,
+      "overview": "The young, idealistic and brilliant Dr. Prabhat, takes charge of a neglected Primary Health Centre in a North India Village hoping to bring about much needed changes only to realise it is he who will have do change before anything else.",
+      "poster_path": "/8skEAMrP1U7iQuHt3ce8V48dp5w.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/8skEAMrP1U7iQuHt3ce8V48dp5w.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/8skEAMrP1U7iQuHt3ce8V48dp5w.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/8skEAMrP1U7iQuHt3ce8V48dp5w.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/k2RvAGp7b9Yh2py7NC6ZFZ9N5gR.jpg",
+      "media_type": "series",
+      "watch": "/series/tt34773311",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "prime-video"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 10,
+      "release_date": "2026-01-01",
+      "series_season": 2,
+      "series_episode": 5,
+      "series_ongoing": false,
+      "series_badge": "S01-S02"
+    },
+    {
+      "id": 764,
+      "media_id": 764,
+      "title": "Gold",
+      "imdb_id": "tt6173990",
+      "imdb": "tt6173990",
+      "tmdb_id": 478682,
+      "key": "tt6173990",
+      "year": "2018",
+      "runtime": "2h 50m",
+      "runtime_minutes": 170,
+      "overview": "Set in 1948, the historic story of India's first Olympic medal post their independence.",
+      "poster_path": "/xCcdW6nHRcrKWraErYV5g3tut7Q.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xCcdW6nHRcrKWraErYV5g3tut7Q.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/xCcdW6nHRcrKWraErYV5g3tut7Q.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/xCcdW6nHRcrKWraErYV5g3tut7Q.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/yEaP3drEAqFIWfiOuhELKsJsqx6.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt6173990",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Drama",
+        "History"
+      ],
+      "genre_slugs": [
+        "drama",
+        "history"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2018-01-01"
+    },
+    {
+      "id": 763,
+      "media_id": 763,
+      "title": "Masaan",
+      "imdb_id": "tt4635372",
+      "imdb": "tt4635372",
+      "tmdb_id": 336203,
+      "key": "tt4635372",
+      "year": "2015",
+      "runtime": "1h 49m",
+      "runtime_minutes": 109,
+      "overview": "Four lives intersect along the Ganges: a low caste boy in hopeless love, a daughter ridden with guilt of a sexual encounter ending in a tragedy, a hapless father with fading morality, and a spirited child yearning for a family, long to escape the moral constructs of a small-town.",
+      "poster_path": "/wgcPR6Weth2yJDo5wBdNqW2TD6J.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/wgcPR6Weth2yJDo5wBdNqW2TD6J.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/wgcPR6Weth2yJDo5wBdNqW2TD6J.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/wgcPR6Weth2yJDo5wBdNqW2TD6J.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6vTv4OEy7Qq4FGeDpWxBsAXyTH.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt4635372",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Drama"
+      ],
+      "genre_slugs": [
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Prime Video",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "prime-video",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2015-01-01"
+    },
+    {
+      "id": 761,
+      "media_id": 761,
+      "title": "IC 814: The Kandahar Hijack",
+      "imdb_id": "tt28106741",
+      "imdb": "tt28106741",
+      "tmdb_id": 247829,
+      "key": "tt28106741",
+      "year": "2024",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "When IC 814 gets hijacked on its way to Delhi, hundreds of lives are at stake as the country faces its longest and most alarming aviation crisis.",
+      "poster_path": "/u8b8sdWzzvAIKjTBGh9aCio6hU6.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/u8b8sdWzzvAIKjTBGh9aCio6hU6.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/u8b8sdWzzvAIKjTBGh9aCio6hU6.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/u8b8sdWzzvAIKjTBGh9aCio6hU6.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fzq5QiEtx8MCtQ4yTZzWbJHnstr.jpg",
+      "media_type": "series",
+      "watch": "/series/tt28106741",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Drama",
+        "War & Politics"
+      ],
+      "genre_slugs": [
+        "drama",
+        "war-politics"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 6,
+      "release_date": "2024-01-01",
+      "series_season": 1,
+      "series_episode": 6,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 759,
+      "media_id": 759,
+      "title": "A Simple Murder",
+      "imdb_id": "tt13085546",
+      "imdb": "tt13085546",
+      "tmdb_id": 113423,
+      "key": "tt13085546",
+      "year": "2020",
+      "runtime": "32m",
+      "runtime_minutes": 32,
+      "overview": "A failed entrepreneur, Manish, has a lot going on in life, personal and professional, when he finds himself involved in a case of mistaken identity and ends up getting a contract to kill a young girl, along with an advance of five lakh rupees. The target is the daughter of an influential politician, who has his eyes on the Hoshiarpur ticket. Amid the chaos, Manish, and his wife, Richa must make choices where either greed will get the better of them or they will find their lost sense of self worth.",
+      "poster_path": "/q5iY44OPmoVeswiNuJDovOv6KO5.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/q5iY44OPmoVeswiNuJDovOv6KO5.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/q5iY44OPmoVeswiNuJDovOv6KO5.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/q5iY44OPmoVeswiNuJDovOv6KO5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/z8Bu5POmWvbkFPl76Pr098EvP0M.jpg",
+      "media_type": "series",
+      "watch": "/series/tt13085546",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Action & Adventure",
+        "Crime"
+      ],
+      "genre_slugs": [
+        "action-adventure",
+        "crime"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "SonyLIV"
+      ],
+      "tag_slugs": [
+        "sonyliv"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 7,
+      "release_date": "2020-01-01",
+      "series_season": 1,
+      "series_episode": 7,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 758,
+      "media_id": 758,
+      "title": "Gyaarah Gyaarah",
+      "imdb_id": "tt26915338",
+      "imdb": "tt26915338",
+      "tmdb_id": 259688,
+      "key": "tt26915338",
+      "year": "2024",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "Three cops defy the rules of time to investigate and deliver justice in a series of cold cases. How far will they go as they work from within the corrupt system to bring the criminals to book?",
+      "poster_path": "/ceYC09Vl6hgEHIQkGiWrN4AOC2x.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ceYC09Vl6hgEHIQkGiWrN4AOC2x.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/ceYC09Vl6hgEHIQkGiWrN4AOC2x.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/ceYC09Vl6hgEHIQkGiWrN4AOC2x.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7PnFIa4f2QrKVAQHoJbEIKiCAtR.jpg",
+      "media_type": "series",
+      "watch": "/series/tt26915338",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "genre_slugs": [
+        "drama",
+        "sci-fi-fantasy"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "ZEE5"
+      ],
+      "tag_slugs": [
+        "zee5"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 8,
+      "release_date": "2024-01-01",
+      "series_season": 1,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 757,
+      "media_id": 757,
+      "title": "Khakee: The Bihar Chapter",
+      "imdb_id": "tt23037654",
+      "imdb": "tt23037654",
+      "tmdb_id": 213635,
+      "key": "tt23037654",
+      "year": "2022",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "As a righteous cop pursues a merciless criminal in Bihar, he finds himself navigating a deadly chase and a moral battle mired in corruption.",
+      "poster_path": "/xvr3WrwAQMlcb00OZEos9nLekTE.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xvr3WrwAQMlcb00OZEos9nLekTE.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/xvr3WrwAQMlcb00OZEos9nLekTE.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/xvr3WrwAQMlcb00OZEos9nLekTE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aFX94ueRvK8dkKbC0kDEM0Pj10L.jpg",
+      "media_type": "series",
+      "watch": "/series/tt23037654",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 13+",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 7,
+      "release_date": "2022-01-01",
+      "series_season": 1,
+      "series_episode": 7,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 754,
+      "media_id": 754,
+      "title": "Khakee: The Bengal Chapter",
+      "imdb_id": "tt34569030",
+      "imdb": "tt34569030",
+      "tmdb_id": 282394,
+      "key": "tt34569030",
+      "year": "2025",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "When upright cop Arjun Maitra takes on Kolkata's feared don Bagha and his henchmen, he must battle a broken system and navigate bloody gang wars.",
+      "poster_path": "/bkjwVqKmQdXqzXAGsuiWIBEjE88.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bkjwVqKmQdXqzXAGsuiWIBEjE88.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/bkjwVqKmQdXqzXAGsuiWIBEjE88.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/bkjwVqKmQdXqzXAGsuiWIBEjE88.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4dJ9dGk15VFyJVZMTWOyzuCk4a3.jpg",
+      "media_type": "series",
+      "watch": "/series/tt34569030",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "BN"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "BN"
+      ],
+      "genre_names": [
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 7,
+      "release_date": "2025-01-01",
+      "series_season": 1,
+      "series_episode": 7,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 734,
+      "media_id": 734,
+      "title": "Tiger 3",
+      "imdb_id": "tt18411490",
+      "imdb": "tt18411490",
+      "tmdb_id": 720557,
+      "key": "tt18411490",
+      "year": "2023",
+      "runtime": "2h 30m",
+      "runtime_minutes": 150,
+      "overview": "Spy couple Tiger and Zoya face a ruthless enemy with a personal vendetta.",
+      "poster_path": "/7wgED7Yx9VLcNWSO91VgwicHmMD.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/7wgED7Yx9VLcNWSO91VgwicHmMD.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/7wgED7Yx9VLcNWSO91VgwicHmMD.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/7wgED7Yx9VLcNWSO91VgwicHmMD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gwtwjhikFumL8Xf8l6HwTQ1SjMt.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt18411490",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 13+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "adventure",
+        "thriller"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "prime-video"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2023-01-01"
+    },
+    {
+      "id": 732,
+      "media_id": 732,
+      "title": "Scam 2003: The Telgi Story",
+      "imdb_id": "tt28804856",
+      "imdb": "tt28804856",
+      "tmdb_id": 229403,
+      "key": "tt28804856",
+      "year": "2023",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "It will follow the life of Telgi, born in Khanapur in the state of Karnataka, as he became the mastermind behind one of India’s most ingenious scams, which spread across 18 states and shook the entire country",
+      "poster_path": "/wsTVqPNNOOvUXKRJv0DstHUDIw8.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/wsTVqPNNOOvUXKRJv0DstHUDIw8.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/wsTVqPNNOOvUXKRJv0DstHUDIw8.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/wsTVqPNNOOvUXKRJv0DstHUDIw8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cpt1ag1Oy4yOch8qd4TUPHIwCsX.jpg",
+      "media_type": "series",
+      "watch": "/series/tt28804856",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "SonyLIV"
+      ],
+      "tag_slugs": [
+        "sonyliv"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 10,
+      "release_date": "2023-01-01",
+      "series_season": 1,
+      "series_episode": 10,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 730,
+      "media_id": 730,
+      "title": "Bhool Chuk Maaf",
+      "imdb_id": "tt32058735",
+      "imdb": "tt32058735",
+      "tmdb_id": 1301632,
+      "key": "tt32058735",
+      "year": "2025",
+      "runtime": "2h 01m",
+      "runtime_minutes": 121,
+      "overview": "Ranjan, a small-town romantic boy from Banaras, lands a government job to marry Titli, but forgets to vow to Lord Shiva, causing him to be trapped in a time loop. A tale of love, fate, and redemption unfolds, as Ranjan tries to end the loop and get married.",
+      "poster_path": "/xcJ5awcJHdtGIueaNAFnktiGmog.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xcJ5awcJHdtGIueaNAFnktiGmog.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/xcJ5awcJHdtGIueaNAFnktiGmog.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/xcJ5awcJHdtGIueaNAFnktiGmog.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/c3c9qcUWA9u99RDipH3JL54FT6J.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt32058735",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 13+",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "romance"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "prime-video"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 722,
+      "media_id": 722,
+      "title": "Maarrich",
+      "imdb_id": "tt13878694",
+      "imdb": "tt13878694",
+      "tmdb_id": 787538,
+      "key": "tt13878694",
+      "year": "2022",
+      "runtime": "2h 06m",
+      "runtime_minutes": 126,
+      "overview": "2 brutal murders, 6 suspects and one fearless cop - Rajiv Dixit, a sharp-witted Mumbai police officer , is on a mission to track down the unidentified killer behind these murders.",
+      "poster_path": "/nF951LtB1YoOm7OoN4ZhhnpUHPj.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/nF951LtB1YoOm7OoN4ZhhnpUHPj.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/nF951LtB1YoOm7OoN4ZhhnpUHPj.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/nF951LtB1YoOm7OoN4ZhhnpUHPj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/plmx2cHO9f8dz3eQlATszRV3qGO.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt13878694",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Crime",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "crime",
+        "thriller"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2022-01-01"
+    },
+    {
+      "id": 713,
+      "media_id": 713,
+      "title": "Nayyi Navelli",
+      "imdb_id": "tt40855841",
+      "imdb": "tt40855841",
+      "tmdb_id": 1654581,
+      "key": "tt40855841",
+      "year": "2026",
+      "runtime": "2h 18m",
+      "runtime_minutes": 138,
+      "overview": "A new bride's arrival turns a turbulent household in Meerut into a picture of domestic harmony, until her brother-in-law grows convinced that his seemingly perfect sister-in-law is secretly a witch.",
+      "poster_path": "/aZEKuzGt7ObqoKjTM4kcMd0klYy.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/aZEKuzGt7ObqoKjTM4kcMd0klYy.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/aZEKuzGt7ObqoKjTM4kcMd0klYy.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/aZEKuzGt7ObqoKjTM4kcMd0klYy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3aXMkyp0Pv2WGyvm2NUdtMXwY2P.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt40855841",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "genre_slugs": [
+        "adventure",
+        "comedy",
+        "drama",
+        "fantasy"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "prime-video"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 708,
+      "media_id": 708,
+      "title": "Prahaar: The Untold Story of Ujjwal Nikam",
+      "imdb_id": "tt28773062",
+      "imdb": "tt28773062",
+      "tmdb_id": 1081010,
+      "key": "tt28773062",
+      "year": "2026",
+      "runtime": "2h 21m",
+      "runtime_minutes": 141,
+      "overview": "Public prosecutor Ujjwal Nikam takes on one of the most high-profile criminal cases in India’s history, leading the prosecution in the trial of Ajmal Kasab following the 26/11 Mumbai terror attacks. As he battles to uncover the truth and secure justice, Nikam must confront the immense personal and professional burden of a case that will define his legacy.",
+      "poster_path": "/wTrBTNfHHmpPwiB9rpn0tGbSW1m.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/wTrBTNfHHmpPwiB9rpn0tGbSW1m.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/wTrBTNfHHmpPwiB9rpn0tGbSW1m.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/wTrBTNfHHmpPwiB9rpn0tGbSW1m.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/8S2DXdKY23wfYq4v0awYXov4c8g.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt28773062",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 678,
+      "media_id": 678,
+      "title": "Scam 1992: The Harshad Mehta Story",
+      "imdb_id": "tt12392504",
+      "imdb": "tt12392504",
+      "tmdb_id": 111188,
+      "key": "tt12392504",
+      "year": "2020",
+      "runtime": "55m",
+      "runtime_minutes": 55,
+      "overview": "Set in 1980's & 90's Bombay, Scam 1992 follows the life of Harshad Mehta - a stockbroker who single-handedly took the stock market to dizzying heights & his catastrophic downfall. Being directed by National Award-winning filmmaker Hansal Mehta, the series is based on journalist Debashis Basu & Sucheta Dalal's book \"The Scam\".",
+      "poster_path": "/cBVPwBSVNSVtQocQfyHPFqoIohj.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/cBVPwBSVNSVtQocQfyHPFqoIohj.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/cBVPwBSVNSVtQocQfyHPFqoIohj.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/cBVPwBSVNSVtQocQfyHPFqoIohj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tTYP1npvBU90NthceezScfXGiOl.jpg",
+      "media_type": "series",
+      "watch": "/series/tt12392504",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "TV-14",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "SonyLIV"
+      ],
+      "tag_slugs": [
+        "sonyliv"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 10,
+      "release_date": "2020-01-01",
+      "series_season": 1,
+      "series_episode": 10,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 674,
+      "media_id": 674,
+      "title": "Haseen Dillruba",
+      "imdb_id": "tt11027830",
+      "imdb": "tt11027830",
+      "tmdb_id": 695969,
+      "key": "tt11027830",
+      "year": "2021",
+      "runtime": "2h 16m",
+      "runtime_minutes": 136,
+      "overview": "Under investigation as a suspect in her husband's murder, a wife reveals details of their thorny marriage that seem to only further blur the truth.",
+      "poster_path": "/zJWlmVJFTsearu5SXSZnSRJCEIo.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/zJWlmVJFTsearu5SXSZnSRJCEIo.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/zJWlmVJFTsearu5SXSZnSRJCEIo.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/zJWlmVJFTsearu5SXSZnSRJCEIo.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ohBudODLg90h2R8jQf4DvfGjY4A.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt11027830",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "R",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Mystery",
+        "Romance",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "mystery",
+        "romance",
+        "thriller"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2021-01-01"
+    },
+    {
+      "id": 666,
+      "media_id": 666,
+      "title": "Munjya",
+      "imdb_id": "tt27995594",
+      "imdb": "tt27995594",
+      "tmdb_id": 1187058,
+      "key": "tt27995594",
+      "year": "2024",
+      "runtime": "2h 01m",
+      "runtime_minutes": 121,
+      "overview": "A young man's visit to his native village unveils a family secret and a vengeful spirit, Munjya, who wants to get married. Now the young man must fight to protect himself and his love from Munjya's clutches leading to a humorously chaotic and terrifying adventure.",
+      "poster_path": "/ylYdXu0SM79Qs7vOz6q7mBxanVD.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ylYdXu0SM79Qs7vOz6q7mBxanVD.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/ylYdXu0SM79Qs7vOz6q7mBxanVD.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/ylYdXu0SM79Qs7vOz6q7mBxanVD.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4Yr1efAiQ55YdV9R7N4WOntpmZ5.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt27995594",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Horror"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "horror"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 663,
+      "media_id": 663,
+      "title": "Stree 2",
+      "imdb_id": "tt27510174",
+      "imdb": "tt27510174",
+      "tmdb_id": 1112426,
+      "key": "tt27510174",
+      "year": "2024",
+      "runtime": "2h 23m",
+      "runtime_minutes": 143,
+      "overview": "Following the events of 'Stree', the town of Chanderi is being haunted again. This time, women are mysteriously abducted by a terrifying headless entity. Once again, it's up to Vicky and friends to save their town and loved ones.",
+      "poster_path": "/nfnhwfUEFuSOxxf4jDdBlY6Lccw.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/nfnhwfUEFuSOxxf4jDdBlY6Lccw.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/nfnhwfUEFuSOxxf4jDdBlY6Lccw.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/nfnhwfUEFuSOxxf4jDdBlY6Lccw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/8D6M5ZqoM1cL5oeVenlSzLvTM5c.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt27510174",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Horror"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "horror"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "prime-video"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 658,
+      "media_id": 658,
+      "title": "Baby John",
+      "imdb_id": "tt27757805",
+      "imdb": "tt27757805",
+      "tmdb_id": 1083241,
+      "key": "tt27757805",
+      "year": "2024",
+      "runtime": "2h 42m",
+      "runtime_minutes": 162,
+      "overview": "John's peaceful life with daughter Khushi is disrupted by a sex-trafficking gang. Revealing his past as DCP Satya, he seeks revenge for his family's murder, saving minor girls and punishing the criminals, before starting anew.",
+      "poster_path": "/5Oqsh17dq0cIRFPynPNy5elmyxW.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/5Oqsh17dq0cIRFPynPNy5elmyxW.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/5Oqsh17dq0cIRFPynPNy5elmyxW.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/5Oqsh17dq0cIRFPynPNy5elmyxW.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7jFpkdhPn1s7tc7S71wR64qpVWE.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt27757805",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "crime",
+        "drama",
+        "thriller"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "prime-video"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 656,
+      "media_id": 656,
+      "title": "Deva",
+      "imdb_id": "tt27852049",
+      "imdb": "tt27852049",
+      "tmdb_id": 1195430,
+      "key": "tt27852049",
+      "year": "2025",
+      "runtime": "2h 35m",
+      "runtime_minutes": 155,
+      "overview": "Dev Ambre, a ruthless cop, loses his memory in an accident just after he has finished solving a murder case and now has to reinvestigate it while keeping his memory loss a secret from everyone except DCP Farhan Khan.",
+      "poster_path": "/8KGVSYfwLQMdAUgtuiXMl7ohg1a.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/8KGVSYfwLQMdAUgtuiXMl7ohg1a.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/8KGVSYfwLQMdAUgtuiXMl7ohg1a.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/8KGVSYfwLQMdAUgtuiXMl7ohg1a.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/lqHt4icP1GTaNBeVTxTrwTZdoAW.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt27852049",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Action",
+        "Crime",
+        "Mystery",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "action",
+        "crime",
+        "mystery",
+        "thriller"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 645,
+      "media_id": 645,
+      "title": "Chhichhore",
+      "imdb_id": "tt9052870",
+      "imdb": "tt9052870",
+      "tmdb_id": 596650,
+      "key": "tt9052870",
+      "year": "2019",
+      "runtime": "2h 26m",
+      "runtime_minutes": 146,
+      "overview": "A young man who is hospitalized learns about his parents' college life.",
+      "poster_path": "/56snL7jpuKS80WBSXJCg59XdvM3.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/56snL7jpuKS80WBSXJCg59XdvM3.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/56snL7jpuKS80WBSXJCg59XdvM3.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/56snL7jpuKS80WBSXJCg59XdvM3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/32RgjX5oniUvL9UpU8TiYlmaydC.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt9052870",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "U",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama",
+        "romance"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "jiohotstar"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2019-01-01"
+    }
+  ],
+  "found": 158,
+  "page": 1,
+  "per_page": 48,
+  "pages": 4,
+  "took_ms": 3
+}

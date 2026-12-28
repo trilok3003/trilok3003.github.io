@@ -1,0 +1,3062 @@
+{
+  "ok": true,
+  "engine": "searchdb",
+  "filter": {
+    "lang": null,
+    "genre": null,
+    "industry": null,
+    "tag": null,
+    "type": null
+  },
+  "items": [
+    {
+      "id": 934,
+      "media_id": 934,
+      "title": "The House of the Spirits",
+      "imdb_id": "tt33022938",
+      "imdb": "tt33022938",
+      "tmdb_id": 259702,
+      "key": "tt33022938",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "The epic tale of a proud and passionate family, secret loves, and bloody revolution. The Trueba family's passions, struggles, and secrets span a century of violent social change, culminating in a crisis that hurls the proud, tyrannical patriarch and his beloved granddaughter towards opposite sides of the fence.",
+      "poster_path": "/yb682O0KCZlS5qRydxOytO5A6co.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/yb682O0KCZlS5qRydxOytO5A6co.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/yb682O0KCZlS5qRydxOytO5A6co.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/yb682O0KCZlS5qRydxOytO5A6co.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/u2nBtDrTOIi9u78c02bL0A3lo7Y.jpg",
+      "media_type": "series",
+      "watch": "/series/tt33022938",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "TV-MA",
+      "langs": [
+        "EN",
+        "HI",
+        "ES"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "ES"
+      ],
+      "genre_names": [
+        "Drama"
+      ],
+      "genre_slugs": [
+        "drama"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "prime-video"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 8,
+      "release_date": "2026-01-01",
+      "series_season": 1,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 933,
+      "media_id": 933,
+      "title": "Psycho Saiyaan",
+      "imdb_id": "tt39971916",
+      "imdb": "tt39971916",
+      "tmdb_id": 315008,
+      "key": "tt39971916",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "Kartik Pandey, a poetic student in Ujjain, becomes obsessed with Charu, convinced she is his destiny. When she disappears, he learns she’s trapped by ruthless gangster-politician Huntry Chauhan. Infiltrating Huntry’s haveli, Kartik enters a violent world of manipulation where love turns toxic, obsession deepens, and sanity blurs into madness.",
+      "poster_path": "/xW8UKl010jOVFmqYhcYDl7neTue.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xW8UKl010jOVFmqYhcYDl7neTue.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/xW8UKl010jOVFmqYhcYDl7neTue.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/xW8UKl010jOVFmqYhcYDl7neTue.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/q1lBzlEPpG2Q3CtFIoHEvQv0Zee.jpg",
+      "media_type": "series",
+      "watch": "/series/tt39971916",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Drama"
+      ],
+      "genre_slugs": [
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Prime Video",
+        "MX Player"
+      ],
+      "tag_slugs": [
+        "prime-video",
+        "mx-player"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 6,
+      "release_date": "2026-01-01",
+      "series_season": 1,
+      "series_episode": 6,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 932,
+      "media_id": 932,
+      "title": "M.S. Dhoni: The Untold Story",
+      "imdb_id": "tt4169250",
+      "imdb": "tt4169250",
+      "tmdb_id": 388333,
+      "key": "tt4169250",
+      "year": "2016",
+      "runtime": "3h 10m",
+      "runtime_minutes": 190,
+      "overview": "Based on the life story of Mahendra Singh Dhoni, and his journey to being the world cup winning captain of the Indian cricket team.",
+      "poster_path": "/lUpMckVHaB55YJ3SMK0arwxKmCt.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/lUpMckVHaB55YJ3SMK0arwxKmCt.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/lUpMckVHaB55YJ3SMK0arwxKmCt.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/lUpMckVHaB55YJ3SMK0arwxKmCt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/oQCrHuAqqQCJ5H2gvAbsXd0T4Sw.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt4169250",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "U",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Drama"
+      ],
+      "genre_slugs": [
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "prime-video"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2016-01-01"
+    },
+    {
+      "id": 930,
+      "media_id": 930,
+      "title": "Satrangi: Badle Ka Khel",
+      "imdb_id": "tt41302276",
+      "imdb": "tt41302276",
+      "tmdb_id": 323210,
+      "key": "tt41302276",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "Witness the tale of Bablu, who is forced into Launda Naach, just like his murdered father. To what lengths will he go to avenge the wrongs that the powerful Singhs have bestowed on him and his family?",
+      "poster_path": "/9Me1JeDK1wPIc8MObq88GSM0VdQ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/9Me1JeDK1wPIc8MObq88GSM0VdQ.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/9Me1JeDK1wPIc8MObq88GSM0VdQ.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/9Me1JeDK1wPIc8MObq88GSM0VdQ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dxZjDg0bCUD1aJfLxIYnI1qrUBE.jpg",
+      "media_type": "series",
+      "watch": "/series/tt41302276",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "ZEE5"
+      ],
+      "tag_slugs": [
+        "zee5"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 7,
+      "release_date": "2026-01-01",
+      "series_season": 1,
+      "series_episode": 7,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 928,
+      "media_id": 928,
+      "title": "Passengers",
+      "imdb_id": "tt1355644",
+      "imdb": "tt1355644",
+      "tmdb_id": 274870,
+      "key": "tt1355644",
+      "year": "2016",
+      "runtime": "1h 56m",
+      "runtime_minutes": 116,
+      "overview": "A spacecraft traveling to a distant colony planet and transporting thousands of people has a malfunction in its sleep chambers. As a result, two passengers are awakened 90 years early.",
+      "poster_path": "/jK9S6HANSf2no64v1x1HxfcpmcA.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/jK9S6HANSf2no64v1x1HxfcpmcA.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/jK9S6HANSf2no64v1x1HxfcpmcA.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/jK9S6HANSf2no64v1x1HxfcpmcA.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gHz4ZQytRs8YGrqFMwB3Vrr8pig.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt1355644",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "PG-13",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Drama",
+        "Romance",
+        "Science Fiction"
+      ],
+      "genre_slugs": [
+        "drama",
+        "romance",
+        "science-fiction"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "SonyLIV"
+      ],
+      "tag_slugs": [
+        "sonyliv"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2016-01-01"
+    },
+    {
+      "id": 926,
+      "media_id": 926,
+      "title": "Locke & Key",
+      "imdb_id": "tt3007572",
+      "imdb": "tt3007572",
+      "tmdb_id": 86423,
+      "key": "tt3007572",
+      "year": "2022",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "After their dad's murder, three siblings move with their mom to his ancestral estate, where they discover magical keys that unlock powers — and secrets.",
+      "poster_path": "/zuxGfRKziGHPogipnEXXykdDmyT.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/zuxGfRKziGHPogipnEXXykdDmyT.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/zuxGfRKziGHPogipnEXXykdDmyT.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/zuxGfRKziGHPogipnEXXykdDmyT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nYxqUQaYGUv3pgMfe9BQ2WtUMQu.jpg",
+      "media_type": "series",
+      "watch": "/series/tt3007572",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi & Fantasy"
+      ],
+      "genre_slugs": [
+        "drama",
+        "mystery",
+        "sci-fi-fantasy"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 28,
+      "release_date": "2022-01-01",
+      "series_season": 3,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01-S03"
+    },
+    {
+      "id": 924,
+      "media_id": 924,
+      "title": "Ramam Raghavam",
+      "imdb_id": "tt29606517",
+      "imdb": "tt29606517",
+      "tmdb_id": 1436660,
+      "key": "tt29606517",
+      "year": "2025",
+      "runtime": "1h 58m",
+      "runtime_minutes": 118,
+      "overview": "In a tale of deceit and redemption, a son's greed leads him to betray his honest father, a government official in India, but as he plots his downfall, unexpected revelations force him to confront his own conscience.",
+      "poster_path": "/6qfvq926LXBSwo8QO54qAW5moVk.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/6qfvq926LXBSwo8QO54qAW5moVk.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/6qfvq926LXBSwo8QO54qAW5moVk.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/6qfvq926LXBSwo8QO54qAW5moVk.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/34UEpntZdC3RfSmMtO1TIS1cXPp.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt29606517",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 13+",
+      "langs": [
+        "HI",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TE"
+      ],
+      "genre_names": [
+        "Drama",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "drama",
+        "thriller"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Sun NXT"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "sun-nxt"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2025-01-01"
+    },
+    {
+      "id": 923,
+      "media_id": 923,
+      "title": "A Model Family",
+      "imdb_id": "tt21289712",
+      "imdb": "tt21289712",
+      "tmdb_id": 132171,
+      "key": "tt21289712",
+      "year": "2022",
+      "runtime": "45m",
+      "runtime_minutes": 45,
+      "overview": "After unwittingly stealing money from a cartel, a cash-strapped professor finds the only way to save his broken family is by working as a drug courier.",
+      "poster_path": "/eRtszL5XtARh2u5JMppmtEtxJmT.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/eRtszL5XtARh2u5JMppmtEtxJmT.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/eRtszL5XtARh2u5JMppmtEtxJmT.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/eRtszL5XtARh2u5JMppmtEtxJmT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fTT0jQhynTTVLAQfgEIwQAsuL8s.jpg",
+      "media_type": "series",
+      "watch": "/series/tt21289712",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "TV-MA",
+      "langs": [
+        "EN",
+        "HI",
+        "KO"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "KO"
+      ],
+      "genre_names": [
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Korean"
+      ],
+      "industry_slugs": [
+        "korean"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 10,
+      "release_date": "2022-01-01",
+      "series_season": 1,
+      "series_episode": 10,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 921,
+      "media_id": 921,
+      "title": "Extracurricular",
+      "imdb_id": "tt10262630",
+      "imdb": "tt10262630",
+      "tmdb_id": 90814,
+      "key": "tt10262630",
+      "year": "2020",
+      "runtime": "55m",
+      "runtime_minutes": 55,
+      "overview": "Determined to escape a dead-end life, a gifted high school student turns to a world of serious crime to ensure he can pay for college.",
+      "poster_path": "/dPMsIHo7LUtGaBfpV4c35wKZERV.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/dPMsIHo7LUtGaBfpV4c35wKZERV.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/dPMsIHo7LUtGaBfpV4c35wKZERV.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/dPMsIHo7LUtGaBfpV4c35wKZERV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/nQAyoR7kmyiQCC9EAJLb12ZDS2.jpg",
+      "media_type": "series",
+      "watch": "/series/tt10262630",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "TV-MA",
+      "langs": [
+        "EN",
+        "KO"
+      ],
+      "languages": [
+        "EN",
+        "KO"
+      ],
+      "genre_names": [
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Korean"
+      ],
+      "industry_slugs": [
+        "korean"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 10,
+      "release_date": "2020-01-01",
+      "series_season": 1,
+      "series_episode": 10,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 920,
+      "media_id": 920,
+      "title": "The Åre Murders",
+      "imdb_id": "tt23664162",
+      "imdb": "tt23664162",
+      "tmdb_id": 224021,
+      "key": "tt23664162",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
+      "poster_path": "/9hUh2yK71us4uO3cKeDq9ONu69.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/9hUh2yK71us4uO3cKeDq9ONu69.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/9hUh2yK71us4uO3cKeDq9ONu69.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/9hUh2yK71us4uO3cKeDq9ONu69.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mQqJNXIBDCWXgTmwvJV7kEgnDpW.jpg",
+      "media_type": "series",
+      "watch": "/series/tt23664162",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "genre_slugs": [
+        "crime",
+        "drama",
+        "mystery"
+      ],
+      "industry_names": [
+        "Other"
+      ],
+      "industry_slugs": [
+        "other"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 11,
+      "release_date": "2026-01-01",
+      "series_season": 2,
+      "series_episode": 6,
+      "series_ongoing": false,
+      "series_badge": "S01-S02"
+    },
+    {
+      "id": 919,
+      "media_id": 919,
+      "title": "The Sandman",
+      "imdb_id": "tt1751634",
+      "imdb": "tt1751634",
+      "tmdb_id": 90802,
+      "key": "tt1751634",
+      "year": "2025",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "After years of imprisonment, Morpheus — the King of Dreams — embarks on a journey across worlds to find what was stolen from him and restore his power.",
+      "poster_path": "/q54qEgagGOYCq5D1903eBVMNkbo.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/q54qEgagGOYCq5D1903eBVMNkbo.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/q54qEgagGOYCq5D1903eBVMNkbo.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/q54qEgagGOYCq5D1903eBVMNkbo.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/i8taDLjpF8cCbp53N8kOFt1LSkW.jpg",
+      "media_type": "series",
+      "watch": "/series/tt1751634",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Action & Adventure",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "genre_slugs": [
+        "action-adventure",
+        "drama",
+        "sci-fi-fantasy"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 23,
+      "release_date": "2025-01-01",
+      "series_season": 2,
+      "series_episode": 12,
+      "series_ongoing": false,
+      "series_badge": "S01-S02"
+    },
+    {
+      "id": 917,
+      "media_id": 917,
+      "title": "Kleo",
+      "imdb_id": "tt15135104",
+      "imdb": "tt15135104",
+      "tmdb_id": 206010,
+      "key": "tt15135104",
+      "year": "2022",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "After the fall of the Berlin Wall, a former East German spy resolves to find out who betrayed her and why — and use her lethal skills to exact revenge.",
+      "poster_path": "/hs72cJXRYay3kuZaEiHB0EYhQtJ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/hs72cJXRYay3kuZaEiHB0EYhQtJ.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/hs72cJXRYay3kuZaEiHB0EYhQtJ.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/hs72cJXRYay3kuZaEiHB0EYhQtJ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/qFI0A4aAV2uXIlKVzlMDjN0nweE.jpg",
+      "media_type": "series",
+      "watch": "/series/tt15135104",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Action & Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "action-adventure",
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Other"
+      ],
+      "industry_slugs": [
+        "other"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 8,
+      "release_date": "2022-01-01",
+      "series_season": 1,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 916,
+      "media_id": 916,
+      "title": "Roti Kapda Romance",
+      "imdb_id": "tt30007748",
+      "imdb": "tt30007748",
+      "tmdb_id": 1391033,
+      "key": "tt30007748",
+      "year": "2024",
+      "runtime": "2h 33m",
+      "runtime_minutes": 153,
+      "overview": "Childhood pals scattered worldwide reconnect after years apart. Together, they road trip across India to Goa, one friend determined to confront his ex who broke his heart and show her the mistake she made.",
+      "poster_path": "/vRS5DCSiqLcyIQCtrCHtxTThw9z.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/vRS5DCSiqLcyIQCtrCHtxTThw9z.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/vRS5DCSiqLcyIQCtrCHtxTThw9z.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/vRS5DCSiqLcyIQCtrCHtxTThw9z.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zjcYDdA2pGeOzAYAZeZQhwM6Die.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt30007748",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "",
+      "langs": [
+        "HI",
+        "TE"
+      ],
+      "languages": [
+        "HI",
+        "TE"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama",
+        "romance"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2024-01-01"
+    },
+    {
+      "id": 913,
+      "media_id": 913,
+      "title": "Dada",
+      "imdb_id": "tt25405130",
+      "imdb": "tt25405130",
+      "tmdb_id": 965979,
+      "key": "tt25405130",
+      "year": "2023",
+      "runtime": "2h 15m",
+      "runtime_minutes": 135,
+      "overview": "Manikandan and Sindhu, final year college students, become parents accidentally. Situations separate them, forcing Manikandan to raise his child, Adhithya, as a single parent. What follows is a beautiful tale of a father and son and their journey against all odds.",
+      "poster_path": "/x7C2u4oXoMFQBaSJqqcyU3qpwKy.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/x7C2u4oXoMFQBaSJqqcyU3qpwKy.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/x7C2u4oXoMFQBaSJqqcyU3qpwKy.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/x7C2u4oXoMFQBaSJqqcyU3qpwKy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/8SLW8lr2mQaHNJtw2PwGwUCcw3h.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt25405130",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "U",
+      "langs": [
+        "HI",
+        "TA"
+      ],
+      "languages": [
+        "HI",
+        "TA"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama",
+        "romance"
+      ],
+      "industry_names": [
+        "Kollywood"
+      ],
+      "industry_slugs": [
+        "kollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "prime-video"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2023-01-01"
+    },
+    {
+      "id": 912,
+      "media_id": 912,
+      "title": "DC",
+      "imdb_id": "tt37501035",
+      "imdb": "tt37501035",
+      "tmdb_id": 1479832,
+      "key": "tt37501035",
+      "year": "2026",
+      "runtime": "2h 22m",
+      "runtime_minutes": 142,
+      "overview": "From avenging his mother’s murder to battling police corruption, Das becomes a fugitive after a deadly heist. Amid a trail of bloodshed and loss, he frees Chandra from a life of exploitation, and she gives him a reason to seek a life beyond violence.",
+      "poster_path": "/8k71CD24GIAmEFgHYRhqFvwbXH8.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/8k71CD24GIAmEFgHYRhqFvwbXH8.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/8k71CD24GIAmEFgHYRhqFvwbXH8.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/8k71CD24GIAmEFgHYRhqFvwbXH8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/v7kqufGRDotShPCw53SM7m8t6oc.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt37501035",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Drama",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "action",
+        "drama",
+        "romance"
+      ],
+      "industry_names": [
+        "Kollywood"
+      ],
+      "industry_slugs": [
+        "kollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies",
+        "SonyLIV",
+        "Sun NXT"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies",
+        "sonyliv",
+        "sun-nxt"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 911,
+      "media_id": 911,
+      "title": "On Your Ground",
+      "imdb_id": "tt44981510",
+      "imdb": "tt44981510",
+      "tmdb_id": 302986,
+      "key": "tt44981510",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "An ace baseball pitcher struggles to return after an accident – can a lawyer who had a crush on him in school help him find his spark again?",
+      "poster_path": "/vpkVcAiesX8EPMnxfTKVeKDQ8aw.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/vpkVcAiesX8EPMnxfTKVeKDQ8aw.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/vpkVcAiesX8EPMnxfTKVeKDQ8aw.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/vpkVcAiesX8EPMnxfTKVeKDQ8aw.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/u6lLmH2AyIHhi2gRS7eOoYAbMF7.jpg",
+      "media_type": "series",
+      "watch": "/series/tt44981510",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 13+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "KO"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "KO"
+      ],
+      "genre_names": [
+        "Drama"
+      ],
+      "genre_slugs": [
+        "drama"
+      ],
+      "industry_names": [
+        "Korean"
+      ],
+      "industry_slugs": [
+        "korean"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 2,
+      "release_date": "2026-01-01",
+      "series_season": 1,
+      "series_episode": 2,
+      "series_ongoing": true,
+      "series_badge": "S01 EP02"
+    },
+    {
+      "id": 899,
+      "media_id": 899,
+      "title": "Jab We Met",
+      "imdb_id": "tt1093370",
+      "imdb": "tt1093370",
+      "tmdb_id": 11807,
+      "key": "tt1093370",
+      "year": "2007",
+      "runtime": "2h 18m",
+      "runtime_minutes": 138,
+      "overview": "A depressed wealthy businessman and a spunky carefree young woman embark on an unexpected journey that changes their lives.",
+      "poster_path": "/sQ7A7jyTbkK90vjd8yCRuoyL9CK.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/sQ7A7jyTbkK90vjd8yCRuoyL9CK.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/sQ7A7jyTbkK90vjd8yCRuoyL9CK.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/sQ7A7jyTbkK90vjd8yCRuoyL9CK.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/WJtnxUbB5kOqD0AfS4viDuHxbC.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt1093370",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "U",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama",
+        "romance"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Prime Video",
+        "JioHotstar",
+        "MX Player",
+        "ShemarooMe"
+      ],
+      "tag_slugs": [
+        "prime-video",
+        "jiohotstar",
+        "mx-player",
+        "shemaroome"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2007-01-01"
+    },
+    {
+      "id": 897,
+      "media_id": 897,
+      "title": "Lambodhara 2.0",
+      "imdb_id": "tt39379564",
+      "imdb": "tt39379564",
+      "tmdb_id": 1805816,
+      "key": "tt39379564",
+      "year": "2026",
+      "runtime": "2h 17m",
+      "runtime_minutes": 137,
+      "overview": "A young man is drawn into a revolutionary AI-powered game that promises true happiness, only to discover it is a hidden system designed to study and control human emotion.",
+      "poster_path": "/9I5nQegMmMxWeY4agDXe1aa0B9v.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/9I5nQegMmMxWeY4agDXe1aa0B9v.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/9I5nQegMmMxWeY4agDXe1aa0B9v.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/9I5nQegMmMxWeY4agDXe1aa0B9v.jpg",
+      "backdrop": null,
+      "media_type": "movie",
+      "watch": "/watch/tt39379564",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA",
+      "langs": [
+        "HI",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "KN"
+      ],
+      "genre_names": [
+        "Drama",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "drama",
+        "science-fiction",
+        "thriller"
+      ],
+      "industry_names": [
+        "Sandalwood"
+      ],
+      "industry_slugs": [
+        "sandalwood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 896,
+      "media_id": 896,
+      "title": "Vishakha",
+      "imdb_id": "tt39216427",
+      "imdb": "tt39216427",
+      "tmdb_id": 346767,
+      "key": "tt39216427",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "A widow discovers her late husband's secret drug empire and must navigate the criminal underworld to protect her children, transforming from homemaker to ruthless leader.",
+      "poster_path": "/2JJF63fC0HjlIoesAa4VcHO7lso.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/2JJF63fC0HjlIoesAa4VcHO7lso.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/2JJF63fC0HjlIoesAa4VcHO7lso.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/2JJF63fC0HjlIoesAa4VcHO7lso.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aGHE2xkMQdHlFNCI8197fmfzJ3I.jpg",
+      "media_type": "series",
+      "watch": "/series/tt39216427",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN",
+        "BN",
+        "MR"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN",
+        "BN",
+        "MR"
+      ],
+      "genre_names": [
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Series",
+        "JioHotstar"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-series",
+        "jiohotstar"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 8,
+      "release_date": "2026-01-01",
+      "series_season": 1,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 893,
+      "media_id": 893,
+      "title": "Aakasamlo Oka Tara",
+      "imdb_id": "tt33044571",
+      "imdb": "tt33044571",
+      "tmdb_id": 1322273,
+      "key": "tt33044571",
+      "year": "2026",
+      "runtime": "2h 39m",
+      "runtime_minutes": 159,
+      "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+      "poster_path": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/lf616T7nIdAW5SCJCsySB1napfU.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt33044571",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 13+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Drama",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "drama",
+        "romance"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 890,
+      "media_id": 890,
+      "title": "Cobra Kai",
+      "imdb_id": "tt7221388",
+      "imdb": "tt7221388",
+      "tmdb_id": 77169,
+      "key": "tt7221388",
+      "year": "2024",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "This Karate Kid sequel series picks up 30 years after the events of the 1984 All Valley Karate Tournament and finds Johnny Lawrence on the hunt for redemption by reopening the infamous Cobra Kai karate dojo. This reignites his old rivalry with the successful Daniel LaRusso, who has been working to maintain the balance in his life without mentor Mr. Miyagi.",
+      "poster_path": "/5qMupAz4A9EN5Rutrkmov45mNXZ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/5qMupAz4A9EN5Rutrkmov45mNXZ.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/5qMupAz4A9EN5Rutrkmov45mNXZ.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/5qMupAz4A9EN5Rutrkmov45mNXZ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5NrSIzfcBOFI9HRGV4nRYgMGhDU.jpg",
+      "media_type": "series",
+      "watch": "/series/tt7221388",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 13+",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Action & Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "action-adventure",
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix",
+        "YouTube"
+      ],
+      "tag_slugs": [
+        "netflix",
+        "youtube"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 65,
+      "release_date": "2024-01-01",
+      "series_season": 6,
+      "series_episode": 15,
+      "series_ongoing": false,
+      "series_badge": "S01-S06"
+    },
+    {
+      "id": 889,
+      "media_id": 889,
+      "title": "Blood, Sex & Royalty",
+      "imdb_id": "tt23061466",
+      "imdb": "tt23061466",
+      "tmdb_id": 214257,
+      "key": "tt23061466",
+      "year": "2022",
+      "runtime": "42m",
+      "runtime_minutes": 42,
+      "overview": "A modern take on the British royal drama, this steamy series offers a window into the lives of history's deadliest, sexiest and most iconic monarchs.",
+      "poster_path": "/ov3BkiVaY6t3YypbZ4eulbn8U04.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/ov3BkiVaY6t3YypbZ4eulbn8U04.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/ov3BkiVaY6t3YypbZ4eulbn8U04.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/ov3BkiVaY6t3YypbZ4eulbn8U04.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9gtKys4JhxDGJyRnRL0W0hRdn7Y.jpg",
+      "media_type": "series",
+      "watch": "/series/tt23061466",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "TV-MA",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Drama"
+      ],
+      "genre_slugs": [
+        "drama"
+      ],
+      "industry_names": [
+        "British"
+      ],
+      "industry_slugs": [
+        "british"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 3,
+      "release_date": "2022-01-01",
+      "series_season": 1,
+      "series_episode": 3,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 888,
+      "media_id": 888,
+      "title": "Fate: The Winx Saga",
+      "imdb_id": "tt8179402",
+      "imdb": "tt8179402",
+      "tmdb_id": 97175,
+      "key": "tt8179402",
+      "year": "2022",
+      "runtime": "47m",
+      "runtime_minutes": 47,
+      "overview": "The coming-of-age journey of five fairies attending Alfea, a magical boarding school in the Otherworld where they must learn to master their powers while navigating love, rivalries, and the monsters that threaten their very existence.",
+      "poster_path": "/oHj6guMrLfQcBzo3uxwBJc8Y736.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/oHj6guMrLfQcBzo3uxwBJc8Y736.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/oHj6guMrLfQcBzo3uxwBJc8Y736.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/oHj6guMrLfQcBzo3uxwBJc8Y736.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/1DmAeDIAN6nvVpgTqiurDPUwuj7.jpg",
+      "media_type": "series",
+      "watch": "/series/tt8179402",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "TV-MA",
+      "langs": [
+        "EN",
+        "HI",
+        "JA"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "JA"
+      ],
+      "genre_names": [
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "genre_slugs": [
+        "drama",
+        "sci-fi-fantasy"
+      ],
+      "industry_names": [
+        "British"
+      ],
+      "industry_slugs": [
+        "british"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 13,
+      "release_date": "2022-01-01",
+      "series_season": 2,
+      "series_episode": 7,
+      "series_ongoing": false,
+      "series_badge": "S01-S02"
+    },
+    {
+      "id": 886,
+      "media_id": 886,
+      "title": "1899",
+      "imdb_id": "tt9319668",
+      "imdb": "tt9319668",
+      "tmdb_id": 90669,
+      "key": "tt9319668",
+      "year": "2022",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "When mysterious events change the course of an immigrant ship headed for New York in 1899, a mind-bending riddle unfolds for its bewildered passengers.",
+      "poster_path": "/gZleGu1MQVBArH2dlpZ9CGi0hhy.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/gZleGu1MQVBArH2dlpZ9CGi0hhy.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/gZleGu1MQVBArH2dlpZ9CGi0hhy.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/gZleGu1MQVBArH2dlpZ9CGi0hhy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/s1xnjbOIQtwGObPnydTebp74G2c.jpg",
+      "media_type": "series",
+      "watch": "/series/tt9319668",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi & Fantasy"
+      ],
+      "genre_slugs": [
+        "drama",
+        "mystery",
+        "sci-fi-fantasy"
+      ],
+      "industry_names": [
+        "Other"
+      ],
+      "industry_slugs": [
+        "other"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 8,
+      "release_date": "2022-01-01",
+      "series_season": 1,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 885,
+      "media_id": 885,
+      "title": "The Glory",
+      "imdb_id": "tt21344706",
+      "imdb": "tt21344706",
+      "tmdb_id": 136283,
+      "key": "tt21344706",
+      "year": "2022",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "Years after surviving horrific abuse in high school, a woman puts an elaborate revenge scheme in motion to make the perpetrators pay for their crimes.",
+      "poster_path": "/uUM4LVlPgIrww07OoEKrGWlS1Ej.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/uUM4LVlPgIrww07OoEKrGWlS1Ej.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/uUM4LVlPgIrww07OoEKrGWlS1Ej.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/uUM4LVlPgIrww07OoEKrGWlS1Ej.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/AjwoDj77HLlqcpwEGqsnvMXm5my.jpg",
+      "media_type": "series",
+      "watch": "/series/tt21344706",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI",
+        "KO"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "KO"
+      ],
+      "genre_names": [
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Korean"
+      ],
+      "industry_slugs": [
+        "korean"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 16,
+      "release_date": "2022-01-01",
+      "series_season": 1,
+      "series_episode": 16,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 882,
+      "media_id": 882,
+      "title": "Class",
+      "imdb_id": "tt22297684",
+      "imdb": "tt22297684",
+      "tmdb_id": 211116,
+      "key": "tt22297684",
+      "year": "2023",
+      "runtime": "50m",
+      "runtime_minutes": 50,
+      "overview": "Three students from a poor neighborhood join an exclusive high school for Delhi elite where dark secrets and rumors ultimately lead to murder.",
+      "poster_path": "/vo3NJhf4pejh1EsqU2AXgmECMLT.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/vo3NJhf4pejh1EsqU2AXgmECMLT.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/vo3NJhf4pejh1EsqU2AXgmECMLT.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/vo3NJhf4pejh1EsqU2AXgmECMLT.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/h6lLioVCuRl6mqdU5yiEiEEDdi5.jpg",
+      "media_type": "series",
+      "watch": "/series/tt22297684",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Drama"
+      ],
+      "genre_slugs": [
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 8,
+      "release_date": "2023-01-01",
+      "series_season": 1,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 880,
+      "media_id": 880,
+      "title": "Emily in Paris",
+      "imdb_id": "tt8962124",
+      "imdb": "tt8962124",
+      "tmdb_id": 82596,
+      "key": "tt8962124",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+      "poster_path": "/c0bkO416OU7YGdOFktk45H8REgL.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/c0bkO416OU7YGdOFktk45H8REgL.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/c0bkO416OU7YGdOFktk45H8REgL.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/c0bkO416OU7YGdOFktk45H8REgL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+      "media_type": "series",
+      "watch": "/series/tt8962124",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI",
+        "TA"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 20,
+      "release_date": "2026-01-01",
+      "series_season": 6,
+      "series_episode": 10,
+      "series_ongoing": false,
+      "series_badge": "S01,S06"
+    },
+    {
+      "id": 878,
+      "media_id": 878,
+      "title": "Tony",
+      "imdb_id": "tt33095251",
+      "imdb": "tt33095251",
+      "tmdb_id": 1329016,
+      "key": "tt33095251",
+      "year": "2026",
+      "runtime": "1h 47m",
+      "runtime_minutes": 107,
+      "overview": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
+      "poster_path": "/6k9I5gJioRFXLTs3KEDGOmyLM89.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/6k9I5gJioRFXLTs3KEDGOmyLM89.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/6k9I5gJioRFXLTs3KEDGOmyLM89.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/6k9I5gJioRFXLTs3KEDGOmyLM89.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt33095251",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 876,
+      "media_id": 876,
+      "title": "G.O.A.T",
+      "imdb_id": "tt27730178",
+      "imdb": "tt27730178",
+      "tmdb_id": 1649866,
+      "key": "tt27730178",
+      "year": "2026",
+      "runtime": "2h 32m",
+      "runtime_minutes": 152,
+      "overview": "A small-time goon and his friends agree to stage a fake kidnapping for a bride-to-be in exchange for ransom money, but their plan backfires when their hostage proves more dominant than expected.",
+      "poster_path": "/egWyJwnff55sNXqKWciqs0z0hQI.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/egWyJwnff55sNXqKWciqs0z0hQI.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/egWyJwnff55sNXqKWciqs0z0hQI.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/egWyJwnff55sNXqKWciqs0z0hQI.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kUrYzzJ9K8feDwjrkiT5ThbDdCC.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt27730178",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "NR",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Action",
+        "Comedy",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "action",
+        "comedy",
+        "drama"
+      ],
+      "industry_names": [
+        "Tollywood"
+      ],
+      "industry_slugs": [
+        "tollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Movies"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-movies"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 875,
+      "media_id": 875,
+      "title": "Pehla Pyaar Doosri Baar",
+      "imdb_id": "tt46065968",
+      "imdb": "tt46065968",
+      "tmdb_id": 1772549,
+      "key": "tt46065968",
+      "year": "2026",
+      "runtime": "2h 30m",
+      "runtime_minutes": 150,
+      "overview": "Three friends attend their school reunion and enter into different relationships, discovering the trials, tribulations, allure, and absurdities of love.",
+      "poster_path": "/tGS4b47RIpF3DTAkezHBqfYNTm2.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/tGS4b47RIpF3DTAkezHBqfYNTm2.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/tGS4b47RIpF3DTAkezHBqfYNTm2.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/tGS4b47RIpF3DTAkezHBqfYNTm2.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fiIBbG6dkjyrZo3h4xVjNCGOVyF.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt46065968",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "NR",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama",
+        "romance"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 873,
+      "media_id": 873,
+      "title": "Doosra",
+      "imdb_id": "tt9123066",
+      "imdb": "tt9123066",
+      "tmdb_id": 1794929,
+      "key": "tt9123066",
+      "year": "2026",
+      "runtime": "1h 18m",
+      "runtime_minutes": 78,
+      "overview": "The 2002 NatWest Final was more than a cricketing victory for India. It was a moment when a nation found its voice, and a young girl found the courage to speak her truth.",
+      "poster_path": "/lIY3gG1sO6KkXLgmv0o9d23ykBP.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/lIY3gG1sO6KkXLgmv0o9d23ykBP.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/lIY3gG1sO6KkXLgmv0o9d23ykBP.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/lIY3gG1sO6KkXLgmv0o9d23ykBP.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ftWFF6CgMXEmnVa7pI6XhDgjPkk.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt9123066",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "",
+      "langs": [
+        "HI"
+      ],
+      "languages": [
+        "HI"
+      ],
+      "genre_names": [
+        "Drama"
+      ],
+      "genre_slugs": [
+        "drama"
+      ],
+      "industry_names": [
+        "Bollywood"
+      ],
+      "industry_slugs": [
+        "bollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 871,
+      "media_id": 871,
+      "title": "Mask Girl",
+      "imdb_id": "tt26258200",
+      "imdb": "tt26258200",
+      "tmdb_id": 156888,
+      "key": "tt26258200",
+      "year": "2023",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "An office worker who is insecure about her looks becomes a masked internet personality by night — until a chain of ill-fated events overtakes her life.",
+      "poster_path": "/3O8uTUpt76ShtEtNNrOJpcwQROH.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/3O8uTUpt76ShtEtNNrOJpcwQROH.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/3O8uTUpt76ShtEtNNrOJpcwQROH.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/3O8uTUpt76ShtEtNNrOJpcwQROH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sfagVOgXVONyDAOI4BjnofLcYpv.jpg",
+      "media_type": "series",
+      "watch": "/series/tt26258200",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI",
+        "KO"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "KO"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "crime",
+        "drama",
+        "mystery"
+      ],
+      "industry_names": [
+        "Korean"
+      ],
+      "industry_slugs": [
+        "korean"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 7,
+      "release_date": "2023-01-01",
+      "series_season": 1,
+      "series_episode": 7,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 870,
+      "media_id": 870,
+      "title": "Who Is Erin Carter?",
+      "imdb_id": "tt18075020",
+      "imdb": "tt18075020",
+      "tmdb_id": 227318,
+      "key": "tt18075020",
+      "year": "2023",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "A British woman's tranquil life in Barcelona spirals out of control when an armed robbery at a supermarket exposes her secret... and violent past.",
+      "poster_path": "/1FCsjYtEtuine1TUssIFjy6vmJW.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/1FCsjYtEtuine1TUssIFjy6vmJW.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/1FCsjYtEtuine1TUssIFjy6vmJW.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/1FCsjYtEtuine1TUssIFjy6vmJW.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gs8Mu6iK3w4HeBIaF0eHewxpQWz.jpg",
+      "media_type": "series",
+      "watch": "/series/tt18075020",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Action & Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "action-adventure",
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "British"
+      ],
+      "industry_slugs": [
+        "british"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 7,
+      "release_date": "2023-01-01",
+      "series_season": 1,
+      "series_episode": 7,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 869,
+      "media_id": 869,
+      "title": "The Fall of the House of Usher",
+      "imdb_id": "tt15567174",
+      "imdb": "tt15567174",
+      "tmdb_id": 157065,
+      "key": "tt15567174",
+      "year": "2023",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "To secure their fortune — and future — two ruthless siblings build a family dynasty that begins to crumble when their heirs mysteriously die, one by one.",
+      "poster_path": "/2rl04pRCaGfz91lwfWdDQmOiGJp.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/2rl04pRCaGfz91lwfWdDQmOiGJp.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/2rl04pRCaGfz91lwfWdDQmOiGJp.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/2rl04pRCaGfz91lwfWdDQmOiGJp.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4qDlkEAKFb4pgIUbeJMLyHX2Xym.jpg",
+      "media_type": "series",
+      "watch": "/series/tt15567174",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Drama",
+        "Mystery"
+      ],
+      "genre_slugs": [
+        "drama",
+        "mystery"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 8,
+      "release_date": "2023-01-01",
+      "series_season": 1,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 867,
+      "media_id": 867,
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "imdb_id": "tt36408401",
+      "imdb": "tt36408401",
+      "tmdb_id": 1457866,
+      "key": "tt36408401",
+      "year": "2026",
+      "runtime": "2h 21m",
+      "runtime_minutes": 141,
+      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt36408401",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "R",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama",
+        "thriller"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 862,
+      "media_id": 862,
+      "title": "Creature",
+      "imdb_id": "tt17553374",
+      "imdb": "tt17553374",
+      "tmdb_id": 214081,
+      "key": "tt17553374",
+      "year": "2023",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "When tragedy befalls a reckless scientist in Ottoman-era Istanbul, his student uses untested methods to finish his work — with devastating consequences.",
+      "poster_path": "/7rAH06i8bX88GkQWLfxkownyJMe.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/7rAH06i8bX88GkQWLfxkownyJMe.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/7rAH06i8bX88GkQWLfxkownyJMe.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/7rAH06i8bX88GkQWLfxkownyJMe.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6kC51Z17J5h7rLEokyud4bojPyr.jpg",
+      "media_type": "series",
+      "watch": "/series/tt17553374",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "TV-MA",
+      "langs": [
+        "EN",
+        "HI",
+        "AR",
+        "TR"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "AR",
+        "TR"
+      ],
+      "genre_names": [
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "genre_slugs": [
+        "drama",
+        "sci-fi-fantasy"
+      ],
+      "industry_names": [
+        "Other"
+      ],
+      "industry_slugs": [
+        "other"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 8,
+      "release_date": "2023-01-01",
+      "series_season": 1,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 859,
+      "media_id": 859,
+      "title": "All the Light We Cannot See",
+      "imdb_id": "tt15320362",
+      "imdb": "tt15320362",
+      "tmdb_id": 155421,
+      "key": "tt15320362",
+      "year": "2023",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "A blind French girl and a young German soldier's paths collide during WWII.",
+      "poster_path": "/5vctOvdEXakZWTJrP8bgPEoCbqS.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/5vctOvdEXakZWTJrP8bgPEoCbqS.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/5vctOvdEXakZWTJrP8bgPEoCbqS.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/5vctOvdEXakZWTJrP8bgPEoCbqS.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zJ4MVqFge0XnrDnpjo6l6Mz7lmz.jpg",
+      "media_type": "series",
+      "watch": "/series/tt15320362",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Drama"
+      ],
+      "genre_slugs": [
+        "drama"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 4,
+      "release_date": "2023-01-01",
+      "series_season": 1,
+      "series_episode": 4,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 857,
+      "media_id": 857,
+      "title": "Leave the World Behind",
+      "imdb_id": "tt12747748",
+      "imdb": "tt12747748",
+      "tmdb_id": 726209,
+      "key": "tt12747748",
+      "year": "2023",
+      "runtime": "2h 20m",
+      "runtime_minutes": 140,
+      "overview": "A family's getaway to a luxurious rental home takes an ominous turn when a cyberattack knocks out their devices—and two strangers appear at their door.",
+      "poster_path": "/29rhl1xopxA7JlGVVsf1UHfYPvN.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/29rhl1xopxA7JlGVVsf1UHfYPvN.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/29rhl1xopxA7JlGVVsf1UHfYPvN.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/29rhl1xopxA7JlGVVsf1UHfYPvN.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5cRw2QHQz5bp7W2KLdSpZoFoTTw.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt12747748",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "R",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "genre_slugs": [
+        "drama",
+        "mystery",
+        "thriller"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2023-01-01"
+    },
+    {
+      "id": 856,
+      "media_id": 856,
+      "title": "Los Farad",
+      "imdb_id": "tt21278506",
+      "imdb": "tt21278506",
+      "tmdb_id": 225283,
+      "key": "tt21278506",
+      "year": "2023",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "The day Oskar, a typical local boy, crosses paths with the mysterious and wealthy Farad family, his life changes forever. Oskar enters a winner-take-all game, the world of international arms trafficking. In Marbella where the Farads live, luxury, adrenaline and intense emotions await him... But also a backside of violence and cynicism that tests his will.",
+      "poster_path": "/t2aNPWte1XmVbFL2HMppoQK3PG.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/t2aNPWte1XmVbFL2HMppoQK3PG.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/t2aNPWte1XmVbFL2HMppoQK3PG.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/t2aNPWte1XmVbFL2HMppoQK3PG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4SHmUxCWfqJTNKXSvB44ndczdCN.jpg",
+      "media_type": "series",
+      "watch": "/series/tt21278506",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "M18",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Other"
+      ],
+      "industry_slugs": [
+        "other"
+      ],
+      "tag_names": [
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "prime-video"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 8,
+      "release_date": "2023-01-01",
+      "series_season": 1,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 855,
+      "media_id": 855,
+      "title": "Berlin",
+      "imdb_id": "tt16288804",
+      "imdb": "tt16288804",
+      "tmdb_id": 146176,
+      "key": "tt16288804",
+      "year": "2023",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "During his glory days, Berlin and a gang assembled in Paris for one of his greatest plans ever: stealing 44 million euros' worth of jewels in one night.",
+      "poster_path": "/69YuvoiWTtK6oyYH2Jl4Q6SgZ59.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/69YuvoiWTtK6oyYH2Jl4Q6SgZ59.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/69YuvoiWTtK6oyYH2Jl4Q6SgZ59.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/69YuvoiWTtK6oyYH2Jl4Q6SgZ59.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wJxZLiPbXrU601c6e9A6kYLejso.jpg",
+      "media_type": "series",
+      "watch": "/series/tt16288804",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "A",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "ES"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "ES"
+      ],
+      "genre_names": [
+        "Action & Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "action-adventure",
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Other"
+      ],
+      "industry_slugs": [
+        "other"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 8,
+      "release_date": "2023-01-01",
+      "series_season": 1,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 854,
+      "media_id": 854,
+      "title": "The Brothers Sun",
+      "imdb_id": "tt17632862",
+      "imdb": "tt17632862",
+      "tmdb_id": 227004,
+      "key": "tt17632862",
+      "year": "2024",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "When a mysterious enemy targets his family, a Taipei triad member heads to Los Angeles to protect his strong-willed mother and oblivious younger brother.",
+      "poster_path": "/aTPMj3Bqb0WfHsIv8zUOROSjb7S.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/aTPMj3Bqb0WfHsIv8zUOROSjb7S.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/aTPMj3Bqb0WfHsIv8zUOROSjb7S.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/aTPMj3Bqb0WfHsIv8zUOROSjb7S.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9h15FWJFZstTGLTUVbToCEFdH9F.jpg",
+      "media_type": "series",
+      "watch": "/series/tt17632862",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE"
+      ],
+      "genre_names": [
+        "Action & Adventure",
+        "Comedy",
+        "Crime",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "action-adventure",
+        "comedy",
+        "crime",
+        "drama"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 8,
+      "release_date": "2024-01-01",
+      "series_season": 1,
+      "series_episode": 8,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 852,
+      "media_id": 852,
+      "title": "The Substitute",
+      "imdb_id": "tt50164002",
+      "imdb": "tt50164002",
+      "tmdb_id": 303552,
+      "key": "tt50164002",
+      "year": "2026",
+      "runtime": "8h 01m",
+      "runtime_minutes": 481,
+      "overview": "A brilliant but low-income student uses his smarts for his own gain, but his wealthy rival might ruin both of their lives",
+      "poster_path": "/syKpHtIH8xPrcpNwXOgL3dhJ4Rk.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/syKpHtIH8xPrcpNwXOgL3dhJ4Rk.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/syKpHtIH8xPrcpNwXOgL3dhJ4Rk.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/syKpHtIH8xPrcpNwXOgL3dhJ4Rk.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uM1UWqjY4bGtiSRqYTVtAraRPnh.jpg",
+      "media_type": "series",
+      "watch": "/series/tt50164002",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "M18",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "KO"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "KO"
+      ],
+      "genre_names": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "genre_slugs": [
+        "crime",
+        "drama",
+        "mystery"
+      ],
+      "industry_names": [
+        "Korean"
+      ],
+      "industry_slugs": [
+        "korean"
+      ],
+      "tag_names": [
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "prime-video"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 10,
+      "release_date": "2026-01-01",
+      "series_season": 1,
+      "series_episode": 10,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 851,
+      "media_id": 851,
+      "title": "Klara and the Sun",
+      "imdb_id": "tt14371256",
+      "imdb": "tt14371256",
+      "tmdb_id": 858035,
+      "key": "tt14371256",
+      "year": "2026",
+      "runtime": "1h 56m",
+      "runtime_minutes": 116,
+      "overview": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
+      "poster_path": "/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt14371256",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "PG-13",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Drama",
+        "Science Fiction"
+      ],
+      "genre_slugs": [
+        "drama",
+        "science-fiction"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2026-01-01"
+    },
+    {
+      "id": 850,
+      "media_id": 850,
+      "title": "Good Omens",
+      "imdb_id": "tt1869454",
+      "imdb": "tt1869454",
+      "tmdb_id": 71915,
+      "key": "tt1869454",
+      "year": "2023",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "Aziraphale and Crowley, of Heaven and Hell respectively, have grown rather fond of the Earth. So it's terrible news that it's about to end. The armies of Good and Evil are amassing. The Four Horsemen are ready to ride. Everything is going according to the Divine Plan...except that someone seems to have misplaced the Antichrist. Can our heroes find him and stop Armageddon before it's too late?",
+      "poster_path": "/nO68XVx5of8hlBwEOGOkPC8Mveu.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/nO68XVx5of8hlBwEOGOkPC8Mveu.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/nO68XVx5of8hlBwEOGOkPC8Mveu.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/nO68XVx5of8hlBwEOGOkPC8Mveu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dQCKc5NKeKOGAQusk2FdctGB9k5.jpg",
+      "media_type": "series",
+      "watch": "/series/tt1869454",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "TV-14",
+      "langs": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "TA",
+        "TE",
+        "ML",
+        "KN"
+      ],
+      "genre_names": [
+        "Comedy",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "genre_slugs": [
+        "comedy",
+        "drama",
+        "sci-fi-fantasy"
+      ],
+      "industry_names": [
+        "British"
+      ],
+      "industry_slugs": [
+        "british"
+      ],
+      "tag_names": [
+        "Prime Video"
+      ],
+      "tag_slugs": [
+        "prime-video"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 12,
+      "release_date": "2023-01-01",
+      "series_season": 2,
+      "series_episode": 6,
+      "series_ongoing": false,
+      "series_badge": "S01-S02"
+    },
+    {
+      "id": 846,
+      "media_id": 846,
+      "title": "The Bequeathed",
+      "imdb_id": "tt28225048",
+      "imdb": "tt28225048",
+      "tmdb_id": 212553,
+      "key": "tt28225048",
+      "year": "2024",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "After the death of an unknown uncle, a woman inherits a burial ground and finds herself in the center of a string of murders and dark secrets.",
+      "poster_path": "/iExLDuclzOp06ro9929UTDQRDm1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/iExLDuclzOp06ro9929UTDQRDm1.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/iExLDuclzOp06ro9929UTDQRDm1.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/iExLDuclzOp06ro9929UTDQRDm1.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kJeXTvZGoxS1XQQStD6uDBdsskY.jpg",
+      "media_type": "series",
+      "watch": "/series/tt28225048",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "TV-MA",
+      "langs": [
+        "EN",
+        "HI",
+        "KO"
+      ],
+      "languages": [
+        "EN",
+        "HI",
+        "KO"
+      ],
+      "genre_names": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "genre_slugs": [
+        "crime",
+        "drama",
+        "mystery"
+      ],
+      "industry_names": [
+        "Korean"
+      ],
+      "industry_slugs": [
+        "korean"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 6,
+      "release_date": "2024-01-01",
+      "series_season": 1,
+      "series_episode": 6,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    },
+    {
+      "id": 845,
+      "media_id": 845,
+      "title": "Melissa P.",
+      "imdb_id": "tt0443584",
+      "imdb": "tt0443584",
+      "tmdb_id": 13461,
+      "key": "tt0443584",
+      "year": "2005",
+      "runtime": "1h 40m",
+      "runtime_minutes": 100,
+      "overview": "An adolescent girl, living with her mother and her grandmother, will have her first sexual experiences in a heavy and excessive way.",
+      "poster_path": "/7gzvKhFsLvGM5mf5h0Z2nWtn8uJ.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/7gzvKhFsLvGM5mf5h0Z2nWtn8uJ.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/7gzvKhFsLvGM5mf5h0Z2nWtn8uJ.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/7gzvKhFsLvGM5mf5h0Z2nWtn8uJ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/c6hFzNJIAGT84E6SfuuqEZNJlqH.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt0443584",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "16",
+      "langs": [
+        "IT"
+      ],
+      "languages": [
+        "IT"
+      ],
+      "genre_names": [
+        "Drama"
+      ],
+      "genre_slugs": [
+        "drama"
+      ],
+      "industry_names": [
+        "Other"
+      ],
+      "industry_slugs": [
+        "other"
+      ],
+      "tag_names": [],
+      "tag_slugs": [],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2005-01-01"
+    },
+    {
+      "id": 844,
+      "media_id": 844,
+      "title": "The Social Dilemma",
+      "imdb_id": "tt11464826",
+      "imdb": "tt11464826",
+      "tmdb_id": 656690,
+      "key": "tt11464826",
+      "year": "2020",
+      "runtime": "1h 35m",
+      "runtime_minutes": 95,
+      "overview": "This documentary-drama hybrid explores the dangerous human impact of social networking, with tech experts sounding the alarm on their own creations.",
+      "poster_path": "/jcaM6V2tCtu6iMHDsGLBUbaYgYp.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/jcaM6V2tCtu6iMHDsGLBUbaYgYp.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/jcaM6V2tCtu6iMHDsGLBUbaYgYp.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/jcaM6V2tCtu6iMHDsGLBUbaYgYp.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/iYqoT9VBGdGTuLl3cjfbG7ZXDkP.jpg",
+      "media_type": "movie",
+      "watch": "/watch/tt11464826",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "PG-13",
+      "langs": [
+        "EN",
+        "HI"
+      ],
+      "languages": [
+        "EN",
+        "HI"
+      ],
+      "genre_names": [
+        "Documentary",
+        "Drama"
+      ],
+      "genre_slugs": [
+        "documentary",
+        "drama"
+      ],
+      "industry_names": [
+        "Hollywood"
+      ],
+      "industry_slugs": [
+        "hollywood"
+      ],
+      "tag_names": [
+        "Netflix"
+      ],
+      "tag_slugs": [
+        "netflix"
+      ],
+      "qualities": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 1,
+      "release_date": "2020-01-01"
+    },
+    {
+      "id": 842,
+      "media_id": 842,
+      "title": "Octopus",
+      "imdb_id": "tt50986623",
+      "imdb": "tt50986623",
+      "tmdb_id": 336091,
+      "key": "tt50986623",
+      "year": "2026",
+      "runtime": "",
+      "runtime_minutes": null,
+      "overview": "When newlyweds Varun and Nikitha move into a close-knit street, crime podcaster Archana and the neighbors soon suspect Nikitha is suffering severe domestic abuse.",
+      "poster_path": "/vyWjX5sc7yps5WubMFNUnos6CIv.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/vyWjX5sc7yps5WubMFNUnos6CIv.jpg",
+      "poster_sm": "https://image.tmdb.org/t/p/w342/vyWjX5sc7yps5WubMFNUnos6CIv.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/vyWjX5sc7yps5WubMFNUnos6CIv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vcg6tKuLKfCT8olVDelQIbKMQYQ.jpg",
+      "media_type": "series",
+      "watch": "/series/tt50986623",
+      "has_imax": false,
+      "quality": "1080p",
+      "age_rating": "UA 16+",
+      "langs": [
+        "HI",
+        "TA",
+        "TE",
+        "ML"
+      ],
+      "languages": [
+        "HI",
+        "TA",
+        "TE",
+        "ML"
+      ],
+      "genre_names": [
+        "Drama",
+        "Mystery"
+      ],
+      "genre_slugs": [
+        "drama",
+        "mystery"
+      ],
+      "industry_names": [
+        "Kollywood"
+      ],
+      "industry_slugs": [
+        "kollywood"
+      ],
+      "tag_names": [
+        "South",
+        "South Series",
+        "ZEE5"
+      ],
+      "tag_slugs": [
+        "south",
+        "south-series",
+        "zee5"
+      ],
+      "qualities": [
+        "720p",
+        "1080p"
+      ],
+      "status": "published",
+      "stream_count": 7,
+      "release_date": "2026-01-01",
+      "series_season": 1,
+      "series_episode": 7,
+      "series_ongoing": false,
+      "series_badge": "S01"
+    }
+  ],
+  "found": 482,
+  "page": 1,
+  "per_page": 48,
+  "pages": 11,
+  "took_ms": 3
+}
