@@ -1,0 +1,242 @@
+[
+  {
+    "year": 2024,
+    "events": [
+      {
+        "month": "January",
+        "title": "Ram Mandir Pran Pratishtha & Bharat Jodo Nyay Yatra",
+        "category": "Elections",
+        "govtStance": "Celebrated Ram Mandir inauguration in Ayodhya as a historic cultural milestone; Nitish Kumar rejoined NDA in Bihar.",
+        "oppositionStance": "Boycotted the event calling it politicized; Rahul Gandhi launched 'Bharat Jodo Nyay Yatra' focusing on social justice."
+      },
+      {
+        "month": "February",
+        "title": "Electoral Bonds Verdict & Farmers' Protest",
+        "category": "Economy",
+        "govtStance": "Defended electoral bonds as a step toward clean political funding; held talks with protesting farmers at Shambhu border.",
+        "oppositionStance": "Hailed Supreme Court's ban on electoral bonds as proof of cronyism; backed farmers' demand for legal MSP guarantee."
+      },
+      {
+        "month": "March",
+        "title": "CAA Rules Notification & Arvind Kejriwal's Arrest",
+        "category": "Legislation",
+        "govtStance": "Notified Citizenship Amendment Act (CAA) rules for persecuted minorities; maintained ED acted independently in excise case.",
+        "oppositionStance": "Opposed CAA as discriminatory; accused central agencies of political vendetta after Delhi CM Arvind Kejriwal's arrest."
+      },
+      {
+        "month": "April",
+        "title": "18th Lok Sabha General Election Campaign",
+        "category": "Elections",
+        "govtStance": "Campaigned on 'Abki Baar 400 Paar', Modi's guarantees, welfare delivery, and infrastructure growth.",
+        "oppositionStance": "INDIA bloc campaigned on 'Save Constitution & Reservation', unemployment, and nationwide caste census."
+      },
+      {
+        "month": "June",
+        "title": "Lok Sabha Coalition Mandate & NEET-UG Paper Leak Row",
+        "category": "Education",
+        "govtStance": "NDA formed coalition govt with 293 seats (BJP at 240); ordered CBI probe and anti-cheating rules after NEET irregularities.",
+        "oppositionStance": "INDIA bloc won 234 seats; Rahul Gandhi became Leader of Opposition (LoP); demanded Education Minister's resignation."
+      },
+      {
+        "month": "July",
+        "title": "New Criminal Laws (BNS) & Coalition Union Budget",
+        "category": "Economy",
+        "govtStance": "Implemented BNS, BNSS, and BSA replacing colonial laws; allocated major infrastructure packages for Bihar and Andhra Pradesh.",
+        "oppositionStance": "Criticized hasty rollout of criminal codes; termed the budget a 'Kursi Bachao' (coalition-saving) budget."
+      },
+      {
+        "month": "August",
+        "title": "Waqf Amendment Bill & UPSC Lateral Entry Rollback",
+        "category": "Legislation",
+        "govtStance": "Introduced Waqf Bill for board transparency (referred to JPC); cancelled UPSC lateral entry ad to protect social justice.",
+        "oppositionStance": "Opposed Waqf Bill as interference in minority rights; forced withdrawal of lateral entry recruitment citing reservation bypass."
+      },
+      {
+        "month": "September",
+        "title": "One Nation, One Election Cabinet Approval",
+        "category": "Legislation",
+        "govtStance": "Approved Kovind panel roadmap for simultaneous Lok Sabha and state polls to cut costs and policy paralysis.",
+        "oppositionStance": "Rejected the proposal as impractical and an assault on India's federal structure."
+      },
+      {
+        "month": "October",
+        "title": "Haryana Hat-Trick & J&K Post-Article 370 Polls",
+        "category": "Elections",
+        "govtStance": "BJP secured a historic third straight term in Haryana; highlighted peaceful voter turnout in Jammu & Kashmir.",
+        "oppositionStance": "NC-Congress alliance won J&K assembly elections, demanding immediate restoration of full statehood."
+      },
+      {
+        "month": "November",
+        "title": "Maharashtra Mahayuti Sweep & Jharkhand Verdict",
+        "category": "Elections",
+        "govtStance": "BJP-led Mahayuti swept Maharashtra backed by welfare schemes like Ladki Bahin.",
+        "oppositionStance": "Hemant Soren-led INDIA bloc retained Jharkhand; raised EVM and voter turnout concerns in Maharashtra."
+      },
+      {
+        "month": "December",
+        "title": "75 Years of Constitution Debate & Ambedkar Row",
+        "category": "Legislation",
+        "govtStance": "Accused Congress of disrespecting Dr. B.R. Ambedkar and undermining the Constitution during the Emergency.",
+        "oppositionStance": "Demanded apology from Home Minister Amit Shah over remarks on Ambedkar; staged protests in Parliament."
+      }
+    ]
+  },
+  {
+    "year": 2025,
+    "events": [
+      {
+        "month": "January",
+        "title": "Delhi Election Battle & Maha Kumbh Stampede",
+        "category": "Elections",
+        "govtStance": "Targeted AAP over 'Sheeshmahal' and Yamuna pollution; defended crowd management at Prayagraj Maha Kumbh.",
+        "oppositionStance": "Questioned UP govt over administrative lapses and casualties in the January 29 Maha Kumbh stampede."
+      },
+      {
+        "month": "February",
+        "title": "BJP Returns to Delhi & Manipur President's Rule",
+        "category": "Security",
+        "govtStance": "BJP returned to power in Delhi after 27 years (48 seats); imposed President's Rule in Manipur after CM Biren Singh quit.",
+        "oppositionStance": "Termed President's Rule in Manipur a delayed admission of central government failure."
+      },
+      {
+        "month": "March",
+        "title": "Delimitation & Three-Language Policy Flashpoint",
+        "category": "Legislation",
+        "govtStance": "Denied allegations of reducing southern states' Lok Sabha seats or imposing Hindi.",
+        "oppositionStance": "DMK and southern states united against population-based delimitation and three-language NEP mandate."
+      },
+      {
+        "month": "April",
+        "title": "Waqf Act, Pahalgam Terror Attack & Caste Census",
+        "category": "Security",
+        "govtStance": "Enacted Waqf (Amendment) Act 2025; approved Caste Census in upcoming census; vowed retaliation after April 22 Pahalgam attack (26 killed).",
+        "oppositionStance": "Called Waqf Act unconstitutional; backed govt on national security after Pahalgam while claiming credit for Caste Census."
+      },
+      {
+        "month": "May",
+        "title": "Operation Sindoor & Ceasefire Transparency Row",
+        "category": "Security",
+        "govtStance": "Executed 'Operation Sindoor' destroying cross-border terror infrastructure; hailed military precision.",
+        "oppositionStance": "Demanded a special Parliament session to clarify ceasefire terms and US mediation claims."
+      },
+      {
+        "month": "June",
+        "title": "Ahmedabad Air India Crash & Aviation Oversight",
+        "category": "Security",
+        "govtStance": "Ordered high-level investigation and victim compensation after the June 12 crash (241 killed).",
+        "oppositionStance": "Questioned aviation regulatory oversight and aircraft safety audits."
+      },
+      {
+        "month": "July",
+        "title": "VP Jagdeep Dhankhar's Sudden Resignation",
+        "category": "Legislation",
+        "govtStance": "Accepted VP Dhankhar's resignation on health grounds; debated Operation Sindoor during Monsoon Session.",
+        "oppositionStance": "Questioned the sudden circumstances behind the Vice President's exit."
+      },
+      {
+        "month": "August",
+        "title": "Bihar Voter Roll SIR Row & US Tariffs",
+        "category": "Economy",
+        "govtStance": "Defended Election Commission's Special Intensive Revision (SIR) in Bihar as routine cleanup; navigated US tariff hikes.",
+        "oppositionStance": "Rahul Gandhi & Tejashwi Yadav led 'Voter Adhikar Yatra' alleging 'vote theft'; criticized govt's trade response."
+      },
+      {
+        "month": "September",
+        "title": "Vice Presidential Election & GST Slab Debate",
+        "category": "Elections",
+        "govtStance": "NDA candidate C.P. Radhakrishnan elected as Vice President of India.",
+        "oppositionStance": "Fielded joint candidate B. Sudershan Reddy; clashed with Centre over GST revenue sharing."
+      },
+      {
+        "month": "November",
+        "title": "Red Fort Blast & NDA Bihar Landslide",
+        "category": "Elections",
+        "govtStance": "NDA won 202/243 seats in Bihar; handed Nov 10 Red Fort car blast probe (15 killed) to NIA.",
+        "oppositionStance": "Questioned Home Ministry over Delhi security lapses; blamed Bihar loss on SIR deletions and cash transfers."
+      },
+      {
+        "month": "December",
+        "title": "VB-G RAM G Bill Replacing MGNREGA",
+        "category": "Legislation",
+        "govtStance": "Passed 'VB-G RAM G' bill in Winter Session to overhaul rural employment guarantees.",
+        "oppositionStance": "Opposed scrapping MGNREGA; protested over severe Delhi air pollution and IndiGo flight disruptions."
+      }
+    ]
+  },
+  {
+    "year": 2026,
+    "events": [
+      {
+        "month": "January",
+        "title": "UGC Equity Regulations Stay, India-EU FTA & Baramati Crash",
+        "category": "Education",
+        "govtStance": "Concluded landmark India-EU Free Trade Agreement (Jan 27); Nitin Nabin became BJP National President; mourned Maharashtra DyCM Ajit Pawar's death in Baramati plane crash.",
+        "oppositionStance": "Backed nationwide student protests against UGC Equity Regulations 2026, leading to a Supreme Court stay on January 29."
+      },
+      {
+        "month": "February",
+        "title": "US-India Tariff Deal, Manipur Govt Restored & Excise Acquittal",
+        "category": "Economy",
+        "govtStance": "Secured US tariff reduction to 18% (Feb 2); lifted President's Rule in Manipur as Yumnam Khemchand Singh took oath as CM.",
+        "oppositionStance": "AAP celebrated Feb 27 special court acquittal of Arvind Kejriwal and Manish Sisodia in Delhi excise case as proof of political vendetta."
+      },
+      {
+        "month": "March",
+        "title": "Anti-Naxal Milestone, Speaker Motion & Sonam Wangchuk Release",
+        "category": "Security",
+        "govtStance": "Declared India effectively free of Naxalite insurgency; defeated Opposition no-confidence motion against Speaker Om Birla; revoked NSA on Sonam Wangchuk.",
+        "oppositionStance": "Criticized parliamentary handling and demanded statehood and Sixth Schedule safeguards for Ladakh."
+      },
+      {
+        "month": "May",
+        "title": "Historic State Elections & Bihar CM Transition",
+        "category": "Elections",
+        "govtStance": "BJP won West Bengal for the first time (206/294 seats, Suvendu Adhikari CM), retained Assam (102/126), and installed Samrat Choudhary as Bihar's first BJP CM.",
+        "oppositionStance": "Congress-led UDF won Kerala (99/140); Vijay's TVK emerged as single-largest party in Tamil Nadu (108 seats), ending DMK-AIADMK dominance."
+      },
+      {
+        "month": "June",
+        "title": "NEET-UG Cancellation, CJP Agitation & Karnataka CM Shift",
+        "category": "Education",
+        "govtStance": "Cancelled May 3 NEET-UG exam affecting 22+ lakh students after leak; in Karnataka, Congress replaced Siddaramaiah with D.K. Shivakumar as CM.",
+        "oppositionStance": "Backed massive youth protests led by Cockroach Janta Party (CJP) at Jantar Mantar demanding Education Minister's ouster."
+      },
+      {
+        "month": "July",
+        "title": "Education Minister Resigns & VB-G RAM G Rollout",
+        "category": "Education",
+        "govtStance": "Education Minister Dharmendra Pradhan resigned on July 25; rolled out VB-G RAM G scheme (July 1) and passed stricter Public Examinations Amendment Act.",
+        "oppositionStance": "Claimed victory over Pradhan's resignation while protesting rural wage transition issues in Monsoon Session."
+      },
+      {
+        "month": "August",
+        "title": "Kerala Renamed 'Keralam' & Prashant Kishor Bye-Poll Win",
+        "category": "Elections",
+        "govtStance": "Officially notified renaming of Kerala to 'Keralam' on August 26; continued digital census with caste enumeration.",
+        "oppositionStance": "Jan Suraaj founder Prashant Kishor won Bankipur assembly bye-election in Bihar (49.23% vote share), signaling a third front."
+      },
+      {
+        "month": "September",
+        "title": "Nationwide SIR Voter Deletion & EC Dissent Row",
+        "category": "Elections",
+        "govtStance": "Maintained deletion of ~13 crore entries nationwide removed deceased, shifted, and duplicate voters.",
+        "oppositionStance": "Rahul Gandhi and INDIA bloc sought removal of CEC Gyanesh Kumar after reports revealed internal EC dissent over SIR deletions."
+      },
+      {
+        "month": "October",
+        "title": "Massive Delhi Protests Against SIR Exercise",
+        "category": "Security",
+        "govtStance": "Delhi Police detained over 7,000 protesters citing prohibitory orders; EC later reversed several disputed deletions.",
+        "oppositionStance": "Held symbolic public impeachment and street protests demanding rollback of SIR."
+      },
+      {
+        "month": "December",
+        "title": "132nd Amendment (Delimitation & Women's Quota) & Winter Session",
+        "category": "Legislation",
+        "govtStance": "Passed 132nd Constitutional Amendment & Delimitation (Second) Bill (expanding Lok Sabha up to 850 seats for Women's Reservation from 2029) and Railways Amendment Bill.",
+        "oppositionStance": "Congress opposed the delimitation framework and railway privatization fears, though Opposition split as RJD, DMK, and NCP(SP) voted for the women's quota package."
+      }
+    ]
+  }
+]
+
