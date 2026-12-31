@@ -1,1 +1,0 @@
-import"./chunk-EVPWBPV7.js";var a=[{path:"financial-calculator",loadComponent:()=>import("./chunk-3TBYE7WI.js")},{path:"math-calculator",loadComponent:()=>import("./chunk-KEYIK5V5.js")},{path:"health-calculator",loadComponent:()=>import("./chunk-MFIHQ7U4.js")},{path:"",redirectTo:"financial-calculator",pathMatch:"full"}],t=a;export{t as default};
